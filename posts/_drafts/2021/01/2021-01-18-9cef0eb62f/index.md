@@ -11,6 +11,8 @@ coverImage: "11610980305.jpg"
 draft: true
 ---
 
+# 图说 Event-Loop
+
 ![](images/21610980306.gif)点击上方蓝色字体，关注我们
 
 JavaScript 是单线程的，但是开发者又可以写异步代码！这是怎么做到的呢？

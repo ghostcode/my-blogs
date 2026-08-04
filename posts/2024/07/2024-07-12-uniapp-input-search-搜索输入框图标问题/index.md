@@ -10,6 +10,8 @@ tags:
   - "uniapp"
 ---
 
+# uniapp - input-search 搜索输入框图标问题
+
 ## 背景
 
 消息列表页的搜索框出现两个放大镜图标，下图：

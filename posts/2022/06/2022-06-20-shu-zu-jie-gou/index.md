@@ -10,6 +10,8 @@ tags:
   - "javascript"
 ---
 
+# 41 - 数组解构
+
 ![](images/16557151238736.jpg)
 
 原文地址：[https://dev.to/bhagatparwinder/destructuring-arrays-1dkf](https://dev.to/bhagatparwinder/destructuring-arrays-1dkf)

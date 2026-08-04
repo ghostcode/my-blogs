@@ -11,6 +11,8 @@ tags:
   - "new"
 ---
 
+# 16 - JavaScript 中的 new 关键字
+
 原文：[https://dev.to/bhagatparwinder/the-new-keyword-in-javascript-45jb](https://dev.to/bhagatparwinder/the-new-keyword-in-javascript-45jb)
 
 ![](images/16489965164203.jpg)

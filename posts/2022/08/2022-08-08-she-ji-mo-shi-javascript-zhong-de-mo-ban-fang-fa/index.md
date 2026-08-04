@@ -11,6 +11,8 @@ tags:
   - "设计模式"
 ---
 
+# 设计模式 - JavaScript 中的模版方法模式
+
 ![](images/16600563503031.jpg)
 
 原文地址：[https://dev.to/carlillo/design-patterns---template-method-180k](https://dev.to/carlillo/design-patterns---template-method-180k)

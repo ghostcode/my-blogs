@@ -10,6 +10,8 @@ tags:
   - "调试"
 ---
 
+# 15 - JavaScript 中的调试：console 的方法
+
 ![](images/16574652379187.jpg)
 
 原文地址：[https://dev.to/bhagatparwinder/debugging-in-javascript-console-methods-2de2](https://dev.to/bhagatparwinder/debugging-in-javascript-console-methods-2de2)

@@ -11,6 +11,8 @@ tags:
   - "javascript"
 ---
 
+# 7 - Array 的静态方法
+
 ![](images/16502460725111.jpg)
 
 原文地址：[https://dev.to/bhagatparwinder/array-methods-in-js-33pe](https://dev.to/bhagatparwinder/array-methods-in-js-33pe)

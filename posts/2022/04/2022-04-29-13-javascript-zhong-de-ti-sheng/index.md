@@ -14,6 +14,8 @@ tags:
   - "var"
 ---
 
+# 13 - JavaScript 中的提升
+
 ![](images/16512333709891.jpg)
 
 原文地址：[https://dev.to/bhagatparwinder/hoisting-in-javascript-2aj2](https://dev.to/bhagatparwinder/hoisting-in-javascript-2aj2)

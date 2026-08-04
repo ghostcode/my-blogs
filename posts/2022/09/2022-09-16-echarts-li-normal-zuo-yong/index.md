@@ -10,6 +10,8 @@ tags:
   - "echarts"
 ---
 
+# Echarts 里 normal 作用
+
 同时如下设置：
 
 ![](images/16632968089704.jpg)

@@ -8,6 +8,8 @@ tags:
   - "mysql"
 ---
 
+# MySQL 之 Case When 用法
+
 ![](images/59ddd3bd1272bba14bc403febe225e0f.jpeg)
 
 先看下语法 MySQL 8.0 的语法：

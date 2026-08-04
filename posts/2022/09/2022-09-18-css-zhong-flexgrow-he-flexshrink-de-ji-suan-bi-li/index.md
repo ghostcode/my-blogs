@@ -11,6 +11,8 @@ tags:
   - "flex-shrink"
 ---
 
+# CSS 中 flex-grow 和 flex-shrink 的计算比例
+
 ![flex](images/flex.png)
 
 有时候这个的计算比例自己也挺迷糊的，这次再复习一下。本次文章分两部分：

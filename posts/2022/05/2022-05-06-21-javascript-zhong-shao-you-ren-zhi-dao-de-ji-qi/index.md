@@ -11,6 +11,8 @@ tags:
   - "tricks"
 ---
 
+# 21 - JavaScript 中少有人知道的技巧
+
 ![](images/16518258498268.jpg)
 
 原文链接：[https://dev.to/bhagatparwinder/lesser-known-javascript-tricks-kjj](https://dev.to/bhagatparwinder/lesser-known-javascript-tricks-kjj)

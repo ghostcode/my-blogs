@@ -6,6 +6,8 @@ categories:
   - "tool"
 ---
 
+# 新手引导组件
+
 新产品或新功能上线，为了帮助用户快速明白产品的意图和使用方法，所以新手引导必不可少，下面来介绍几个：
 
 ## [Intro.js](https://github.com/usablica/intro.js)

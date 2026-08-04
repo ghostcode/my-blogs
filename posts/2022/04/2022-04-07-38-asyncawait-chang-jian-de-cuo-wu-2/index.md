@@ -7,6 +7,8 @@ tags:
   - "js-parwinder"
 ---
 
+# 38 - Async/Await: 常见的错误
+
 ![](images/16493451620596.jpg)
 
 当我们舒服的在代码中使用 await 的之前，我们需要认识到一些我们不能做的：

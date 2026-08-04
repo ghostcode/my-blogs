@@ -11,6 +11,8 @@ tags:
   - "javascript"
 ---
 
+# 10 - JavaScript 中的函数
+
 ![](images/16510710425431.jpg)
 
 原文地址：[https://dev.to/bhagatparwinder/functions-in-javascript-5ehm](https://dev.to/bhagatparwinder/functions-in-javascript-5ehm)

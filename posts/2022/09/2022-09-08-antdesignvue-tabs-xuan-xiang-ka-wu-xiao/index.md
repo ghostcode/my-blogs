@@ -10,6 +10,8 @@ tags:
   - "tabs"
 ---
 
+# Ant-Design-Vue Tabs 选项卡无效
+
 初始化添加的选项卡没有激活：
 
 ![](images/16625984899363.jpg)

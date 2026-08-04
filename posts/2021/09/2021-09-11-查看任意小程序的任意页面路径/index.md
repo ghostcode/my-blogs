@@ -8,6 +8,8 @@ tags:
 coverImage: "unnamed.png"
 ---
 
+# 查看任意小程序的任意页面路径
+
 首先点击小程序右上角三点：
 
 ![](images/IMG_7942-576x1024.png)

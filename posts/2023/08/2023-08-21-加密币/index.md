@@ -11,6 +11,8 @@ tags:
   - "比特币"
 ---
 
+# 加密币
+
 **USDC vs USDT**
 
 USDC（USD Coin）和USDT（Tether）是两种不同的加密货币，被称为“稳定币”（Stablecoins），旨在与传统货币（如美元）保持固定的1:1价值比例。这里是USDC和USDT的简要对比：

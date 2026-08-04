@@ -10,6 +10,8 @@ tags:
   - "javascript"
 ---
 
+# 1 - 什么是 JavaScript
+
 原文地址：[https://dev.to/bhagatparwinder/what-is-javascript-5f33](https://dev.to/bhagatparwinder/what-is-javascript-5f33)
 
 ![](images/16494945143867.jpg)

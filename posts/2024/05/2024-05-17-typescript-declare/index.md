@@ -8,6 +8,8 @@ tags:
   - "typescript"
 ---
 
+# TypeScript - declare
+
 ![1715961321](images/1715961321.png)
 
 在TypeScript中，`declare`关键字主要用于声明类型、变量、函数、模块等的存在，但不提供其实现。这对于与JavaScript库或现有代码集成特别有用，因为你可以告诉TypeScript编译器这些实体已经存在，即使它们在你的TypeScript源代码中没有实际定义。这有助于TypeScript更好地理解和验证你的代码，同时避免类型检查错误。以下是`declare`的一些基本用法和案例。

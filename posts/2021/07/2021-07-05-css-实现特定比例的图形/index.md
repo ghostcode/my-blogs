@@ -9,6 +9,8 @@ tags:
   - "css"
 ---
 
+# CSS 实现特定比例的图形
+
 之前写过一篇文章：[《纯css实现宽高等比》](http://zhuxinyong.com/?p=59)利用的就是 padding 的百分比值参考的是包含块的宽度：
 
 ![](images/image-1024x160.png)

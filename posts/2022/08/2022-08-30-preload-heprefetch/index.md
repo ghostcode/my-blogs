@@ -11,6 +11,8 @@ tags:
   - "preload"
 ---
 
+# preload和prefetch
+
 ![](images/16618351338276.jpg)
 
 相同点：

@@ -11,6 +11,8 @@ tags:
   - "switch"
 ---
 
+# 25 - switch 语句解释说明
+
 ![](images/16543086251123.jpg)
 
 原文：[https://dev.to/bhagatparwinder/js-switch-statement-explained-101c](https://dev.to/bhagatparwinder/js-switch-statement-explained-101c)

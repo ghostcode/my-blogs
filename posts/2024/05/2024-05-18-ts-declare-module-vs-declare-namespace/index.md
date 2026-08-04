@@ -9,6 +9,8 @@ tags:
   - "typescript"
 ---
 
+# TS - declare module vs declare namespace
+
 ![1716045749](images/1716045749.png)
 
 在TypeScript中，`declare module` 和 `declare namespace` 都用于定义类型信息供编译器使用，但它们之间存在一些关键差异，主要体现在组织结构和用途上：

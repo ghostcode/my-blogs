@@ -10,6 +10,8 @@ tags:
   - "立即执行函数"
 ---
 
+# 59 - 立即执行函数
+
 ![](images/16574402558310.jpg)
 
 原文地址：[https://dev.to/bhagatparwinder/iife-immediately-invoked-function-expressions-49c5](https://dev.to/bhagatparwinder/iife-immediately-invoked-function-expressions-49c5)

@@ -11,6 +11,8 @@ tags:
   - "promise-any"
 ---
 
+# 36 - 新的 Promise 方法：allSettled & any
+
 ![](images/16551794469434.jpg)
 
 原文地址：[https://dev.to/bhagatparwinder/new-promise-methods-allsettled-any-3ii9](https://dev.to/bhagatparwinder/new-promise-methods-allsettled-any-3ii9)

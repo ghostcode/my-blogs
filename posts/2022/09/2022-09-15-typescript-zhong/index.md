@@ -11,6 +11,8 @@ tags:
   - "非空判断"
 ---
 
+# TypeScript 中 !
+
 ![ts](images/ts.jpeg)
 
 在 JavaScript 中 `!` 一般表示为取反且转换为 `Boolean` 值。

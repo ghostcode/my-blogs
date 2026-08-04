@@ -10,6 +10,8 @@ tags:
   - "视觉化学习"
 ---
 
+# JavaScript 视觉化：提升
+
 ![](images/16624281905738.jpg)
 
 原文地址：[https://dev.to/lydiahallie/javascript-visualized-hoisting-478h](https://dev.to/lydiahallie/javascript-visualized-hoisting-478h)

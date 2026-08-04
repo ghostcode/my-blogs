@@ -11,6 +11,8 @@ tags:
   - "javascript"
 ---
 
+# 6 - JavaScript 中的数组
+
 ![](images/16501189689757.jpg)
 
 原文地址：[https://dev.to/bhagatparwinder/arrays-in-javascript-5fc7](https://dev.to/bhagatparwinder/arrays-in-javascript-5fc7)

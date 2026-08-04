@@ -10,6 +10,8 @@ tags:
   - "javascript"
 ---
 
+# 50 - 类，不仅仅是语法糖
+
 ![](images/16566282230242.jpg)
 
 原文地址：[https://dev.to/bhagatparwinder/classes-not-just-syntactic-sugar-1n0m](https://dev.to/bhagatparwinder/classes-not-just-syntactic-sugar-1n0m)

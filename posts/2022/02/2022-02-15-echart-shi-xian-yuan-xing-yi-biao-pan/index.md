@@ -8,6 +8,8 @@ tags:
   - "echart"
 ---
 
+# Echart 实现圆形仪表盘
+
 Echart v4 默认情况下为非圆形：
 
 ![](images/16448849186949.jpg)

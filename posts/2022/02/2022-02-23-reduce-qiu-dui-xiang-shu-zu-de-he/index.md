@@ -9,6 +9,8 @@ tags:
   - "reduce"
 ---
 
+# reduce 求对象数组的和
+
 reduce 计算数字数组之和很方便：
 
 ```text

@@ -11,6 +11,8 @@ tags:
   - "requestfullscreen"
 ---
 
+# 如何做好一个 fullscreen 的功能？
+
 最近要改一下头部导航的东西，顺便加一个全屏的功能：
 
 ![](images/16521939526136.jpg)

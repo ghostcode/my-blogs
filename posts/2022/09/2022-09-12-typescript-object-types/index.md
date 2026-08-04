@@ -10,6 +10,8 @@ tags:
   - "typescript"
 ---
 
+# TypeScript - Object Types
+
 ![object-type](images/object-type.jpeg)
 
 除了原始类型，遇到最多的就是 Object 类型，定义一个对象类型就是列出其属性和值：

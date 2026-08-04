@@ -12,6 +12,8 @@ tags:
   - "reference"
 ---
 
+# 5 - 引用类型 vs 基本类型
+
 ![](images/16499523380963.jpg)
 
 原文地址：[https://dev.to/bhagatparwinder/reference-vs-value-5dbg](https://dev.to/bhagatparwinder/reference-vs-value-5dbg)

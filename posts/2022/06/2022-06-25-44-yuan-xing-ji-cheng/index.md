@@ -10,6 +10,8 @@ tags:
   - "prototype"
 ---
 
+# 44 - 原型继承
+
 ![](images/16561761010224.jpg)
 
 原文地址：[https://dev.to/bhagatparwinder/prototypical-inheritance-3b0p](https://dev.to/bhagatparwinder/prototypical-inheritance-3b0p)

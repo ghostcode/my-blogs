@@ -10,6 +10,8 @@ tags:
   - "union-type"
 ---
 
+# TypeScript - Union Types
+
 ![unions-type](images/unions-type.png)
 
 Union Types 称为联合类型，就是把存在的类型进行组合成为一个新的类型。比如我们定义一个函数：可以接收字符串或数字。

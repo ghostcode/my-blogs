@@ -7,6 +7,8 @@ categories:
 coverImage: "image-10.png"
 ---
 
+# Chrome 浏览器设置成英文
+
 不知道怎么整的 Chrome 浏览器变成了中文，想变成英文的按如下操作：
 
 ![](images/image-7.png)

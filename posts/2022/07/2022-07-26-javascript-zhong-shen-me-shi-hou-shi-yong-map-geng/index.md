@@ -10,6 +10,8 @@ tags:
   - "object"
 ---
 
+# JavaScript 中什么时候使用 Map 更合适
+
 ![这篇文章真的很不错很好公众号首图\_\_2022-07-29+09\_07\_42](images/这篇文章真的很不错很好公众号首图__2022-07-2909_07_42.jpeg)
 
 [https://www.zhenghao.io/posts/object-vs-map](https://www.zhenghao.io/posts/object-vs-map)

@@ -9,6 +9,8 @@ tags:
   - "css"
 ---
 
+# Element: getAnimations()
+
 ![getAnimations](images/getAnimations-scaled.jpeg)
 
 `Element.getAnimations()` 是一种用于获取与元素关联的所有动画（包括 CSS 动画和 Web 动画 API 动画）的方法。它返回一个包含 `Animation` 对象的数组。这些 `Animation` 对象表示元素当前正在运行或挂起的动画。

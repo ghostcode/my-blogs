@@ -9,6 +9,8 @@ tags:
   - "sourcetree"
 ---
 
+# SourceTree 报错无权限
+
 若 git 账号密码更换后，会产生 SourceTree 更新代码时出现错误：
 
 ![](images/16630319763836.jpg)

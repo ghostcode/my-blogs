@@ -9,6 +9,8 @@ tags:
   - "vuejs"
 ---
 
+# Vuejs修改对象数组
+
 有一个对象数组：
 
 ```text

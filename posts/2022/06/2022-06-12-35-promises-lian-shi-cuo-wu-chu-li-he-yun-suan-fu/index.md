@@ -13,6 +13,8 @@ tags:
   - "promise-race"
 ---
 
+# 35 - Promises:链式、错误处理和运算符
+
 ![](images/16550338268460.jpg)
 
 原文：[https://dev.to/bhagatparwinder/promises-chaining-error-handling-operators-3ccb](https://dev.to/bhagatparwinder/promises-chaining-error-handling-operators-3ccb)

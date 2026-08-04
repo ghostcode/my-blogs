@@ -11,6 +11,8 @@ tags:
   - "this"
 ---
 
+# 33 - 箭头函数和 new 、arguments 以及 super 关键字
+
 ![](images/16579553284012.jpg)
 
 原文地址：[https://dev.to/bhagatparwinder/arrow-function-and-the-new-arguments-super-keyword-2d1l](https://dev.to/bhagatparwinder/arrow-function-and-the-new-arguments-super-keyword-2d1l)

@@ -9,6 +9,8 @@ tags:
   - "currying"
 ---
 
+# 56 - Currying
+
 ![](images/16570183290917.jpg)
 
 原文地址：[https://dev.to/bhagatparwinder/currying-3hh](https://dev.to/bhagatparwinder/currying-3hh)

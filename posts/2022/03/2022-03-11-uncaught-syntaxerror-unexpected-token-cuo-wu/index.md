@@ -9,6 +9,8 @@ tags:
   - "调试"
 ---
 
+# Uncaught SyntaxError: Unexpected token < 错误
+
 这个问题还是蛮常见的：
 
 ![](images/16469659096558.jpg)

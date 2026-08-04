@@ -12,6 +12,8 @@ tags:
   - "javascript"
 ---
 
+# 40 - 真正理解 Bind、Call 和 Apply
+
 ![](images/16555993055272.jpg)
 
 原文地址：[https://dev.to/bhagatparwinder/truly-understand-bind-call-apply-21da](https://dev.to/bhagatparwinder/truly-understand-bind-call-apply-21da)

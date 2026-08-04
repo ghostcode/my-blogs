@@ -11,6 +11,8 @@ tags:
   - "nullish-coalescing"
 ---
 
+# 42 - ES2020/ES11 中你需要知道的 8 个特性
+
 ![](images/16560809954174.jpg)
 
 原文地址：[https://dev.to/bhagatparwinder/8-features-from-es2020-es11-you-should-know-1n9](https://dev.to/bhagatparwinder/8-features-from-es2020-es11-you-should-know-1n9)

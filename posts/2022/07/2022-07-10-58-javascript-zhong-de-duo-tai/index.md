@@ -10,6 +10,8 @@ tags:
   - "继承"
 ---
 
+# 58 - JavaScript 中的多态
+
 ![](images/16574121534203.jpg)
 
 原文地址：[https://dev.to/bhagatparwinder/polymorphism-in-javascript-1960](https://dev.to/bhagatparwinder/polymorphism-in-javascript-1960)

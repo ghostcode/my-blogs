@@ -11,6 +11,8 @@ tags:
   - "视觉化学习"
 ---
 
+# JavaScript 视觉化：JavaScript 引擎
+
 ![](images/16691294456564.jpg)
 
 JavaScript 很酷😎，但是机器是如何真正读懂你所写的代码？作为一名 JavaScript 开发者，我们通常是不需要自己处理编译的。然而，了解 JavaScript 引擎的基础知识，看看它是如何处理我们的对人类友好的 JavaScript 代码，并将其转化为机器能够理解的东西，绝对是一件好事！

@@ -11,6 +11,8 @@ tags:
   - "webpack"
 ---
 
+# webpack 识别 vue 项目别名
+
 下面带波浪线的说明 webstorm 没有索引，无法跳转：  
 ![](images/16425719103470.jpg)
 

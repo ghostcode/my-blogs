@@ -11,6 +11,8 @@ tags:
   - "javascript"
 ---
 
+# 8 - Array 的实例方法一
+
 ![](images/16503428470406.jpg)
 
 原文地址：[https://dev.to/bhagatparwinder/array-instance-methods-59a2](https://dev.to/bhagatparwinder/array-instance-methods-59a2)

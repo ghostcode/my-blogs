@@ -12,6 +12,8 @@ tags:
   - "js-parwinder"
 ---
 
+# 29 - 回调函数和回调地狱
+
 ![](images/16543944099017.jpg)
 
 原文地址：[https://dev.to/bhagatparwinder/callback-functions-callback-hell-79n](https://dev.to/bhagatparwinder/callback-functions-callback-hell-79n)

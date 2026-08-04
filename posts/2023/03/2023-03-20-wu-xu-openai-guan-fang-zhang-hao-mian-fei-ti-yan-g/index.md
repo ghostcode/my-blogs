@@ -8,6 +8,8 @@ tags:
   - "other"
 ---
 
+# 无需 OpenAI 官方账号，免费体验 GPT-4
+
 ## 1.注册 [https://www.steamship.com/](https://www.steamship.com/)
 
 ## 2.点击 GPT-4 Plugin

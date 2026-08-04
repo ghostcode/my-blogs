@@ -11,6 +11,8 @@ tags:
   - "unknown"
 ---
 
+# TypeScript - unknown vs any
+
 ![](images/16628119971939.jpg)
 
 原文地址：[https://dmitripavlutin.com/typescript-unknown-vs-any/](https://dmitripavlutin.com/typescript-unknown-vs-any/)

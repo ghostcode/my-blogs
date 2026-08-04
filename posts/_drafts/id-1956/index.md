@@ -5,6 +5,8 @@ categories:
 draft: true
 ---
 
+# Iterator 学习笔记
+
 能使用 for...of 的都是可迭代对象，可迭代对象必须实现 `Symbol.iterator` 方法 ，该方法返回的对象叫迭代器，迭代器必须包含 `next` 方法，next 返回 `{done:Boolean,value:any}`
 
 实现迭代器的方式：

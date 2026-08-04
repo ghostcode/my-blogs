@@ -12,6 +12,8 @@ tags:
   - "继承"
 ---
 
+# 52 - 类的继承 & 53 - 什么是 Mixins ?
+
 ![](images/16568576537169.jpg)
 
 原文地址：[https://dev.to/bhagatparwinder/class-inheritance-l3l](https://dev.to/bhagatparwinder/class-inheritance-l3l)

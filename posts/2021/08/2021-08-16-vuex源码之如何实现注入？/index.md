@@ -11,6 +11,8 @@ tags:
 coverImage: "3e57d675efdcf2767f04ef9d94cbb302.jpeg"
 ---
 
+# Vuex源码之如何实现注入？
+
 Vuex 是什么？
 
 > Vuex is a state management pattern + library for Vue.js applications. It serves as a centralized store for all the components in an application, with rules ensuring that the state can only be mutated in a predictable fashion.

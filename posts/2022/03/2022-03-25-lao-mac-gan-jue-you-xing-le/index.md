@@ -12,6 +12,8 @@ tags:
   - "贴膜"
 ---
 
+# 老 Mac 感觉又行了
+
 MacBook Pro 买了很久：
 
 ![](images/16482102532265.jpg)

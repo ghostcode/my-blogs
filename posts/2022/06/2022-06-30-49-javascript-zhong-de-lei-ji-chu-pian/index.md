@@ -11,6 +11,8 @@ tags:
   - "setter"
 ---
 
+# 49 - JavaScript 中的类：基础篇
+
 ![](images/16565514134606.jpg)
 
 原文地址：[https://dev.to/bhagatparwinder/classes-in-javascript-basics-10ip](https://dev.to/bhagatparwinder/classes-in-javascript-basics-10ip)

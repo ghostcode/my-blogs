@@ -7,6 +7,8 @@ tags:
   - "投资"
 ---
 
+# 双均线交易系统
+
 ![Gemini\_Generated\_Image\_3j04mr3j04mr3j04](images/Gemini_Generated_Image_3j04mr3j04mr3j04.png)
 
 对于正在“等待时机”的投资者来说，**双均线系统（Dual Moving Average Crossover）** 就像是为你交易决策编写的一个“逻辑判断脚本”。它是趋势跟踪策略中最经典、最纯粹的一种。

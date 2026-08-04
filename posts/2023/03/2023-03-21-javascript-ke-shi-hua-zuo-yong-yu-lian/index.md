@@ -10,6 +10,8 @@ tags:
   - "视觉化学习"
 ---
 
+# JavaScript 可视化：作用域（链）
+
 ![](images/16794138951273.jpg)
 
 原文地址：[https://dev.to/lydiahallie/javascript-visualized-scope-chain-13pd](https://dev.to/lydiahallie/javascript-visualized-scope-chain-13pd)

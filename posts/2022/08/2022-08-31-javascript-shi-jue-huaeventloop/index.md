@@ -9,6 +9,8 @@ tags:
   - "event-loop"
 ---
 
+# JavaScript 视觉化：Event-Loop
+
 ![](images/16619227227698.jpg)
 
 原文地址：[https://dev.to/lydiahallie/javascript-visualized-event-loop-3dif](https://dev.to/lydiahallie/javascript-visualized-event-loop-3dif)

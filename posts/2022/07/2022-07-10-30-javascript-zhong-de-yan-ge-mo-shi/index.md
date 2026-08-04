@@ -9,6 +9,8 @@ tags:
   - "严格模式"
 ---
 
+# 30 - JavaScript 中的严格模式
+
 ![](images/16574658222061.jpg)
 
 原文地址：[https://dev.to/bhagatparwinder/strict-mode-in-javascript-4ge4](https://dev.to/bhagatparwinder/strict-mode-in-javascript-4ge4)

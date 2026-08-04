@@ -10,6 +10,8 @@ tags:
 coverImage: "image.jpeg"
 ---
 
+# 文件大小写引发的问题
+
 在 Jenkins 构建一个之前的前端项目突然就报错了：
 
 ![](images/image.jpeg)

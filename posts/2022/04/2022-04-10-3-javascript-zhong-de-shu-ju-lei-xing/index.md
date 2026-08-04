@@ -11,6 +11,8 @@ tags:
   - "symbol"
 ---
 
+# 3 - JavaScript 中的数据类型
+
 ![](images/16495845248740.jpg)
 
 原文地址：[https://dev.to/bhagatparwinder/types-in-javascript-2go1](https://dev.to/bhagatparwinder/types-in-javascript-2go1)

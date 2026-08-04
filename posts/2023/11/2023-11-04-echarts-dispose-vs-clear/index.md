@@ -5,6 +5,8 @@ categories:
   - "frontend"
 ---
 
+# Echarts - dispose vs clear
+
 在 Echarts 中，"dispose" 和 "clear" 是两种不同的方法，用于管理和清除图表实例。它们具有不同的作用和用法：
 
 1. [`dispose`](https://echarts.apache.org/zh/api.html#echartsInstance.dispose) 方法：

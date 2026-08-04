@@ -13,6 +13,8 @@ tags:
   - "类型转换"
 ---
 
+# 17 - JavaScript ：类型转换
+
 ![](images/16574653672553.jpg)
 
 原文地址：[https://dev.to/bhagatparwinder/javascript-type-conversion-14eg](https://dev.to/bhagatparwinder/javascript-type-conversion-14eg)

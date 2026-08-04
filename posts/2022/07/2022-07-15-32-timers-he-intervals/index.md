@@ -12,6 +12,8 @@ tags:
   - "settimeout"
 ---
 
+# 32 - Timers 和 Intervals
+
 ![](images/16578614293577.jpg)
 
 原文地址：[https://dev.to/bhagatparwinder/timers-intervals-1b10](https://dev.to/bhagatparwinder/timers-intervals-1b10)

@@ -11,6 +11,8 @@ tags:
   - "设计模式"
 ---
 
+# 设计模式 - JavaScript中的策略模式
+
 ![策略模式](images/策略模式.jpeg)
 
 原文地址：[https://dev.to/carlillo/design-patterns---strategy-pattern-in-javascript-2hg3](https://dev.to/carlillo/design-patterns---strategy-pattern-in-javascript-2hg3)

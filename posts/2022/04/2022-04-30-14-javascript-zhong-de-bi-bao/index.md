@@ -12,6 +12,8 @@ tags:
   - "javascript"
 ---
 
+# 14 - JavaScript 中的闭包
+
 ![](images/16512855873582.jpg)
 
 原文地址：[https://dev.to/bhagatparwinder/closures-in-javascript-1f6k](https://dev.to/bhagatparwinder/closures-in-javascript-1f6k)

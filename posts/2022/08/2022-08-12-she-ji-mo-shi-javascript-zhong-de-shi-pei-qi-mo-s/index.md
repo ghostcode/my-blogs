@@ -10,6 +10,8 @@ tags:
   - "适配器模式"
 ---
 
+# 设计模式 - JavaScript 中的适配器模式
+
 ![简约防控要求公众号首图\_\_2022-08-14+17\_44\_25](images/简约防控要求公众号首图__2022-08-1417_44_25.png)
 
 原文地址：[https://dev.to/carlillo/design-patterns---adapter-2pi3](https://dev.to/carlillo/design-patterns---adapter-2pi3)

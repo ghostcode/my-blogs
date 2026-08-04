@@ -10,6 +10,8 @@ tags:
   - "promise"
 ---
 
+# 37 - Async/Await : 简介
+
 ![](images/16492521434175.jpg)
 
 Callbacks 和 promise 很好地解决了异步操作。Promise 比 callback 改进的地方在提供了扁平的语法，特别是遇到链式 promise 的时候。promise 包含的操作符 **allSettled**、**any**、**then**、**catch** 使得应对复杂的异步操作更自如。

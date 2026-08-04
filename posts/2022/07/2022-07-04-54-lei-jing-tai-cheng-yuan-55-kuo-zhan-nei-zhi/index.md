@@ -10,6 +10,8 @@ tags:
   - "static"
 ---
 
+# 54 - 类：静态成员 && 55 - 扩展内置的类和对象
+
 ![](images/16569455662206.jpg)
 
 原文地址：[https://dev.to/bhagatparwinder/class-static-members-3kl3](https://dev.to/bhagatparwinder/class-static-members-3kl3)

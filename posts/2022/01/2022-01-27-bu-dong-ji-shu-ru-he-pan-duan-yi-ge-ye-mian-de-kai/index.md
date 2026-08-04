@@ -6,6 +6,8 @@ categories:
   - "杂记"
 ---
 
+# 不懂技术如何判断一个页面的开发复杂度
+
 > 转载一篇：[https://developer.aliyun.com/article/143196](https://developer.aliyun.com/article/143196) ,感觉写的还不错。
 
 做为一名苦逼前端码农，写给一起奋战的产品经理们。

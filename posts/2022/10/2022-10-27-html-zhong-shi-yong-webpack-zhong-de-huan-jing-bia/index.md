@@ -12,6 +12,8 @@ tags:
   - "webpack"
 ---
 
+# HTML 中使用 Webpack 中的环境变量
+
 为了避免每次上线前注释掉 eruda 、vconsole 这种移动端调试工具，需要根据环境来判断是否需要加载和显示，这就要在入口的 html 文件中使用环境变量。
 
 ### Vue CLI 有相关的说明：

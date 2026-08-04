@@ -10,6 +10,8 @@ tags:
   - "data-picker"
 ---
 
+# Ant-Design-Vue 日历不可选
+
 需求是只能选择 T + 1 之前的日期，之后的禁用：
 
 ![](images/16673544254294.jpg)

@@ -10,6 +10,8 @@ tags:
   - "array"
 ---
 
+# 9 -  Array 的实例方法二
+
 ![](images/16509394704688.jpg)
 
 原文地址：[https://dev.to/bhagatparwinder/array-instance-methods-ii-d5l](https://dev.to/bhagatparwinder/array-instance-methods-ii-d5l)

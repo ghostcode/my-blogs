@@ -13,6 +13,8 @@ tags:
   - "resolve"
 ---
 
+# 34 - Promise 简介
+
 ![](images/16550041471951.jpg)
 
 原文地址：[https://dev.to/bhagatparwinder/promises-introduction-5d30](https://dev.to/bhagatparwinder/promises-introduction-5d30)

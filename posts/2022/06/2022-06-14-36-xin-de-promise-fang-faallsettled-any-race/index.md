@@ -14,6 +14,8 @@ tags:
   - "race"
 ---
 
+# 36 - 新的 Promise 方法：allSettled & any & race
+
 ![](images/16551794469434.jpg)
 
 ## 简介

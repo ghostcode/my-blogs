@@ -10,6 +10,8 @@ tags:
 coverImage: "9534aeb7aa696e9ff8a5af00cdf6f8f9.jpeg"
 ---
 
+# Mac 双开微信
+
 最近需要在 Mac 双开微信，搜了一下有几个方案做个汇总：
 
 ## 1.复制微信

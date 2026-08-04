@@ -9,6 +9,8 @@ tags:
   - "空语句"
 ---
 
+# JavaScript 中的空语句
+
 ![](images/16581424742375.jpg)
 
 原文地址：[https://dev.to/bhagatparwinder/the-empty-statement-in-javascript-3lg7](https://dev.to/bhagatparwinder/the-empty-statement-in-javascript-3lg7)

@@ -8,6 +8,8 @@ tags:
   - "typescript"
 ---
 
+# TypeScript - as const
+
 ![1716476306](images/1716476306.png)
 
 在 TypeScript 中，`as const` 是一种类型断言的用法，它用于告诉编译器将某个位置的类型视为一个常量（`const`）类型。这在 TypeScript 的类型守卫和类型细化中非常有用，尤其是在处理字面量类型或确保某个位置的值不会被修改时。

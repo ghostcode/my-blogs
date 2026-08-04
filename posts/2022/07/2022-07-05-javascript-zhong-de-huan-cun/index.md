@@ -10,6 +10,8 @@ tags:
   - "缓存"
 ---
 
+# 57 - JavaScript 中的缓存
+
 ![](images/16570303606149.jpg)
 
 原文地址：[https://dev.to/bhagatparwinder/memoization-in-javascript-2ncl](https://dev.to/bhagatparwinder/memoization-in-javascript-2ncl)

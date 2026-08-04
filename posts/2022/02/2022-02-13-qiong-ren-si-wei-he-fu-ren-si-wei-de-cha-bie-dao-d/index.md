@@ -10,6 +10,8 @@ tags:
   - "财富自由"
 ---
 
+# 穷人思维和富人思维的差别到底在哪里？
+
 回答知乎的一个问题：
 
 [https://www.zhihu.com/question/26455807/answer/2346708052](https://www.zhihu.com/question/26455807/answer/2346708052)

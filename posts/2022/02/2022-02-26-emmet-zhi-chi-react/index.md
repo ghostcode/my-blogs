@@ -9,6 +9,8 @@ tags:
   - "vscode"
 ---
 
+# Emmet 支持 React
+
 默认情况下 Emmet 在 React 是不生效的，也就是没有简写生成代码结构的能力：
 
 html 中：

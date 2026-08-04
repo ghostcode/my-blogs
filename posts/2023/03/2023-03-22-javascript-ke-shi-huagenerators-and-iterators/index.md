@@ -10,6 +10,8 @@ tags:
   - "视觉化学习"
 ---
 
+# JavaScript 可视化：Generators and Iterators
+
 ![](images/16795233969445.jpg)
 
 原文地址：[https://dev.to/lydiahallie/javascript-visualized-generators-and-iterators-e36](https://dev.to/lydiahallie/javascript-visualized-generators-and-iterators-e36)

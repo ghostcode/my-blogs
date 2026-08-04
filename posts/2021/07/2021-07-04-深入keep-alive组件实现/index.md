@@ -9,6 +9,8 @@ tags:
   - "vuejs"
 ---
 
+# 深入keep-alive组件实现
+
 ![](images/pexels-luis-gomes-546819-1024x680.jpg)
 
 从源码角度看一下keep-alive组件究竟是如何实现组件的缓存的呢？

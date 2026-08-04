@@ -10,6 +10,8 @@ tags:
   - "vue"
 ---
 
+# Antd-vue Carousel 自定义时间
+
 ![](images/16467042831679.jpg)
 
 默认情况下 Carousel 没有列出所有的属性：

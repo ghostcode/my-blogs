@@ -10,6 +10,8 @@ tags:
   - "function"
 ---
 
+# 28 - 箭头函数和 this 关键字
+
 ![](images/16574657594332.jpg)
 
 原文地址：[https://dev.to/bhagatparwinder/arrow-functions-this-keyword-350j](https://dev.to/bhagatparwinder/arrow-functions-this-keyword-350j)

@@ -9,6 +9,8 @@ tags:
   - "git"
 ---
 
+# Git必备命令-撤销-reset&revert&checkout
+
 平时写代码版本管理工具一般是 git ，有时候无法避免需要一些“回退”操作，git 给我们提供了：checkout 、restore、reset 、 revert 等命令。这次我们只讲 git checkout / git reset / git revert 三个。  
 首先回顾一下 git 的组成：工作区、暂存区、本地仓库、远程仓库。
 

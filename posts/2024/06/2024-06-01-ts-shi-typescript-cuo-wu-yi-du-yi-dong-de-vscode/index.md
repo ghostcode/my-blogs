@@ -9,6 +9,8 @@ tags:
   - "typescript"
 ---
 
+# TS - 使 TypeScript 错误易读易懂的 VSCode 扩展
+
 使用 TS 开发项目的时候有时会遇到类型错误，就会产生下面的提示：
 
 ![2222](images/2222.jpeg)

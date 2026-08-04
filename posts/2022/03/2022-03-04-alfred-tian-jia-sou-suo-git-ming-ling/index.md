@@ -10,6 +10,8 @@ tags:
   - "mac"
 ---
 
+# Alfred 添加搜索 git 命令
+
 这个不算是一个 workflow，就是在 web search 下添加的一条规则：
 
 ![](images/16463657337439.jpg)

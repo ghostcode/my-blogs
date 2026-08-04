@@ -12,6 +12,8 @@ tags:
   - "promise"
 ---
 
+# async/await 实现并行和串行
+
 ```text
     function findByStatus(){
       return fetch('http://127.0.0.1:4523/mock/537901/pet/findByStatus').then(res => {

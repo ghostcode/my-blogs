@@ -9,6 +9,8 @@ tags:
   - "javascript"
 ---
 
+# react-router和react-router-dom的区别
+
 `react-router` v4，我称之为“第四代react-router”，`react-router`和`react-router-dom`的区别是什么呢？
 
 为什么有时候我们看到如下的写法：

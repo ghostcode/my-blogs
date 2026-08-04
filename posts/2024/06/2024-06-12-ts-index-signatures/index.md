@@ -9,6 +9,8 @@ tags:
   - "typescript"
 ---
 
+# TS - Index Signatures
+
 ![](images/17182088865289.jpg)
 
 你有 2 个描述，软件开发人员薪水的对象：

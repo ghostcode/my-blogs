@@ -12,6 +12,8 @@ tags:
   - "public"
 ---
 
+# 51 - JS 中的类：Public、Private 和 Protected
+
 ![](images/16567730420029.jpg)
 
 原文地址：[https://dev.to/bhagatparwinder/classes-in-js-public-private-and-protected-1lok](https://dev.to/bhagatparwinder/classes-in-js-public-private-and-protected-1lok)

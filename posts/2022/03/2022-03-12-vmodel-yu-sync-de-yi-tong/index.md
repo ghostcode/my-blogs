@@ -11,6 +11,8 @@ tags:
   - "vue"
 ---
 
+# v-model 与 .sync 的异同
+
 ## 用法：
 
 ### v-model （2.2.0+）

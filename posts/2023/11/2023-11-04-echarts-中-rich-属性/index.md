@@ -5,6 +5,8 @@ categories:
   - "frontend"
 ---
 
+# Echarts 中 rich 属性
+
 rich 给开发者提供了很大的便利，可以定制出很丰富的样式：
 
 ## title

@@ -9,6 +9,8 @@ tags:
   - "symbol"
 ---
 
+# 48 - JavaScript 类型：Symbol
+
 ![](images/16564994267756.jpg)
 
 原文地址：[https://dev.to/bhagatparwinder/javascript-types-symbol-52di](https://dev.to/bhagatparwinder/javascript-types-symbol-52di)

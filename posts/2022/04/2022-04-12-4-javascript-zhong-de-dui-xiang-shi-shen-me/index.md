@@ -11,6 +11,8 @@ tags:
   - "object"
 ---
 
+# 4 - JavaScript 中的对象是什么？
+
 ![](images/16497710545107.jpg)
 
 原文地址：[https://dev.to/bhagatparwinder/what-are-objects-in-javascript-19oi](https://dev.to/bhagatparwinder/what-are-objects-in-javascript-19oi)

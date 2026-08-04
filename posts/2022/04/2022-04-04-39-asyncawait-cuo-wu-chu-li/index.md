@@ -11,6 +11,8 @@ tags:
   - "try-catch"
 ---
 
+# 39 - Async/Await:错误处理
+
 ![](images/16491696350162.jpg)
 
 Promises 允许我们通过 then 中的错误处理模块或者 catch 模块来处理错误。Async/await 有相近的策略。

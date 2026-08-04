@@ -10,6 +10,8 @@ tags:
   - "reduce"
 ---
 
+# 45 - 46 - 47 - Array Map & Array Reduce & Array Filter
+
 ![](images/16563011197508.jpg)
 
 原文地址：[https://dev.to/bhagatparwinder/array-map-explained-6de](https://dev.to/bhagatparwinder/array-map-explained-6de)

@@ -6,6 +6,8 @@ categories:
   - "杂记"
 ---
 
+# Chrome 光标浏览模式
+
 最近不知道怎么，在 Chrome 里不管点击哪里都变成了光标模式：
 
 ![](images/image-1024x595.png)

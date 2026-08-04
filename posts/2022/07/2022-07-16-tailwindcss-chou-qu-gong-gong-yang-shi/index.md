@@ -10,6 +10,8 @@ tags:
   - "tailwindcss"
 ---
 
+# Tailwindcss 抽取公共样式
+
 最近用 React + Tailwindcss 做了一个简单的页面：[https://productly-kappa.vercel.app/](https://productly-kappa.vercel.app/)
 
 遇到了一个复用的问题：一个样式多次使用，怎么办？

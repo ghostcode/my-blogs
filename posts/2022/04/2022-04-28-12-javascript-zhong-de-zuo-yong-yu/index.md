@@ -14,6 +14,8 @@ tags:
   - "var"
 ---
 
+# 12 - JavaScript 中的作用域
+
 ![](images/16511548658759.jpg)
 
 原文地址：[https://dev.to/bhagatparwinder/scope-in-javascript-3jim](https://dev.to/bhagatparwinder/scope-in-javascript-3jim)

@@ -10,6 +10,8 @@ tags:
   - "javascript"
 ---
 
+# 2 - 哪里可以运行 JavaScript?
+
 ![](images/16494948335936.jpg)
 
 原文：[https://dev.to/bhagatparwinder/where-can-i-run-javascript-995](https://dev.to/bhagatparwinder/where-can-i-run-javascript-995)

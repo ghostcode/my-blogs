@@ -9,6 +9,8 @@ tags:
 coverImage: "16405296505629.jpg"
 ---
 
+# Vite 踩坑--require is not defined
+
 最近在做一个轮播图组件，当我想动态绑定src引入图片的时候，我使用了require对资源进行引用。
 
 ```text

@@ -8,6 +8,8 @@ tags:
   - "wp"
 ---
 
+# package.json 移出依赖包的 ^ 前缀
+
 1. 运行 npm config set save-prefix='' 和 yarn config set save-prefix false ，它们将全局有效。
 2. 在项目目录创建 .npmrc 内容为 save-prefix= ，然后在项目目录创建 .yarnrc 内容为 save-prefix ""
 
