@@ -18,7 +18,7 @@ tags:
 
 它允许我们在具有共同功能的类中替代属性或方法，有点类似方法重写。在多态的帮助下，我们可以实现一个标准的接口同时满足稍微的差异或不同的场景。
 
-```plain_text
+```text
 function Employee(name) {
     this.name = name;
     this.getName = () => {
@@ -41,7 +41,7 @@ console.log(employee.getDetails()); // PARWINDER
 
 我们同样可以使用类来达到相同的目的：
 
-```plain_text
+```text
 class Shape {
     area() {
         return 0;

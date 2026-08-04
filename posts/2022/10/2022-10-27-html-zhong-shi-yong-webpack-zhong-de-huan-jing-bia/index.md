@@ -26,7 +26,7 @@ tags:
 
 所以我们在 HTML 可以这样用：
 
-```plain_text
+```text
 <% if (process.env.NODE_ENV === 'development') { %>
           <script src="<%= BASE_URL %>libs/vue/vue.js"></script>
 <% } else { %>
@@ -36,7 +36,7 @@ tags:
 
 在 HTML 的 script 标签里这样写：
 
-```plain_text
+```text
 <script>
  
     if ('<%= process.env.NODE_ENV %>' === 'development') {
@@ -50,7 +50,7 @@ tags:
 
 最后代码：
 
-```plain_text
+```text
 <script type="text/javascript">
   ;(function(){
     if (/eruda=true/.test(window.location) || sessionStorage.getItem('active-eruda') === 'true' || '<%= process.env.VUE_APP_ERUDA %>' === 'true'){

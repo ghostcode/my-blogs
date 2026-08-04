@@ -16,7 +16,7 @@ tags:
 
 有时候这样：
 
-```plain_text
+```text
 function Foo(args){
     // ...
 }
@@ -24,7 +24,7 @@ function Foo(args){
 
 有时候也会这样：
 
-```plain_text
+```text
 function Foo(params){
     // ...
 }
@@ -39,7 +39,7 @@ function Foo(params){
 
 看这个例子：
 
-```plain_text
+```text
 function example(parameter) {
   console.log(parameter); // Output = foo
 }

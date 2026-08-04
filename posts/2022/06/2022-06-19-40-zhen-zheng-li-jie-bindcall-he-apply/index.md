@@ -22,7 +22,7 @@ JavaScript 中的 `this` 扮演者重要的角色，在 JavaScript 中它是依�
 
 我们举一个例子来示范一下 `this` 是如何工作的：
 
-```plain_text
+```text
 const sayGreeting = {
     name: "Parwinder",
     hello: function() {
@@ -37,7 +37,7 @@ console.log(sayGreeting.hello()); // Hello, Parwinder
 
 相反如果我这样做：
 
-```plain_text
+```text
 const sayGreeting = {
     name: "Parwinder",
     hello: function() {
@@ -55,7 +55,7 @@ console.log(hello()); // Hello, undefined
 
 `bind` 方法允许我们绑定上下文，它返回一个新的方法且上下文绑定为我们传递给 `bind` 函数的内容。
 
-```plain_text
+```text
 const sayGreeting = {
     name: "Parwinder",
     hello: function() {
@@ -71,7 +71,7 @@ console.log(hello()); // Hello, Parwinder
 
 上面的所有例子，数据的获取和方法的调用都在一个对象上 bind 的作用并不明显。可有时候当你需要向一个对象借一个方法但运行上下文需要在另一个对象中时，你就需要使用 `bind`。
 
-```plain_text
+```text
 const sayGreeting = {
     name: "Parwinder",
     hello: function () {
@@ -94,7 +94,7 @@ console.log(hello()); // Hello, Lauren
 
 `call` 和 `apply` 与 `bind` 是有区别的，`bind` 返回一个新的方法而 `call` 和 `apply` 则立即调用执行方法。`call` 把 `this` 作为第一个参数，其他参数需要一个个的传递。它们都会传递到我们调用的函数中：
 
-```plain_text
+```text
 const sayGreeting = {
     name: "Parwinder",
     hello: function () {
@@ -107,7 +107,7 @@ console.log(sayGreeting.hello.call(sayGreeting)); // Hello, Parwinder
 
 带有其它参数：
 
-```plain_text
+```text
 const sayGreeting = {
     name: "Parwinder",
     hello: function (trait, color) {
@@ -123,7 +123,7 @@ console.log(sayGreeting.hello.call(sayGreeting, "like", "red"));
 
 尽管 `apply` 和 `call` 类似都是直接执行函数，但它接受的是一个数组作为第二个参数而不是逗号分隔的值。
 
-```plain_text
+```text
 const sayGreeting = {
     name: "Parwinder",
     hello: function () {
@@ -136,7 +136,7 @@ console.log(sayGreeting.hello.apply(sayGreeting)); // Hello, Parwinder
 
 当没有其余参数时 `apply` 和 `call` 没有区别，但是当我们有其余参数时，使用方法就有点区别：
 
-```plain_text
+```text
 const sayGreeting = {
     name: "Parwinder",
     hello: function (trait, color) {

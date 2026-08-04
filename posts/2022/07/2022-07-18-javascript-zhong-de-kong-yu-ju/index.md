@@ -19,7 +19,7 @@ tags:
 
 一个典型的案例就是创建一个没有循环体的循环。
 
-```plain_text
+```text
 const arr = [1, 2, 3, 4, 5];
 
 for (i = 0; i < arr.length; arr[i++] = 0) ;
@@ -29,7 +29,7 @@ console.log(arr); // [ 0, 0, 0, 0, 0 ]
 
 当你需要空语句的时候，写下注释是一个好习惯。
 
-```plain_text
+```text
 const arr = [1, 2, 3, 4, 5];
 
 for (i = 0; i < arr.length; arr[i++] = 0) /* empty */ ;
@@ -39,7 +39,7 @@ console.log(arr); // [ 0, 0, 0, 0, 0 ]
 
 另一个使用空语句的例子是链式 `if-else`。
 
-```plain_text
+```text
 const name = "Lauren";
 
 if (name === "Parwinder")

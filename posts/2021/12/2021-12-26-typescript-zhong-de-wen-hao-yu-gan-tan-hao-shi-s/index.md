@@ -13,7 +13,7 @@ tags:
 
 三元运算符
 
-```plain_text
+```text
 // 当 isNumber(input) 为 True 是返回 ? : 之间的部分； isNumber(input) 为 False 时
 // 返回 : ; 之间的部分
 const a = isNumber(input) ? input : String(input);
@@ -21,7 +21,7 @@ const a = isNumber(input) ? input : String(input);
 
 参数
 
-```plain_text
+```text
 // 这里的 ？表示这个参数 field 是一个可选参数
 function getUser(user: string, field?: string) {
 }
@@ -29,7 +29,7 @@ function getUser(user: string, field?: string) {
 
 成员
 
-```plain_text
+```text
 // 这里的？表示这个name属性有可能不存在
 class A {
   name?: string
@@ -42,7 +42,7 @@ interface B {
 
 安全链式调用
 
-```plain_text
+```text
 // 这里 Error对象定义的stack是可选参数，如果这样写的话编译器会提示
 // 出错 TS2532: Object is possibly 'undefined'.
 return new Error().stack.split('\n');
@@ -61,7 +61,7 @@ return err.stack && err.stack.split('\n');
 
 一元运算符
 
-```plain_text
+```text
 // ! 就是将之后的结果取反，比如：
 // 当 isNumber(input) 为 True 时返回 False； isNumber(input) 为 False 时返回True
 const a = !isNumber(input);
@@ -79,7 +79,7 @@ interface B {
 
 强制链式调用
 
-```plain_text
+```text
 // 这里 Error对象定义的stack是可选参数，如果这样写的话编译器会提示
 // 出错 TS2532: Object is possibly 'undefined'.
 new Error().stack.split('\n');

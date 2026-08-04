@@ -25,7 +25,7 @@ Echarts 关于标注有一个大小设置：
 
 看到可以接收一个函数，我们就可以根据数值的长度来计算标注的大小：
 
-```plain_text
+```text
 markPoint:{
     // 根据当前某项数据确定标注容器宽高。若为0，固定为30；若非0，其数值位数少于等于4位，固定为 60 ，否则 位数*14 作为其宽高
     symbolSize: (e, e1) => e ? e.toString().length <= 4 ? 60 : e.toString().length * 14 : 30,

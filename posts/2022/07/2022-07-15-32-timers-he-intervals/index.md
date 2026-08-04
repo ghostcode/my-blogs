@@ -22,7 +22,7 @@ tags:
 
 Timers 是使用 `setTimeout` 来实现的：
 
-```plain_text
+```text
 setTimeout(() => {
     console.log("hello");
 }, 2000);
@@ -36,7 +36,7 @@ setTimeout(() => {
 
 Intervals 是使用 `setInterval` 来实现的。
 
-```plain_text
+```text
 setInterval(() => {
     console.log("hello");
 }, 2000);
@@ -50,7 +50,7 @@ setInterval(() => {
 
 清空定时器使用 `clearTimeout`，清空间隔定时器使用 `clearInterval`。
 
-```plain_text
+```text
 const intervalId = setInterval(() => {
     console.log("hello");
 }, 2000);

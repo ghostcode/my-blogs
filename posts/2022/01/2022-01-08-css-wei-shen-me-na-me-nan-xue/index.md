@@ -137,7 +137,7 @@ P.S. 有些前端老手已经能「感性」地理解 width: auto 的意义，�
 
 还有一些很常见的例子我就不一一详细列举了：
 
-```plain_text
+```text
 1. border、padding、overflow、display:table、display:inline-block 会影响 margin 
 2. position: absolute 会影响 display 和 float
 3. transform 会影响 z-index 

@@ -11,7 +11,7 @@ coverImage: "16405296505629.jpg"
 
 最近在做一个轮播图组件，当我想动态绑定src引入图片的时候，我使用了require对资源进行引用。
 
-```plain_text
+```text
 <CarouselItem v-for="(item,index) of carouselData" :key="index">
     <img :src="require(`../../lib/Carousel/assets/${item.img_name}`)" />
 </CarouselItem>
@@ -29,7 +29,7 @@ coverImage: "16405296505629.jpg"
 
 template
 
-```plain_text
+```text
 <CarouselItem v-for="(item,index) of carouselData" :key="index">
     <img :src="getImageUrl(item.img_name)" />
 </CarouselItem>
@@ -37,7 +37,7 @@ template
 
 script
 
-```plain_text
+```text
 setup() {
     const getImageUrl = (name) => {
         return new URL(`../../lib/Carousel/assets/${name}`, import.meta.url).href

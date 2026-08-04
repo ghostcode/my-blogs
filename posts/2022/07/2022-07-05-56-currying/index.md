@@ -17,7 +17,7 @@ Curring 是一项把接受多个参数的函数转变为多个只接受一个参
 
 让我们以接受两个参数的函数为例：
 
-```plain_text
+```text
 const multiply = (a, b) => {
     return a * b;
 }
@@ -27,7 +27,7 @@ console.log(multiply(4, 3)); // 12
 
 我们将会把这个函数转变为一系列函数且每个函数只接受一个参数：
 
-```plain_text
+```text
 const multiply = (a) => {
     return (b) => {
         return a * b;
@@ -39,7 +39,7 @@ console.log(multiply(4)(3)); // 12
 
 简写形式：
 
-```plain_text
+```text
 const multiply = a => b => a * b;
 console.log(multiply(4)(3)); // 12
 ```

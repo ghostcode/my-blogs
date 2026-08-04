@@ -32,13 +32,13 @@ tags:
 
 preload 是一个新的 Web 标准，在页面生命周期中提前加载你指定的资源，同时确保在浏览器的主要渲染机制启动之前。这样就可以保证了其不会阻止浏览器的渲染并提前加载资源以此来提高性能。通常使用 preload 是用来加载图片、CSS、JavaScript和字体文件。preload 的语法和加载 CSS 类似：
 
-```plain_text
+```text
 <link rel="stylesheet" href="styles/main.css"> // 加载CSS
 ```
 
 除了要把 rel 改为 preload ，同时还要指定 as 属性，下面是一个简单的例子：
 
-```plain_text
+```text
 <head>
   <meta charset="utf-8">
   <title>JS and CSS preload example</title>
@@ -70,13 +70,13 @@ preload 支持如下资源的加载：
 
 若你加载了一个 CORS 开启的资源，必须要加上 crossorigin 属性：
 
-```plain_text
+```text
 <link rel="preload" href="https://example.com/fonts/font.woff" as="font" crossorigin>
 ```
 
 除了使用 html 标签来使用 preload，还可以使用如下方式：
 
-```plain_text
+```text
 <script>
 var res = document.createElement("link");
 res.rel = "preload";
@@ -86,7 +86,7 @@ document.head.appendChild(res);
 </script>
 ```
 
-```plain_text
+```text
 Link: <https://example.com/other/styles.css>; rel=preload; as=style
 ```
 
@@ -98,12 +98,12 @@ preload 的浏览器支持情况如下：
 
 1.浏览器使用 preload 加载资源的时候并没有执行里面的代码。比如 ：
 
-```plain_text
+```text
 //myscript.js
 alert(1)
 ```
 
-```plain_text
+```text
 <link rel="preload" href="myscript.js" as="script">
 ```
 
@@ -121,7 +121,7 @@ prefetch 是提示浏览器，用户在下次导航时可能会使用的资源�
 
 使用方式如下：
 
-```plain_text
+```text
 <link rel="prefetch" href="/myscript.js" as="script">
 
 <script>
@@ -133,7 +133,7 @@ document.head.appendChild(res);
 </script>
 ```
 
-```plain_text
+```text
 Link: <https://example.com/other/styles.css>; rel=prefetch; as=style
 ```
 

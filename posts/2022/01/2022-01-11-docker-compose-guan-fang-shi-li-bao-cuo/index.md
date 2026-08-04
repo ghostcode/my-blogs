@@ -17,7 +17,7 @@ coverImage: "16418966124273.jpg"
 
 **1\. Docker file 报错**
 
-```plain_text
+```text
 FROM requires either one or three arguments
 ```
 
@@ -25,7 +25,7 @@ FROM requires either one or three arguments
 
 改为：
 
-```plain_text
+```text
 # 使用基础镜像 Python 3.4
 FROM python:3.6-alpine         
 # 将当前目录映射到镜像`/code`目录下     
@@ -56,7 +56,7 @@ Python 代码添加下面红色框就行：
 
 之后再执行：
 
-```plain_text
+```text
 docker-compose up
 ```
 

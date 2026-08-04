@@ -61,14 +61,14 @@ tags:
 
 与模型和接口相关的代码如下：
 
-```plain_text
+```text
 export interface Warrior {
   ATTACK_BASE: number;
   attack(): number;
 }
 ```
 
-```plain_text
+```text
 import { Warrior } from '../interfaces/warrior.interface';
 
 export class Saiyan implements Warrior {
@@ -79,7 +79,7 @@ export class Saiyan implements Warrior {
 }
 ```
 
-```plain_text
+```text
 import { Warrior } from '../interfaces/warrior.interface';
 
 export class Namekian implements Warrior {
@@ -90,7 +90,7 @@ export class Namekian implements Warrior {
 }
 ```
 
-```plain_text
+```text
 export class Android {
   public punch(): number {
     return 10;
@@ -105,7 +105,7 @@ export class Android {
 
 就像你看到的 `Android` 类并没有实现 warrior 的接口。所以，`AndroidAdapter` 类就是用来解决此问题的。
 
-```plain_text
+```text
 import { Warrior } from '../interfaces/warrior.interface';
 import { Android } from './android.model';
 
@@ -122,7 +122,7 @@ export class AndroidAdapter implements Warrior {
 
 最后，用户端/上下文若想使用这三个类，就像下面的代码一样，需要 `AndroidAdapter` 和 `Saiyan` 、`Namekian` 一起使用。
 
-```plain_text
+```text
 import { Saiyan } from './models/saiyan.model';
 import { Namekian } from './models/namekian';
 import { AndroidAdapter } from './models/android-adapter.model';
@@ -147,7 +147,7 @@ console.log(`C17 attack: ${C17.attack()}`);
 
 每个类有一个新的适配器类，适配器类包含最初的对象和从接口实现的方法，这个例子的代码很简单：
 
-```plain_text
+```text
 export class Human {
   public sharedPower(): number {
     return 10;
@@ -170,7 +170,7 @@ export class Saiyan {
 
 以及它们各自的适配器如下：
 
-```plain_text
+```text
 import { PureRace } from '../interfaces/pure-race.interface';
 import { Human } from './human.model';
 
@@ -209,7 +209,7 @@ export class SaiyanAdapter implements PureRace {
 
 最后，所有的对象都在为打击邪恶和实现伟大的力量贡献能量。
 
-```plain_text
+```text
 import { Saiyan } from './models/saiyan.model';
 import { Namekian } from './models/namekian';
 import { Human } from './models/human.model';

@@ -14,7 +14,7 @@ tags:
 
 检测一个值是否为数组有几种方法？今天我们就来聊聊，在 JavaScript 中检测数据类型的一般有 typeof 和 instanceof 两个运算符。但是 typeof 在检测数组时：
 
-```plain_text
+```text
 typeof []
 typeof Array(3)
 typeof new Array(3)
@@ -22,7 +22,7 @@ typeof new Array(3)
 
 返回的全是："object"，所以使用 typeof 是不能检测的。当然 instanceof 是可以检测的，但它是有局限性的后面会说明，那除了 instanceof 还有别的方法吗？这次我总结了4种方法：
 
-```plain_text
+```text
 Array.isArray(value)
 value instanceof Array （ Object.getPrototypeOf(value) == Array.prototype ）
 value.constructor == Array
@@ -31,19 +31,19 @@ Object.prototype.toString.call(value) == "[object Array]"
 
 下面我们依次来说下：
 
-```plain_text
+```text
 Array.isArray:
 ```
 
 语法：
 
-```plain_text
+```text
 Array.isArray(value)
 ```
 
 实例：
 
-```plain_text
+```text
 // all following calls return true
 Array.isArray([]);
 Array.isArray([1]);
@@ -72,19 +72,19 @@ Array.isArray({ __proto__: Array.prototype });
 
 这也是现在推荐的检测值为数组的方法。
 
-```plain_text
+```text
 instanceof:
 ```
 
 语法：
 
-```plain_text
+```text
 object instanceof constructor
 ```
 
 实例：
 
-```plain_text
+```text
 const array = [1, 2, 3];
 const object = { message: 'Hello!' };
 const string = 'Hello!';
@@ -101,7 +101,7 @@ empty  instanceof Array; // => false
 
 instanceof 的原理其实就是寻找构造函数的原型是否出现在被检测值的原型链上，可以使用 Object.getPrototypeOf 获取原型：
 
-```plain_text
+```text
 function C() {}
 function D() {}
 
@@ -113,7 +113,7 @@ Object.getPrototypeOf(o) == C.prototype // true
 
 但 instanceof 有个弊端，在多上下文也就是存在 frames 或 windows 时：
 
-```plain_text
+```text
 let iframeEl = document.createElement('iframe')
 document.body.appendChild(iframeEl)
 iframeArray = window.frames[window.frames.length - 1].Array
@@ -127,7 +127,7 @@ arr2 instanceof Array  // true
 
 究其原因是：
 
-```plain_text
+```text
 Array.prototype != iframeArray.prototype
 ```
 
@@ -135,19 +135,19 @@ Array.prototype != iframeArray.prototype
 
 语法：
 
-```plain_text
+```text
 value.constructor
 ```
 
 实例：
 
-```plain_text
+```text
 value.constructor == Array
 ```
 
 同样和 instanceof 有类似的问题：
 
-```plain_text
+```text
 let iframeEl = document.createElement('iframe')
 document.body.appendChild(iframeEl)
 iframeArray = window.frames[window.frames.length - 1].Array
@@ -162,19 +162,19 @@ Object.prototype.toString
 
 语法：
 
-```plain_text
+```text
 Object.prototype.toString.call(value)
 ```
 
 实例：
 
-```plain_text
+```text
 Object.prototype.toString.call(value) == "[object Array]"
 ```
 
 此方法还是比较老牌的没有多上下文问题，在 Array.isArray 没有的情况下建议选择该方法：
 
-```plain_text
+```text
 if (!Array.isArray) {
   Array.isArray = function(arg) {
     return Object.prototype.toString.call(arg) === '[object Array]';
@@ -188,7 +188,7 @@ if (!Array.isArray) {
 
 1. 特征检测，带有 concat 和 unshift 方法的为数组类型
 
-```plain_text
+```text
 var nativeIsArray = Array.isArray,
 
 _.isArray = nativeIsArray || function(obj) {
@@ -198,7 +198,7 @@ _.isArray = nativeIsArray || function(obj) {
 
 2. toString
 
-```plain_text
+```text
 var nativeIsArray = Array.isArray
 
 function tagTester(name) {
@@ -212,7 +212,7 @@ var isArray = nativeIsArray || tagTester('Array');
 
 **jquery**：
 
-```plain_text
+```text
 jQuery.each("Boolean Number String Function Array Date RegExp Object Error".split(" "), function(i, name) {
   class2type[ "[object " + name + "]" ] = name.toLowerCase();
 });

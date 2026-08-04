@@ -23,7 +23,7 @@ tags:
 
 根据传入的参数创建数组
 
-```plain_text
+```text
 const x = Array.of("Parwinder", "Bhagat");
 console.log(x); // [ 'Parwinder', 'Bhagat' ] 
 
@@ -35,7 +35,7 @@ console.log(y); // [ 'P', 'a', 'r', 'w', 'i', 'n', 'd', 'e', 'r' ]
 
 **注意:** 此方法与 Array 构造函数创建数组是有区别的，当只有一个参数时 Array 构造函数返回一个包含 n 个 undefined 的数组，而 Array.of 只返回一个包含那个参数的数组：
 
-```plain_text
+```text
 Array.of(7); // [7]
 Array(7); // array of 7 empty slots
 
@@ -45,7 +45,7 @@ Array(1, 2, 3);    // [1, 2, 3]
 
 polyfill:
 
-```plain_text
+```text
 if (!Array.of) {
   Array.of = function () {
     return Array.prototype.slice.call(arguments);
@@ -57,7 +57,7 @@ if (!Array.of) {
 
 根据一个长度、类目、类数组或者可迭代的对象来创建数组。
 
-```plain_text
+```text
 const x = Array.from({ length: 3 });
 console.log(x); // [ undefined, undefined, undefined ]
 
@@ -76,7 +76,7 @@ console.log(y); // [ 0, 1, 2 ]
 
 polyfill:
 
-```plain_text
+```text
 if (!Array.from) {
   Array.from = (function () {
     var toStr = Object.prototype.toString;
@@ -171,7 +171,7 @@ if (!Array.from) {
 
 **typeof** 一个数组返回的是 **object** ，这就是为何 isArray 出现的原因。
 
-```plain_text
+```text
 const x = ["Hello", "World"];
 console.log(Array.isArray(x)); // true
 
@@ -181,7 +181,7 @@ console.log(Array.isArray(y)); // false
 
 polyfill:
 
-```plain_text
+```text
 if (!Array.isArray) {
     Array.isArray = function(arg) {
       return Object.prototype.toString.call(arg) === '[object Array]';

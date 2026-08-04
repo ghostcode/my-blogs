@@ -32,7 +32,7 @@ tags:
 
 publick 是 JavaScript 中默认的，如果从对象上可以获取的东西，那也可以从它的实例上获取。
 
-```plain_text
+```text
 const myObject = {
     name: "Parwinder",
     sayMyName: function () {
@@ -46,7 +46,7 @@ console.log(myObject.sayMyName()); // Parwinder
 
 上面的例子中，我可以获取属性和方法不会产生任何问题，若你更倾向类语法：
 
-```plain_text
+```text
 class ObjectCreator {
     name;
 
@@ -68,7 +68,7 @@ console.log(myObject.sayMyName()); // Parwinder
 
 JavaScript 中有很多方法创建私有变量，第一个是闭包：
 
-```plain_text
+```text
 function carMonitor() {
     var speed = 0;
 
@@ -94,7 +94,7 @@ car 和 redCar 各自维护它们自己的 `speed` 变量并且外部无法获�
 
 第二个方法就是使用 `#` 符号。
 
-```plain_text
+```text
 class ObjectCreator {
     #meaningOfLife;
 
@@ -128,7 +128,7 @@ console.log(myObject.#returnAMessage); // SyntaxError
 
 若你有别的方法实现，请分享一下！
 
-```plain_text
+```text
 class NameGenerator {
     _name;
 

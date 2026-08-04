@@ -20,7 +20,7 @@ tags:
 
 [https://echarts.apache.org/zh/api.html#echartsInstance.setOption](https://echarts.apache.org/zh/api.html#echartsInstance.setOption)
 
-```plain_text
+```text
 myEchart.setOption({
     ...
 })
@@ -28,7 +28,7 @@ myEchart.setOption({
 
 其实 `setOption` 还有很多参数，来辅助 echart 合并我们的参数：
 
-```plain_text
+```text
 (option: Object, notMerge?: boolean, lazyUpdate?: boolean)
 or
 (option: Object, opts?: {
@@ -40,13 +40,13 @@ or
 
 调用方式举例：
 
-```plain_text
+```text
 chart.setOption(option, notMerge, lazyUpdate);
 ```
 
 或：
 
-```plain_text
+```text
 chart.setOption(option, {
     notMerge: ...,
     lazyUpdate: ...,
@@ -56,7 +56,7 @@ chart.setOption(option, {
 
 或：
 
-```plain_text
+```text
 chart.setOption(option, {
     replaceMerge: ['xAxis', 'yAxis', 'series']
 });
@@ -66,7 +66,7 @@ chart.setOption(option, {
 
 解决本次问题就可以使用 `replaceMerge`：
 
-```plain_text
+```text
 chart.setOption({...},{
     replaceMerge:['series']
 });
@@ -80,7 +80,7 @@ chart.setOption({...},{
 
 [https://echarts.apache.org/zh/api.html#echartsInstance.clear](https://echarts.apache.org/zh/api.html#echartsInstance.clear)
 
-```plain_text
+```text
 chart.clear();
 chart.setOption({})
 ```

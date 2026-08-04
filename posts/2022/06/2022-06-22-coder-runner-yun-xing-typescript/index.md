@@ -20,13 +20,13 @@ tags:
 
 全局安装：
 
-```plain_text
+```text
 npm install -g typescript
 ```
 
 然后在 vscode 的 settings.json 中添加：
 
-```plain_text
+```text
 // 指定解释器
 "code-runner.executorMap": {
     "typescript": "tsc $fileName && node $fileNameWithoutExt.js"
@@ -41,7 +41,7 @@ npm install -g typescript
 
 2. 使用 ts-node
 
-```plain_text
+```text
 npm install -g ts-node
 ```
 
@@ -51,7 +51,7 @@ npm install -g ts-node
 
 需要在执行的目录创建一个 tsconfig.json 文件且把 `dom` 添加到 lib 下：
 
-```plain_text
+```text
 {
     "compilerOptions": {
         "rootDir": "src",

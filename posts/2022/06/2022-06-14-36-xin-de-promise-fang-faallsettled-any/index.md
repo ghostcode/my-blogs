@@ -31,7 +31,7 @@ ES2020/ES11 引入了 `Promise.allSettled`，它确实很新同时使用的时�
 
 另一方面， `promise.allSettled` 会等到所有的 promise 完成并返回所有输入 promise 返回的结果。当异步的 promise 之间不互相依赖可以使用 `promise.allSettled`，同时你可以重试失败的 promise。如果你的过程依赖所有的异步任务都成功才能继续，则使用 `promise.all`。
 
-```plain_text
+```text
 const promise1 = Promise.resolve("Parwinder");
 const promise2 = new Promise((resolve) => {
     setTimeout(() => {
@@ -48,7 +48,7 @@ Promise.allSettled([promise1, promise2, promise3, promise4]).then((data) => {
 
 一旦四个 promise 结束，`allSettled` 将会返回结果到 then 的回调函数中，将会输出如下：
 
-```plain_text
+```text
 [{
   status: "fulfilled",
   value: "Parwinder"
@@ -72,7 +72,7 @@ Promise.allSettled([promise1, promise2, promise3, promise4]).then((data) => {
 
 `Promise.any` 与 `Promise.all` 完全相反。
 
-```plain_text
+```text
 const promise1 = Promise.resolve("Parwinder");
 const promise2 = new Promise((resolve) => {
     setTimeout(() => {
@@ -89,7 +89,7 @@ Promise.any([promise1, promise2, promise3, promise4]).then((data) => {
 
 全部错误的 promise 例子：
 
-```plain_text
+```text
 const promise1 = Promise.reject("Parwinder");
 const promise2 = new Promise((resolve,reject) => {
     setTimeout(() => {

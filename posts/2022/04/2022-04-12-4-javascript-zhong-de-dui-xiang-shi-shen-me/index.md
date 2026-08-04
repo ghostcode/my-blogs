@@ -21,7 +21,7 @@ tags:
 
 对象是键值对的形式，key 是对 value 的引用。下面看一下例子：
 
-```plain_text
+```text
 const person = {
     firstName: "Parwinder",
     lastName: "Bhagat",
@@ -43,7 +43,7 @@ const person = {
 
 为了获取对象里的值，你需要引用 key 来寻找。例如：
 
-```plain_text
+```text
 console.log(person.firstName); // Parwinder
 console.log(person.lastName); // Bhagat
 console.log(person.age); // 33
@@ -54,13 +54,13 @@ You can also refer
 
 你同样可以使用中括号形式来获取值：
 
-```plain_text
+```text
 console.log(person["age"]); // 33
 ```
 
 > 注意：点语法是首选存取方式，除非访问属性时必须使用变量：key 包含导致语法错误的字符或关键字、保留字时。
 
-```plain_text
+```text
 console.log(person["my name"]); // 
 ```
 
@@ -68,7 +68,7 @@ console.log(person["my name"]); //
 
 就像给变量赋值一样，你可以给对象中的 key 赋值任何类型的值。在我上面的例子中，我为 key 赋值了 字符串、数字、数组和对象类型。
 
-```plain_text
+```text
 person.firstName = "Julius";
 person.lastName = "Caesar";
 person.age = 48;
@@ -88,7 +88,7 @@ person.vehicles = null;
 
 使用 **delete** 操作符：
 
-```plain_text
+```text
 delete(person.age);
 console.log(person.name); // Julius
 console.log(person.age); // undefined
@@ -98,7 +98,7 @@ console.log(person.age); // undefined
 
 当然可以
 
-```plain_text
+```text
 person.greeting = function(greeting = "Hola") {
     return `${greeting} ${this.firstName}`;
 };

@@ -20,7 +20,7 @@ tags:
 
 我们使用 `new` 关键字来创建类的实例。若我们想继承基础类，我们可以通过 `extends` 关键字。
 
-```plain_text
+```text
 class Person {
     name;
     age;
@@ -41,7 +41,7 @@ console.log(person.getName()); // Parwinder
 
 我们使用 `extend` 来继承 Person 类：
 
-```plain_text
+```text
 class Person {
     name;
     age;
@@ -93,19 +93,19 @@ mixin 是一个类且具有能使我们从其它类获取所需而不需要继�
 
 - 类的继承
 
-```plain_text
+```text
 class B extends A {}
 ```
 
 - 通过 mixin 继承
 
-```plain_text
+```text
 class B extends A with M1 {}
 ```
 
 - 从多个 mixins 继承
 
-```plain_text
+```text
 class B extends A with M1, M2, M3 {}
 ```
 
@@ -115,7 +115,7 @@ mixins的完整秘诀在于Object.assign!
 
 ### 对象
 
-```plain_text
+```text
 const employee = {
     name: "John Smith",
     age: 30,
@@ -142,7 +142,7 @@ console.log(employeeProfile);
 
 控制台将会输出类似下面的内容：
 
-```plain_text
+```text
 { name: 'John Smith',
   age: 30,
   gender: 'male',
@@ -160,7 +160,7 @@ console.log(employeeProfile);
 
 ## 类
 
-```plain_text
+```text
 let employeeDetails = {
     returnName() {
         console.log(`The employee is ${this.name}`);

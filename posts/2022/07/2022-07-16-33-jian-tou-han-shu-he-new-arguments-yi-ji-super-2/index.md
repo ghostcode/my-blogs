@@ -23,7 +23,7 @@ tags:
 
 `arguments` 对象是一个类数组使我们可以获取所有传递给函数的参数。
 
-```plain_text
+```text
 function addThreeNumbers(a, b, c) {
     console.log(arguments.length); // 3
     console.log(arguments[0]); // 4
@@ -37,7 +37,7 @@ console.log(addThreeNumbers(4, 17, 22)); // 43
 
 箭头函数的参数是对作用域参数的引用。
 
-```plain_text
+```text
 const bar = x => console.log(arguments);
 
 console.log(bar()); // Uncaught ReferenceError: arguments is not defined
@@ -45,7 +45,7 @@ console.log(bar()); // Uncaught ReferenceError: arguments is not defined
 
 我们可以通过替代方法解决此问题，当你需要获取参数时，使用 `rest` 操作符。
 
-```plain_text
+```text
 const addThreeNumbers = (...args) => {
     console.log(args.length); // 3
     console.log(args[0]); // 4
@@ -59,7 +59,7 @@ console.log(addThreeNumbers(4, 17, 22)); // 43
 
 你可以通过解构使代码更简洁。
 
-```plain_text
+```text
 const addThreeNumbers = (...args) => {
 
     const [a, b, c] = args;
@@ -79,7 +79,7 @@ console.log(addThreeNumbers(4, 17, 22)); // 43
 
 箭头函数不能用作构造器，当和 new 一起使用时会报错。
 
-```plain_text
+```text
 const foo = () => { };
 const bar = new foo(); // foo is not a constructor
 ```
@@ -90,7 +90,7 @@ const bar = new foo(); // foo is not a constructor
 
 按照 ES 规范箭头函数不能与 `super` 关键字一起使用。
 
-```plain_text
+```text
 class Base {
     public foo = () => {
         console.log("Hello");
@@ -106,7 +106,7 @@ class Child extends Base {
 
 然而，在这种场景下使用常规的函数。
 
-```plain_text
+```text
 class Base {
     public foo() {
         console.log("Hello");
@@ -124,7 +124,7 @@ class Child extends Base {
 
 - 箭头函数没有 `prototype` 属性
 
-```plain_text
+```text
 var Foo = () => { };
    console.log(Foo.prototype); // undefined
 ```

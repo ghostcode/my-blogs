@@ -17,7 +17,7 @@ tags:
 
 `any` 类型的变量可以被赋值任何值：
 
-```plain_text
+```text
 let myVar:any = 0;
 myVar = '1';
 myVar = false;
@@ -29,7 +29,7 @@ TypeScript (3.0+ 以上版本)还提供了一个特殊的类型 `unknown`，类�
 
 > TypeScript 3.0 introduces a new top type unknown. unknown is the type-safe counterpart of any. Anything is assignable to unknown, but unknown isn’t assignable to anything but itself and any without a type assertion or a control flow based narrowing. Likewise, no operations are permitted on an unknown without first asserting or narrowing to a more specific type.
 
-```plain_text
+```text
 let myVar:unknown = 0;
 myVar = '1';
 myVar = false;
@@ -45,7 +45,7 @@ myVar = false;
 
 我们使 `invokeAnything()` 的参数为 `any` 类型：
 
-```plain_text
+```text
 function invokeAnything(callback: any) {
   callback();
 }
@@ -65,7 +65,7 @@ invokeAnything(1);
 
 我们来把 `callback` 参数的类型从 `any` 改为 `unknown`，然后看看发生了什么：
 
-```plain_text
+```text
 function invokeAnything(callback: unknown) {
   callback();
 Object is of type 'unknown'.
@@ -78,7 +78,7 @@ invokeAnything(1);
 
 在使用 `unknown` 类型的变量之前，你需要进行类型校验。在这个例子中，你需要简单的校验 `callback` 是否为函数类型：
 
-```plain_text
+```text
 function invokeAnything(callback: unknown) {
   if (typeof callback === 'function') {
     callback();
@@ -106,7 +106,7 @@ invokeAnything(1);
 
 `unknown` 的例子：
 
-```plain_text
+```text
 function invokeAnything(callback: unknown) {
   if (typeof callback === 'function') {
     callback();
@@ -120,7 +120,7 @@ invokeAnything(1);
 
 `any` 的例子：
 
-```plain_text
+```text
 function invokeAnything(callback: any) {
   callback();
 }

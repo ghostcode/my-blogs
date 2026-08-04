@@ -32,7 +32,7 @@ tags:
 
 根据不同的评分等级，计算不同的年终奖。
 
-```plain_text
+```text
 function getBonus(level, salary) {
   if (level === 'S') {
     return salary * 4
@@ -56,7 +56,7 @@ function getBonus(level, salary) {
 
 1. 拆分
 
-```plain_text
+```text
 function sLevel(salary) {
   return salary * 4
 }
@@ -92,7 +92,7 @@ getBonus('S',1000)
 
 我们要始终记住设计模式的主题：**将不变的部分和变化的部分隔开**，这里变化的部分是计算奖金的逻辑，不变的是根据等级调用不同的计算逻辑，getBonus 里主要是完成了：等级-计算奖金函数的映射，那 JavaScript 中对象具有映射能力：
 
-```plain_text
+```text
 
 let strategies = {
   'S': function (salary) {
@@ -118,7 +118,7 @@ getBonus('S',1000)
 
 此时再需要加等级 D 也不会到 getBonus 中修改，所以也不会增加那里的代码逻辑，真是实现了单一职责。
 
-```plain_text
+```text
 strategies.D = function (salary) {
   return salary * 0.9
 }

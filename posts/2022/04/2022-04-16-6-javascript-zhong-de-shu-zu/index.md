@@ -23,7 +23,7 @@ JavaScript 中的数组是一种用于存储多个元素或顺序重要的一种
 
 ### 如何创建一个数组？
 
-```plain_text
+```text
 // Using the square bracket notation
 const carArray = ["Honda", "BMW", "Ferrari", 27, true];
 
@@ -37,21 +37,21 @@ const bikeArray = new Array("Honda", "Ducati", "Yamaha");
 
 因为 **typeof** 数组返回的是对象，当你执行以下操作时：
 
-```plain_text
+```text
 const carArray = ["Honda", "BMW", "Ferrari", 27, true];
 console.log(typeof(carArray)); // output will be object!
 ```
 
 你应该按照下面的做：
 
-```plain_text
+```text
 const carArray = ["Honda", "BMW", "Ferrari", 27, true];
 console.log(Array.isArray(carArray)); // true
 ```
 
 我们同样可以这样：
 
-```plain_text
+```text
 const carArray = ["Honda", "BMW", "Ferrari", 27, true];
 carArray instanceof Array; // true
 ```
@@ -60,7 +60,7 @@ carArray instanceof Array; // true
 
 答案是：下标。
 
-```plain_text
+```text
 const carArray = ["Honda", "BMW", "Ferrari", 27, true];
 console.log(carArray[2]); // Ferrari
 ```
@@ -71,7 +71,7 @@ console.log(carArray[2]); // Ferrari
 
 修改元素就像你从数组中获取元素一样，都可以通过下标：
 
-```plain_text
+```text
 const carArray = ["Honda", "BMW", "Ferrari", 27, true];
 carArray[2] = "Mazda";
 console.log(carArray); // [ 'Honda', 'BMW', 'Mazda', 27, true ] 
@@ -81,14 +81,14 @@ console.log(carArray); // [ 'Honda', 'BMW', 'Mazda', 27, true ] 
 
 使用 **length** 属性获得：
 
-```plain_text
+```text
 const carArray = ["Honda", "BMW", "Ferrari", 27, true];
 console.log(carArray.length); // 5
 ```
 
 若要获取最后一个元素，你可以这样：
 
-```plain_text
+```text
 const carArray = ["Honda", "BMW", "Ferrari", 27];
 console.log(carArray[carArray.length - 1]); // 27
 ```
@@ -99,7 +99,7 @@ console.log(carArray[carArray.length - 1]); // 27
 
 1. Push: 向数组末尾添加元素
 
-```plain_text
+```text
 const carArray = ["Honda", "BMW", "Ferrari", 27, true];
 carArray.push("Mazda");
 console.log(carArray); // [ 'Honda', 'BMW', 'Ferrari', 27, true, 'Mazda' ] 
@@ -107,7 +107,7 @@ console.log(carArray); // [ 'Honda', 'BMW', 'Ferrari', 27, true, 'Mazda' ] 
 
 2. Sort: 为数组排序，且会改变原数组
 
-```plain_text
+```text
 const carArray = ["Honda", "BMW", "Ferrari", 27, true];
 carArray.sort();
 console.log(x); // [ 27, 'BMW', 'Ferrari', 'Honda', true ] 
@@ -119,7 +119,7 @@ console.log(x); // [ 27, 'BMW', 'Ferrari', 'Honda', true ] 
 
 但 **new** 关键字有时候会表现和预期有差异：
 
-```plain_text
+```text
 let score = new Array(5, 10);
 console.log(score); // [ 5, 10 ]
 

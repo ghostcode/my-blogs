@@ -110,7 +110,7 @@ tsParticles: Particles, Confetti and Fireworks for Your Pages — 创建可自�
 Minimatch 6.2  
 ↳ 在 npm 中使用的 Glob 匹配器库。
 
-```plain_text
+```text
 minimatch("bar.foo", "*.foo")
 ```
 

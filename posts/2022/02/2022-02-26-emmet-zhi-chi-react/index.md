@@ -13,13 +13,13 @@ tags:
 
 html 中：
 
-```plain_text
+```text
 ul>li.test*3
 ```
 
 生成：
 
-```plain_text
+```text
 <ul>
     <li class="test"></li>
     <li class="test"></li>

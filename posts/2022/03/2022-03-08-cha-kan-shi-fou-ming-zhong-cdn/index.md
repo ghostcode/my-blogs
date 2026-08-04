@@ -26,7 +26,7 @@ tags:
 
 第一种：
 
-```plain_text
+```text
 ping example.aliyundoc.com
 ```
 
@@ -40,7 +40,7 @@ ping example.aliyundoc.com
 
 第三种：
 
-```plain_text
+```text
 curl -I example.aliyundoc.com/10.JPG
 ```
 

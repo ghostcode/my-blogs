@@ -18,7 +18,7 @@ JavaScript 中的类可以有静态方法和属性，这些都是类的成员而
 
 ## 静态方法
 
-```plain_text
+```text
 class Person {
     name;
     age;
@@ -50,7 +50,7 @@ console.log(employees);
 
 上面代码将会输出如下：
 
-```plain_text
+```text
 [ 
   { name: 'George', age: 18 },
   { name: 'Parwinder', age: 22 },
@@ -62,7 +62,7 @@ console.log(employees);
 
 记住静态方法只属于类，你不能像下面代码的最后两行那样书写。
 
-```plain_text
+```text
 class Person {
     name;
     age;
@@ -95,7 +95,7 @@ console.log(me.sayMyName); // undefined or Property 'sayMyName' is a static memb
 
 当我们想让一个字段只存在于类中而不是每个实例中时才使用静态字段，它可以被用来存储配置、端点（endpoints）、缓存等等。
 
-```plain_text
+```text
 class Base {
     static field = "Base Class";
 }
@@ -119,7 +119,7 @@ console.log(GrandChild.field); // Grand Child Class
 
 让我们一起来看看数组混排的例子，我可以创建一个接受数组的混排方法：
 
-```plain_text
+```text
 function shuffle(arr) {
     for (let i = arr.length - 1; i > 0; i--) {
         const random = Math.floor(Math.random() * (i + 1));
@@ -136,7 +136,7 @@ console.log(shuffle(input)); // [ 7, 8, 10, 3, 2, 9, 5, 1, 4, 6 ]
 
 我们可以将混排方法添加到原型上，然后就可以像使用内置方法一样了（pop、slice、sort）。
 
-```plain_text
+```text
 Array.prototype.shuffle = function () {
     let arr = this;
     for (let i = arr.length - 1; i > 0; i--) {

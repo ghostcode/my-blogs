@@ -22,7 +22,7 @@ JavaScript 中的每个对象都有一个隐藏的属性`[[Prototype]]`，它有
 
 ## 从对象继承属性
 
-```plain_text
+```text
 // declare an initial object animal with height and weight property
 let animal = {
     height: 5,
@@ -74,7 +74,7 @@ console.log(fish.hasOwnProperty("weight")); // false
 
 ## 通过构造函数来继承属性
 
-```plain_text
+```text
 let foo = function() {
     this.name = "Parwinder";
     this.age = 57;
@@ -104,7 +104,7 @@ console.log(bar.gender); // undefined
 
 无论方法是在对象或者原型链中发现的，`this` 永远指向点前面的对象。让我们来以一个例子来理解下：
 
-```plain_text
+```text
 const checkVotingRights = {
   age: 24,
   legalToVote: function() {
@@ -129,7 +129,7 @@ console.log(teenagerEligible.legalToVote()); // false
 
 无论何时我们从对象删除一个继承的属性时，它将会打印继承的值。
 
-```plain_text
+```text
 var a = {
     a: 1
 };
@@ -159,7 +159,7 @@ console.log(b.a); // undefined
 
 `for...in` 循环对象上的属性包括继承来的属性。
 
-```plain_text
+```text
 let animal = {
     height: 5,
     weight: 50

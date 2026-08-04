@@ -14,7 +14,7 @@ tags:
 
 正常情况下，切换分支命令：
 
-```plain_text
+```text
 git checkout branch-name
 ```
 
@@ -26,7 +26,7 @@ git checkout branch-name
 
 Git 2.13 以前的版本会比较麻烦：
 
-```plain_text
+```text
 $ git --version
 git version 2.12.2
 
@@ -61,7 +61,7 @@ nothing added to commit but untracked files present (use "git add" to track)
 
 移除那个目录并不困难，但是有一个目录在那儿会让人有一点困惑。 如果你移除它然后切换回有那个子模块的分支，需要运行 submodule update --init 来重新建立和填充。
 
-```plain_text
+```text
 $ git clean -fdx
 Removing CryptoLibrary/
 
@@ -79,7 +79,7 @@ Makefile	includes	scripts		src
 
 新版的 Git（>= 2.13）通过为 git checkout 命令添加 --recurse-submodules 选项简化了所有这些步骤， 它能为了我们要切换到的分支让子模块处于的正确状态。
 
-```plain_text
+```text
 $ git --version
 git version 2.13.3
 

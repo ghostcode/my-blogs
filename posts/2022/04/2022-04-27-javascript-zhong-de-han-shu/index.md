@@ -36,7 +36,7 @@ tags:
 
 函数有返回值：
 
-```plain_text
+```text
 function sum(a, b) {
     return a + b; // You return the value using return keyword
 }
@@ -49,7 +49,7 @@ console.log(y); // 16
 
 函数没有返回值：
 
-```plain_text
+```text
 console.log("Hello World!");
 // Hello World
 // undefined
@@ -61,7 +61,7 @@ console.log("Hello World!");
 
 你不是要经常写函数，JavaScript 自带了许多可以直接使用的方法。
 
-```plain_text
+```text
 console.log(parseInt()); // NaN (Not a number)
 console.log(parseInt("234xyz")); // 234, parseInt ignore non integer
 console.log(Math.random()); // 0.00746544513267
@@ -74,7 +74,7 @@ console.log(Date.now()); // 1590557812411
 
 当你使用 function 关键字声明了一个函数并且没有赋值给其他变量，这就是函数声明：
 
-```plain_text
+```text
 function greet(firstName = "new", lastName = "user") {
     return `Hello ${firstName} ${lastName}`;
 }
@@ -91,7 +91,7 @@ greet 函数就是函数声明的例子。
 
 当一个函数赋值给一个变量称为函数表达式。当调用一个函数表达式时，我们通常是在使用一个匿名函数（没有名字的函数）。
 
-```plain_text
+```text
 const greet = function (firstName = "new", lastName = "user") {
     return `Hello ${firstName} ${lastName}`;
 }
@@ -106,7 +106,7 @@ console.log(greet()); // Hello new user
 
 IIFE 是一个声明和执行同时发生的函数。通过匿名函数和小括号来创建，然后通过在其后增加一个小括号调用。
 
-```plain_text
+```text
 (function(name){ // function expression enclosed in ()
     console.log(`Hello ${name}`); // Hello Parwinder
 })("Parwinder"); // Immediately called by using () in the end. Yes we can pass arguments
@@ -116,7 +116,7 @@ IIFE 是一个声明和执行同时发生的函数。通过匿名函数和小括
 
 箭头函数是一个紧凑版的函数表达式，之所以称为箭头函数是因为使用了 **\=>** 标识。
 
-```plain_text
+```text
 const hello = () => {
   return "Hello World!";
 }
@@ -126,7 +126,7 @@ console.log(hello()); // Hello World
 
 如你所见，我们移出了 function 关键字但添加了一个 **\=>** 标识。我们可以使其更短小。
 
-```plain_text
+```text
 const hello = () => "Hello World!";
 console.log(hello()); // Hello World
 ```
@@ -135,14 +135,14 @@ console.log(hello()); // Hello World
 
 箭头函数同样可以接受参数。
 
-```plain_text
+```text
 const hello = (name) => `Hello ${name}`;
 console.log(hello("Parwinder")); // Hello Parwinder
 ```
 
 当只有一个参数时，圆括号可以移出。
 
-```plain_text
+```text
 const hello = name => `Hello ${name}`;
 console.log(hello("Parwinder")); // Hello Parwinder
 ```

@@ -14,7 +14,7 @@ tags:
 
 ![](images/16532957789521.jpg)
 
-```plain_text
+```text
 background: linear-gradient(90deg, rgba(200, 200, 200, 0.1) 3%, transparent 0),
   linear-gradient(rgba(200, 200, 200, 0.1) 3%, transparent 0);
 background-size: 20px 20px;
@@ -24,7 +24,7 @@ background-size: 20px 20px;
 
 ![](images/16532958501993.jpg)
 
-```plain_text
+```text
 display: inline-block;
 padding: 300px;
 background-color: #fff;

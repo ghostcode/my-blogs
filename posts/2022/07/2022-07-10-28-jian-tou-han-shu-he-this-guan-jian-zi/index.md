@@ -30,7 +30,7 @@ tags:
 
 ## 直接调用
 
-```plain_text
+```text
 const foo = () => {
     return this;
 }
@@ -42,7 +42,7 @@ console.log(foo()); // window or global object
 
 ## 作为构造函数
 
-```plain_text
+```text
 const Order = (main, side, dessert) => {
     this.main = main;
     this.side = side;
@@ -58,7 +58,7 @@ console.log(newOrder.order());
 
 **箭头函数不能用作构造器**。在这个例子中他们表现的不同，虽然将this.order 改为箭头函数，但如果我们不使用箭头函数作为构造函数，效果也是一样的。
 
-```plain_text
+```text
 function Order(main, side, dessert) {
     this.main = main;
     this.side = side;
@@ -75,7 +75,7 @@ console.log(newOrder.order());
 
 ## 作为对象方法调用
 
-```plain_text
+```text
 const myObject = {
     main: "butter chicken",
     side: "rice",
@@ -95,7 +95,7 @@ console.log(myObject.order());
 
 ## 在严格模式下使用
 
-```plain_text
+```text
 "use strict";
 const foo = () => {
     return this;
@@ -109,7 +109,7 @@ console.log(foo()); // window or global object
 
 ## 在事件中使用
 
-```plain_text
+```text
 <html lang="en">
 <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type">

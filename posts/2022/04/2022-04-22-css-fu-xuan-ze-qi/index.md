@@ -24,7 +24,7 @@ tags:
 
 我们有一个 card 组件，它有两种形态：1. 有图片；2.无图片。在 CSS 中，我们需要像下面写代码：
 
-```plain_text
+```text
 /* A card with an image */
 .card {
     display: flex;
@@ -39,7 +39,7 @@ tags:
 }
 ```
 
-```plain_text
+```text
 <!-- Card with an image -->
 <div class="card">
     <div class="card__image">
@@ -64,7 +64,7 @@ tags:
 
 例如，我们可以检测 card 元素 **:has an image**，若包含，我们需要给它加上 flexbox 属性。
 
-```plain_text
+```text
 .card:has(.card__image) {
     display: flex;
     align-items: center;
@@ -77,7 +77,7 @@ tags:
 
 让我们再次看看上面例子的代码片段：
 
-```plain_text
+```text
 .card:has(.card__image) { }
 ```
 
@@ -95,13 +95,13 @@ tags:
 
 它不仅仅能检测父级是否包含一个特定元素，例如，我们还可以用她检测一个元素是否跟着 `<p>` 元素。看看下面：
 
-```plain_text
+```text
 .card h2:has(+ p) { }
 ```
 
 这就是检测了 `<h2>` 元素是否跟着 `<p>` 元素。或者我们可以用在检测 form 元素是否有一个 `focused` 的 input ，例如：
 
-```plain_text
+```text
 /* If the form has a focused input, apply the following */
 form:has(input:focused) {
     background-color: lightgrey;
@@ -116,7 +116,7 @@ form:has(input:focused) {
 
 当然可以，我们可以通过 `@support` 规则来检测是否支持 `:has`：
 
-```plain_text
+```text
 @supports selector(:has(*)) {
     /* do something */
 }
@@ -134,7 +134,7 @@ form:has(input:focused) {
 
 依据是否存在链接，我希望添加不同的样式。
 
-```plain_text
+```text
 <section>
     <div class="section-header">
         <h2>Latest articles</h2>
@@ -145,7 +145,7 @@ form:has(input:focused) {
 
 注意，我使用了 `:has(>a)` 来只选择直接子链接。
 
-```plain_text
+```text
 .section-header {
   display: flex;
   justify-content: space-between;
@@ -165,7 +165,7 @@ form:has(input:focused) {
 
 ![](images/16506840399903.jpg)
 
-```plain_text
+```text
 .card:has(.card__image) {
     display: flex;
     align-items: center;
@@ -174,7 +174,7 @@ form:has(input:focused) {
 
 我们甚至可以为不包含图片的 `.card` 应用特定的样式，在我们的例子中，就是 `border-top`。
 
-```plain_text
+```text
 .card:not(:has(.card__image)) {
     border-top: 3px solid #7c93e9;
 }
@@ -182,7 +182,7 @@ form:has(input:focused) {
 
 若没有 CSS 的 `:has`，我们需要两个 CSS 选择器来解决此类问题。
 
-```plain_text
+```text
 .card--default {
     display: flex;
     align-items: center;
@@ -201,7 +201,7 @@ form:has(input:focused) {
 
 当 card 动作用两个不同的元素来包裹时，我们希望使用 `display:flex` 来布局。
 
-```plain_text
+```text
 <div class="card">
     <div class="card__thumb><img src="cool.jpg"/></div>
     <div class="card__content">
@@ -218,7 +218,7 @@ form:has(input:focused) {
 </div>
 ```
 
-```plain_text
+```text
 .card__actions:has(.start, .end) {
     display: flex;
     justify-content: space-between;
@@ -227,7 +227,7 @@ form:has(input:focused) {
 
 下面是没有 CSS 的 `:has` 时：
 
-```plain_text
+```text
 .card--with-actions .card__actions {
     display: flex;
     justify-content: space-between;
@@ -242,7 +242,7 @@ form:has(input:focused) {
 
 ![](images/16506852769437.jpg)
 
-```plain_text
+```text
 /* If no image, add radius to the top left and right corners. */
 .card:not(:has(img)) .card__content {
     border-top-left-radius: 12px;
@@ -266,7 +266,7 @@ form:has(input:focused) {
 
 没有 `:has` 我们必须这样做：
 
-```plain_text
+```text
 .card--plain .card__content {
     border-top-left-radius: 12px;
     border-top-right-radius: 12px;
@@ -281,7 +281,7 @@ form:has(input:focused) {
 
 我们可以简单的通过 `:has` 来实现。
 
-```plain_text
+```text
 .btn-reset {
     display: none;
 }
@@ -299,7 +299,7 @@ form:has(input:focused) {
 
 通过 `:has` 的功能，我们可以检测是否选择了包含 `other` 选项来展示 “other” 字段。
 
-```plain_text
+```text
 .other-field {
     display: block;
 }
@@ -319,7 +319,7 @@ form:has(option[value="other"]:checked) .other-field {
 
 我们想要的是根据是否包含子菜单来显隐箭头。我们可以通过 CSS `:has` 来简单的实现，思路是检测 li 是否包含 ul，若有则显示，反之隐藏。
 
-```plain_text
+```text
 /* Check if the <li> has a <ul>. Yes? show the arrow. */
 li:has(ul) > a:after {
     content: "";
@@ -329,7 +329,7 @@ li:has(ul) > a:after {
 
 若没有 CSS `:has` ，我们可能需要单独为包含子菜单的 li 添加一个类，像下面这样：
 
-```plain_text
+```text
 .nav-item--with-sub > a:after {
     content: "";
     /* arrow styling */
@@ -344,7 +344,7 @@ li:has(ul) > a:after {
 
 任何一种方法都需要使用 flexbox 以一种特定的方式来排列子元素。若包含 `.wrapper` 直接在它上应用样式，反之则需要在 `.site-header` 上书写样式。
 
-```plain_text
+```text
 <header class="site-header">
     <div class="wrapper">
         <!-- Header content -->
@@ -352,7 +352,7 @@ li:has(ul) > a:after {
 </header>
 ```
 
-```plain_text
+```text
 .site-header:not(:has(.wrapper)) {
     display: flex;
     justify-content: space-between;
@@ -379,7 +379,7 @@ li:has(ul) > a:after {
 
 通过 `:has` 我们可以检测 `.main` 是否包含 alert ，然后添加对应的样式。
 
-```plain_text
+```text
 .main:has(.alert) .header {
     border-top: 2px solid red;
     background-color: #fff4f4;
@@ -390,7 +390,7 @@ li:has(ul) > a:after {
 
 我们可以通过 `:has` 来切换网页颜色，例如，若我们有多种根据 CSS 变量构建的主题，可以通过切换 select 选项实现。
 
-```plain_text
+```text
 html {
     --color-1: #9e7ec8;
     --color-2: #f1dceb;
@@ -401,7 +401,7 @@ html {
 
 当我们选择列表中的其他选项时， CSS 将会如下变化：
 
-```plain_text
+```text
 html:has(option[value="default"]:checked) {
   --color-1: #74559c;
   --color-2: #f9f6fe;
@@ -421,7 +421,7 @@ html:has(option[value="blueish"]:checked) {
 
 假设，我们可能希望选中没有 h3 后面没有 p 标签的元素来增加一些空间。
 
-```plain_text
+```text
 .article-body h3:not(:has(+ p)) {
     margin-bottom: 1.5rem;
 }
@@ -429,7 +429,7 @@ html:has(option[value="blueish"]:checked) {
 
 或者我们想要选中 iframe 后面紧跟 h3 的标签，这些情况没有 `:has` 是不能完成的！
 
-```plain_text
+```text
 .article-body h3:has(+ p) {
     /* do something */
 }
@@ -441,7 +441,7 @@ html:has(option[value="blueish"]:checked) {
 
 ![](images/16507067289252.jpg)
 
-```plain_text
+```text
 .button:has(.c-icon) {
     display: inline-flex;
     justify-content: center;
@@ -457,7 +457,7 @@ html:has(option[value="blueish"]:checked) {
 
 我们可以通过 [quantity queries](http://alistapart.com/article/quantity-queries-for-css/) 来实现，下面的样式会检测按钮数量是否多余 3 个，若多则会通过 `margin-left:auto` 把最后一个元素放到右边。
 
-```plain_text
+```text
 .btn-group {
     display: flex;
     align-items: center;
@@ -475,7 +475,7 @@ html:has(option[value="blueish"]:checked) {
 
 ![](images/16507075407387.jpg)
 
-```plain_text
+```text
 .module:has(.input-error) .headline {
     color: #ca3131;
 }
@@ -489,7 +489,7 @@ html:has(option[value="blueish"]:checked) {
 
 ![](images/16507083609724.jpg)
 
-```plain_text
+```text
 .wrapper {
     --item-size: 200px;
     display: grid;
@@ -504,7 +504,7 @@ html:has(option[value="blueish"]:checked) {
 
 我们可以通过检测 `.wrapper` 是否包含超过 5个条目，然后使用 quantity queries 的概念。
 
-```plain_text
+```text
 .wrapper:has(.item:nth-last-child(n + 5)) {
     --item-size: 120px;
 }
@@ -512,7 +512,7 @@ html:has(option[value="blueish"]:checked) {
 
 ![](images/16507139319693.jpg)
 
-```plain_text
+```text
 .wrapper:has(.item:nth-last-child(n + 5)) {
     --item-size: 120px;
 }
@@ -530,7 +530,7 @@ html:has(option[value="blueish"]:checked) {
 - 一些间隙
 - 减少图片的 `border-radius`
 
-```plain_text
+```text
 figure:has(figcaption) {
     padding: 0.5rem;
     background-color: #fff;

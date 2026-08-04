@@ -19,13 +19,13 @@ Echarts 最近有个需求要求是做个心电图的效果:
 
 [https://echarts.apache.org/zh/api.html#echartsInstance.setOption](https://echarts.apache.org/zh/api.html#echartsInstance.setOption)
 
-```plain_text
+```text
 chart.setOption(option, notMerge, lazyUpdate);
 ```
 
 ![](images/16633352255376.jpg)
 
-```plain_text
+```text
 var min = 60;
 var max = 100;
 var date = (function() {

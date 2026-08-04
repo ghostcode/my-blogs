@@ -45,7 +45,7 @@ JavaScript 是单线程：同一时刻只能执行一个任务。通常情况下
 
 读文章是很有趣，但你只有通过反复实际操作才能完全适应。试着想一下，如果我们运行下面的程序，控制台中会打印什么记录。
 
-```plain_text
+```text
 const foo = () => console.log("First");
 const bar = () => setTimeout(() => console.log("Second"), 500);
 const baz = () => console.log("Third");

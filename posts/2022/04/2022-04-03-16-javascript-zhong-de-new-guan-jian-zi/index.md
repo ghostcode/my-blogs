@@ -19,7 +19,7 @@ tags:
 
 在 JavaScipt 中你可能会通过以下两种方法创建对象：
 
-```plain_text
+```text
 const myObject = {
     name: "Parwinder",
     age: 33
@@ -30,7 +30,7 @@ console.log(myObject); // { name: 'Parwinder', age: 33 }
 
 上面就是对象字面量形式。
 
-```plain_text
+```text
 const myDate = new Date("06/01/2020");
 console.log(myDate); // Mon Jun 01 2020 00:00:00 GMT-0500 (Central Daylight Time)
 ```
@@ -43,7 +43,7 @@ console.log(myDate); // Mon Jun 01 2020 00:00:00 GMT-0500 (Central Daylight Time
 
 上面的日期例子，通过 **new** 创建了一个新的日期对象，同样 **new** 也允许创建任何自定义类型的实例。
 
-```plain_text
+```text
 function Car(make, model, year) {
     this.make = make;
     this.model = model;

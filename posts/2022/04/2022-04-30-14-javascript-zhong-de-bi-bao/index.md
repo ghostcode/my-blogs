@@ -24,7 +24,7 @@ tags:
 
 函数作用域是指函数中声明的变量只能在函数中使用，同样也可以被它内部的函数引用到。但闭包更进一步，它使父级函数的作用域在执行结束后依旧可以被获得。
 
-```plain_text
+```text
 function outer() {
     const outerVariable = "outer";
     function inner() {
@@ -41,7 +41,7 @@ outer();
 
 现在我们来返回 inner 函数而不是调用它。
 
-```plain_text
+```text
 function outer() {
     const outerVariable = "outer";
     function inner() {
@@ -61,7 +61,7 @@ _此时，outer 函数已经执行完毕，返回的值赋值给了一个新变�
 
 当一个函数从调用栈中被抛出时，JavaScript 垃圾收集器此时应该删除了所有对 outerVarible 的引用。我们来执行 returnFunction。
 
-```plain_text
+```text
 function outer() {
     const outerVariable = "outer";
     function inner() {
@@ -86,7 +86,7 @@ JavaScript 垃圾收集器并没有清除父函数中被子函数返回的变量
 
 我们假设我在编写一个关于汽车的程序，这辆车可以像真实世界一样加速，只要加速汽车的速度就会提高。
 
-```plain_text
+```text
 function carMonitor() {
     var speed = 0;
 
@@ -111,7 +111,7 @@ console.log(car.accelerate()); // 4
 
 我们继续使用 carMonitore 的例子。
 
-```plain_text
+```text
 function carMonitor() {
     var speed = 0;
 
@@ -137,7 +137,7 @@ console.log(speed); // speed is not defined
 
 这可以帮助你认识到闭包的强大。
 
-```plain_text
+```text
 function carMonitor() {
     var speed = 0;
 
@@ -171,7 +171,7 @@ car 和 redCar 维护着它们自己的私有 speed 变量，同时 speed 在外
 
 你认为下面的代码输出什么：
 
-```plain_text
+```text
 for (var i = 0; i <= 5; i++) {
     setTimeout(function () {
         console.log(i);
@@ -181,7 +181,7 @@ for (var i = 0; i <= 5; i++) {
 
 若你猜间隔一秒打印出 0 到 5，你会感到惊讶。随着 setTimeout 的一秒后，i 已经变成了 6 ！我们将借助闭包来帮助你实现预期的答案：
 
-```plain_text
+```text
 for (var i = 0; i <= 5; i++) {
     (function (i) {
         setTimeout(function () {
@@ -197,7 +197,7 @@ for (var i = 0; i <= 5; i++) {
 
 let 创建的是块级作用域当用在循环中时，为每次循环创建了一个绑定。循环中的每次倒计时获得了从 0 到 5 不同的值。
 
-```plain_text
+```text
 for (let i = 0; i <= 5; i++) {
     setTimeout(function () {
         console.log(i);

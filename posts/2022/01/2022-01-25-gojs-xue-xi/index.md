@@ -38,7 +38,7 @@ tags:
 
 添加如下代码：
 
-```plain_text
+```text
 if(f.indexOf('GoJS 2.1 evaluation')>-1  
     || f.indexOf('(c) 1998-2021 Northwoods Software')>-1
     || f.indexOf('Not for distribution or production use')>-1

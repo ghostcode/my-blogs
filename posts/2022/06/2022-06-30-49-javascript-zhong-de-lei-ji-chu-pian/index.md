@@ -25,7 +25,7 @@ JavaScript 通过构造函数和 new 操作符完全可以提供这种模板，�
 
 ## 语法
 
-```plain_text
+```text
 class EmployeeRecord {
     name = "New User";
     id = 0;
@@ -51,7 +51,7 @@ console.log(employee2.name); // Lauren L
 
 若类能被声明，那它们是否也得有表达式方式？这些表达式可以被命名也可以不命名。多数开发者使用类的声明语法。
 
-```plain_text
+```text
 let EmployeeRecord = class {
     name = "New User";
     id = 0;
@@ -73,7 +73,7 @@ console.log(employee2.name); // Lauren L
 
 我们通过对象的 getters 和 setters 来获取或设置属性的值，我们依旧可以在类中这样使用。
 
-```plain_text
+```text
 let EmployeeRecord = class {
     firstName = "";
     lastName = "";

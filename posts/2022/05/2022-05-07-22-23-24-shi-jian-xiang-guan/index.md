@@ -47,13 +47,13 @@ tags:
 
 假设我们的页面有一个按钮。
 
-```plain_text
+```text
 <button class="btn-primary">Click Me!</button>
 ```
 
 我们为按钮绑定了一个事件，当点击它时打印一条消息。
 
-```plain_text
+```text
 const myButton = document.querySelector(".btn-primary");
 
 myButton.addEventListener("click", function() {
@@ -71,7 +71,7 @@ myButton.addEventListener("click", function() {
 
 浏览器知道用户什么时候点击了按钮，同时为有类名 **btn-primary** 的按钮注册了一个事件，然后执行相关的事件处理程序，将会打印：
 
-```plain_text
+```text
 The button was clicked
 ```
 
@@ -81,7 +81,7 @@ The button was clicked
 
 事件处理器可以是一个命名函数。
 
-```plain_text
+```text
 const myButton = document.querySelector(".btn-primary");
 
 const handleClick = function() {
@@ -96,7 +96,7 @@ myButton.addEventListener("click", handleClick);
 1. **重用性**：设想你有很多按钮需要打印相同的语句，一个命名函数可以被使用多次而不要写重复的代码。
 2. **移出事件侦听器**：使用 `removeEventListener` 来移出事件处理程序，为了移出它需要传递两个关键参数。第一个是实际类型，第二个是事件处理程序。若事件处理程序是一个匿名函数我们无法指定第二个参数。在这个例子中是命名函数，我们可以这样做：
 
-```plain_text
+```text
 myButton.removeEventListener("click", handleClick);
 ```
 
@@ -114,7 +114,7 @@ JavaScript 中的事件冒泡是指当元素上发生一个事件时，关联的
 
 例子：
 
-```plain_text
+```text
 <div onclick="alert('Click Event Happened')">
     <p>If you have click this paragraph in the browser, the onclick handler of the div will get invoked.</p>
 </div>
@@ -126,7 +126,7 @@ JavaScript 中的事件冒泡是指当元素上发生一个事件时，关联的
 
 例子：
 
-```plain_text
+```text
 <span onclick="alert('Span Clicked')">
     <div onclick="alert('Div Clicked')">
         <p onclick="alert('Paragraph Clicked')">Click Me.</p>
@@ -150,7 +150,7 @@ JavaScript 中的事件冒泡是指当元素上发生一个事件时，关联的
 
 例子：
 
-```plain_text
+```text
 <div onclick="alert('This will not alert')">
   <button onclick="event.stopPropagation()">Click me</button>
 </div>
@@ -162,7 +162,7 @@ JavaScript 中的事件冒泡是指当元素上发生一个事件时，关联的
 
 有时候我们会为同一个元素绑定同一个事件绑定多个事件处理程序，有时候期望阻止冒泡也想后面注册的同类型事件也被阻止，`event.stopImmediatePropagation()` 就可以做到。
 
-```plain_text
+```text
   <div onclick="alert(1)">
     <div onclick="alert(2)">
       <div id="target">ppp</div>
@@ -170,7 +170,7 @@ JavaScript 中的事件冒泡是指当元素上发生一个事件时，关联的
   </div>
 ```
 
-```plain_text
+```text
 let target = document.querySelector('#target')
 
 function testClick1(event){
@@ -231,7 +231,7 @@ target.addEventListener('click',testClick3)
 
 例子：
 
-```plain_text
+```text
 const myButton = document.querySelector(".btn-primary");
 
 myButton.addEventListener("click", function() {
@@ -241,7 +241,7 @@ myButton.addEventListener("click", function() {
 
 第三个参数设置为 true 来开启捕获，现在当一个事件发生时，它会从顶部一直向内流到目标元素，之后事件再冒泡。
 
-```plain_text
+```text
 <div id="p">
   <div id="m">
     <div id="c">Bubble and Capture</div>
@@ -251,7 +251,7 @@ myButton.addEventListener("click", function() {
 
 上面的结构只在最内层的事件开启捕获也是不行的：
 
-```plain_text
+```text
 let p = document.querySelector('#p')
 let m = document.querySelector('#m')
 let c = document.querySelector('#c')
@@ -274,7 +274,7 @@ c.addEventListener('click',function(e){
 
 结果一次弹出：`2，c，3，m，3，p` 其实还是冒泡的顺序，只有都加上或外面两层的事件加上才会有捕获的效果：
 
-```plain_text
+```text
 let p = document.querySelector('#p')
 let m = document.querySelector('#m')
 let c = document.querySelector('#c')
@@ -297,7 +297,7 @@ c.addEventListener('click',function(e){
 
 弹框结果：`1，p，1，m，2，c`，若只给中间的开启捕获呢？
 
-```plain_text
+```text
 let p = document.querySelector('#p')
 let m = document.querySelector('#m')
 let c = document.querySelector('#c')
@@ -326,7 +326,7 @@ c.addEventListener('click',function(e){
 
 第三个参数并不一定要是一个对象，是一个 boolean 值 `true` 也行。
 
-```plain_text
+```text
 myButton.addEventListener("click", function() {
     console.log("The button was clicked");
 }, true);

@@ -20,7 +20,7 @@ JavaScript和函数式编程携手并进。有些时候，我们的功能将会�
 
 万一结果没有被命中，我们将会执行函数且缓存结果。让我们以计算一个数的平方为例：
 
-```plain_text
+```text
 const square = () => {
     let cache = {}; // set cache
     return (value) => {

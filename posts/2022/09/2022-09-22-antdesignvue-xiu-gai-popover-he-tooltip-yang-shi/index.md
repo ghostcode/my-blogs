@@ -19,7 +19,7 @@ tags:
 
 默认是添加到 body 下，自己可以更改，下面的代码就是组件放到哪里就添加到哪里：
 
-```plain_text
+```text
 :getPopupContainer="(triggerNode) => triggerNode.parentNode"
 ```
 

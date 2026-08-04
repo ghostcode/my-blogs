@@ -17,7 +17,7 @@ tags:
 
 1. 首先需要隐藏钉钉自带导航：
 
-```plain_text
+```text
 import * as dd from "dingtalk-jsapi";
 
 dd.biz.navigation.hideBar({
@@ -27,7 +27,7 @@ dd.biz.navigation.hideBar({
 
 2. 模拟导航
 
-```plain_text
+```text
 <div class="head-wrap">
     <div class="head-nav"></div>
 </div>
@@ -39,7 +39,7 @@ dd.biz.navigation.hideBar({
 
 导航直接顶到最上面了，就突然意识到是安全区域的问题：
 
-```plain_text
+```text
 safe-area-inset-left：安全区域距离左边边界距离
 safe-area-inset-right：安全区域距离右边边界距离
 safe-area-inset-top：安全区域距离顶部边界距离
@@ -48,7 +48,7 @@ safe-area-inset-bottom：安全区域距离底部边界距离
 
 接着我就给 `.head-wrap` 添加如下代码：
 
-```plain_text
+```text
 margin-top: constant( safe-area-inset-bottom); /* 兼容 iOS < 11.2 */
 
 margin-top: env( safe-area-inset-bottom); /* 兼容 iOS >= 11.2 */

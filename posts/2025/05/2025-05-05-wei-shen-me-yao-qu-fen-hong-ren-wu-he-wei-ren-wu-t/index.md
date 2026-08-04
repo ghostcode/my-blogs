@@ -48,7 +48,7 @@ console.log('end');
 
 ### 输出顺序：
 
-```plain_text
+```text
 start
 end
 micro task     // 微任务优先

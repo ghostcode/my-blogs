@@ -12,7 +12,7 @@ tags:
   - "promise"
 ---
 
-```plain_text
+```text
     function findByStatus(){
       return fetch('http://127.0.0.1:4523/mock/537901/pet/findByStatus').then(res => {
         return res.json();
@@ -33,7 +33,7 @@ tags:
 
 ![](images/16552568697190.jpg)
 
-```plain_text
+```text
     function findByStatus(){
       return fetch('http://127.0.0.1:4523/mock/537901/pet/findByStatus').then(res => {
         return res.json();
@@ -55,7 +55,7 @@ tags:
 
 或者
 
-```plain_text
+```text
     function findByStatus(){
       return fetch('http://127.0.0.1:4523/mock/537901/pet/findByStatus').then(res => {
         return res.json();

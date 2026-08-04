@@ -28,7 +28,7 @@ Echart v4 默认情况下为非圆形：
 
 圆环代码：
 
-```plain_text
+```text
 	tooltip: {
 		formatter: '{a} <br/>{b} : {c}%'
 	},

@@ -18,7 +18,7 @@ tags:
 
 为了演示，我们一起来看一个例子。我们将创建一个函数然后接受数字数组并打印那些数字。
 
-```plain_text
+```text
 const myNumbers = (arrOfNumbers) => {
     const a = arrOfNumbers[0];
     const b = arrOfNumbers[1];
@@ -36,7 +36,7 @@ myNumbers([7, 2, 19, 4000, 12, 45, -17]); // 7 2 19 4000 12 45 -17
 
 上面的代码没有问题，但是我们必须为数组的每个元素赋值一个变量，有很多重复代码。你可以使用循环来减少一些代码：
 
-```plain_text
+```text
 const myNumbers = (arrOfNumbers) => {
     arrOfNumbers.forEach((value) => {
         console.log(value);
@@ -50,7 +50,7 @@ myNumbers([7, 2, 19, 4000, 12, 45, -17]); // 7, 2, 19, 4000, 12, 45, -17
 
 解构使代码简洁：
 
-```plain_text
+```text
 const myNumbers = (arrOfNumbers) => {
     const [a, b, c, d, e, f, g] = arrOfNumbers;
     console.log(a, b, c, d, e, f, g); // 7 2 19 4000 12 45 -17
@@ -65,7 +65,7 @@ myNumbers([7, 2, 19, 4000, 12, 45, -17]);
 
 左右两侧并不总是长度对等，在这种情况下我们可以赋予默认值：
 
-```plain_text
+```text
 let a, b;
 
 [a=19, b=-17] = [1];
@@ -75,7 +75,7 @@ console.log(b); // -17
 
 为 a 赋值 1，由于数组只有一个值，所以 b 只能取默认值 -17。当右侧有额外的值时，将会被忽略。
 
-```plain_text
+```text
 let a, b;
 
 [a = 19, b = -17] = [1, 2, 3,];
@@ -85,7 +85,7 @@ console.log(b); // 2
 
 ## 不使用临时变量来交换变量
 
-```plain_text
+```text
 let a = 5;
 let b = 15;
 
@@ -96,7 +96,7 @@ console.log(b); // 5
 
 ## 函数返回值使用解构
 
-```plain_text
+```text
 function foo() {
   return [1, 2];
 }
@@ -111,7 +111,7 @@ console.log(b); // 2
 
 有时候你想获取的值并不是连续的，我们可以跳过中间的值：
 
-```plain_text
+```text
 function foo() {
     return [1, 2, 3, 4];
 }
@@ -126,7 +126,7 @@ console.log(b); // 4
 
 当我们把解构和字符串一起使用的时候，`split` 方法很方便。
 
-```plain_text
+```text
 const [firstName, lastName] = "Parwinder Bhagat".split(' ');
 console.log(firstName); // Parwinder
 console.log(lastName); // Bhagat
@@ -134,7 +134,7 @@ console.log(lastName); // Bhagat
 
 ## 为对象属性赋值
 
-```plain_text
+```text
 let user = {};
 [user.firstName, user.lastName] = ["Parwinder", "Bhagat"];
 
@@ -145,7 +145,7 @@ console.log(user); // { firstName: 'Parwinder', lastName: 'Bhagat' }
 
 如果你想前面几个值单独赋值，后面的想归为一起，可以使用解构和扩展运算符一起使用来达到效果：
 
-```plain_text
+```text
 let [name1, name2, ...remaining] = ["Parwinder", "Lauren", "George", "Eliu", "Gaurav"];
 
 console.log(name1); // Parwinder

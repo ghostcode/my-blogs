@@ -14,7 +14,7 @@ tags:
 
 这里主要介绍 webkit 的自定义：
 
-```plain_text
+```text
 ::-webkit-scrollbar              { /* 1 */ }
 ::-webkit-scrollbar-button       { /* 2 */ }
 ::-webkit-scrollbar-track        { /* 3 */ }

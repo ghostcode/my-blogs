@@ -27,7 +27,7 @@ switch 是一个条件语句，根据表达式的值来执行对应的语句，�
 
 ## 语法
 
-```plain_text
+```text
 switch (expressopm) {
     case value1:
         //Statements executed when the
@@ -50,7 +50,7 @@ switch (expressopm) {
 
 ## 例子
 
-```plain_text
+```text
 const tellMeTheNumber = (num) => {
     switch(num) {
         case 1:
@@ -80,7 +80,7 @@ tellMeTheNumber(1); // I don't know who I am anymore?
 
 在 switch 语句中，如果我们省略了 break 语句，所有的语句都会执行。
 
-```plain_text
+```text
 const tellMeTheNumber = (num) => {
     switch(num) {
         case 1:
@@ -111,7 +111,7 @@ tellMeTheNumber(1);
 
 在 switch 语句中若多个条件需要执行相同的动作，为了避免代码冗余我们可以把他们分组：
 
-```plain_text
+```text
 const tellMeTheNumber = (num) => {
     switch (num) {
         case 1:
@@ -139,7 +139,7 @@ tellMeTheNumber(12); // I don't know who I am anymore?
 
 switch 语句的中表达式与 case 语句的比较是 `====` 比较其值同时也比较类型，所以在下面的例子中我们传入 `"3"` 和 `3` 会得到不同的结果：
 
-```plain_text
+```text
 const tellMeTheNumber = (num) => {
     switch (num) {
         case 1:
@@ -166,7 +166,7 @@ tellMeTheNumber("3"); // I don't know who I am anymore?
 
 ES6 或 ES2015 引入 let 和 const 来创建块级作用域，记住如果在 switch 语句中使用它们需要多加注意一些：
 
-```plain_text
+```text
 const action = 'say_hello';
 switch (action) {
   case 'say_hello':
@@ -186,7 +186,7 @@ switch (action) {
 
 我们只需要稍加变化，则会消除该报错：
 
-```plain_text
+```text
 const action = 'say_hello';
 switch (action) {
   case 'say_hello': { // added brackets
@@ -209,7 +209,7 @@ switch (action) {
 
 1. 移出 say\_hi 中的 let 同时使用 `"say_hello"` 调用:
 
-```plain_text
+```text
 const action = 'say_hello';
 switch (action) {
   case 'say_hello':
@@ -229,7 +229,7 @@ switch (action) {
 
 2. 移出 say\_hi 中 let 同时使用 `"say_hi"` 调用：
 
-```plain_text
+```text
 const action = 'say_hi';
 switch (action) {
   case 'say_hello':

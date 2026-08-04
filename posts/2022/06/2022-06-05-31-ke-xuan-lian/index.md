@@ -21,7 +21,7 @@ JavaScript 中获取对象属性是一个常见操作，多数时候这些属性
 
 让我们来举一些例子来帮助理解：
 
-```plain_text
+```text
 const myObject = {
     name: "Parwinder",
     car: "Cybertruck",
@@ -51,7 +51,7 @@ console.log(myObject.computers.second.spec.cpu); // Cannot read property 'cpu' o
 
 我们通过 if 语句配合 && 操作符来解决此问题：
 
-```plain_text
+```text
 if(myObject && myObject.computers && myObject.computers.second && myObject.computers.second.spec) {
     console.log(myObject.computers.second.spec.cpu);
 }
@@ -65,7 +65,7 @@ if(myObject && myObject.computers && myObject.computers.second && myObject.compu
 
 我们可以使用可选链来重写上面的 if 语句：
 
-```plain_text
+```text
 myObject?.computers?.second?.spec?.cpu // undefined
 
 // Concise and easy to read code
@@ -84,13 +84,13 @@ myObject.computers.second.spec?.cpu
 
 例如：若 `computers` 是可选的，但是 `myObject` 是一定会存在的，那应该写成下面：
 
-```plain_text
+```text
 myObject.computers?.
 ```
 
 而不是：
 
-```plain_text
+```text
 myObject?.computers?.
 ```
 
@@ -98,7 +98,7 @@ myObject?.computers?.
 
 我们在通过字面量或中括号来获取对象属性时依旧可以使用可选链。
 
-```plain_text
+```text
 console.log(myObject.computers.second?.["spec"].cpu); // undefined
 console.log(myObject.computers.first?.["spec"].cpu); // i7
 ```
@@ -107,7 +107,7 @@ console.log(myObject.computers.first?.["spec"].cpu); // i7
 
 我们在对象上添加一个函数：
 
-```plain_text
+```text
 const myObject = {
     name: "Parwinder",
     car: "Cybertruck",
@@ -122,7 +122,7 @@ console.log(myObject.getAge()); // 42
 
 如果函数是可选的，我们可以加入可选链。
 
-```plain_text
+```text
 console.log(myObject.getAge?.());
 ```
 
@@ -130,7 +130,7 @@ console.log(myObject.getAge?.());
 
 ## 对象上的数组应用可选链
 
-```plain_text
+```text
 const names = ["Parwinder", "Lauren", "Leah", "Robert", "Eliu"];
 console.log(names[3]); // Robert
 
@@ -140,7 +140,7 @@ console.log(newEmployee); // Robert
 
 注意：可选链不能应用在赋值的左侧。
 
-```plain_text
+```text
 let myObject = {};
 myObject?.name = "Parwinder"; // Uncaught SyntaxError
 ```

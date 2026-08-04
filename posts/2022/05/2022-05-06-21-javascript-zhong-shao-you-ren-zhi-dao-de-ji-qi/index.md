@@ -17,7 +17,7 @@ tags:
 
 ### 构造函数的括号可选
 
-```plain_text
+```text
 const newDate = new Date(); // valid
 const myClass = new MyClass(); // valid
 
@@ -33,7 +33,7 @@ const myClass = new MyClass; // You bet this is valid
 
 with 扩展了语句的作用域，with 会把传入参数上的所有属性都附加到作用域链上。
 
-```plain_text
+```text
 const person = {
     name: "Parwinder",
     age: 33,
@@ -50,7 +50,7 @@ with (person) {
 
 每个函数（除了箭头函数）有一个 **arguments** 类数组对象，包括所有传递给函数的参数。
 
-```plain_text
+```text
 function foo(a, b, c) {
   console.log(arguments[0]); // 1
   console.log(arguments[1]); // 2
@@ -65,7 +65,7 @@ arguments 有两个属性：
 1. **arguments.callee**: 被调用的函数；
 2. **arguments.callee.caller**: 调用函数的函数；
 
-```plain_text
+```text
 function foo(){
     console.log(arguments)
     console.log(arguments.callee)
@@ -89,13 +89,13 @@ fun()
 
 一个纯对象是在其 prototype 上没有方法的。
 
-```plain_text
+```text
 const x = {};
 ```
 
 上面创建了一个对象，但其 prototype 上有 constructor 属性和 hasOwnProperty、isPrototypeOf 和 toString 这样的方法。
 
-```plain_text
+```text
 const x = Object.create(null);
 ```
 
@@ -103,7 +103,7 @@ const x = Object.create(null);
 
 ### 移出数组中的重复项
 
-```plain_text
+```text
 const arr = [1, 1, 1, 1, 2, 3, 4, 5, 6, 7, 6, 6, 6, 7, 8, 9];
 const arrWithoutDuplicates = [...new Set(arr)];
 console.log(arrWithoutDuplicates); // [ 1, 2, 3, 4, 5, 6, 7, 8, 9 ]
@@ -115,7 +115,7 @@ Set 中的值都是唯一的，当数组经过 Set 包装后，我们只需要�
 
 无论何时你需要获取嵌套对象上的属性且你不知道它是否存在，你需要向下面这样做：
 
-```plain_text
+```text
 const nestedObject = {
     name: "Parwinder",
     details: {
@@ -141,7 +141,7 @@ if (nestedObject &&
 
 可选链（Optional Chaining）就是来解决这个繁琐问题的，通过可选链（ Options Chaining）你可以这样做：
 
-```plain_text
+```text
 const nestedObject = {
     name: "Parwinder",
     details: {

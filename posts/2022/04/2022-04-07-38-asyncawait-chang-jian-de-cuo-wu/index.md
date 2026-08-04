@@ -19,7 +19,7 @@ tags:
 
 第一个我们在之前的文章已经讨论过，那第二个我们接下来介绍：
 
-```plain_text
+```text
 async function wait(message, time) {
     return new Promise((resolve) => setTimeout(resolve(message), time));
 }
@@ -29,7 +29,7 @@ await wait ("hello", 2000); // SyntaxError: await is only allows inside an async
 
 我们可以重写使其正常工作：
 
-```plain_text
+```text
 async function wait(message, time) {
     return new Promise((resolve) => setTimeout(resolve(message), time));
 }
@@ -50,7 +50,7 @@ async/await 最大的为题在于 await 很容易被滥用，我们多数情况�
 
 为了帮助我们理解这个问题，我来举一个 promise 的例子，然后把它转为 async/await 接着改正它：
 
-```plain_text
+```text
 const sayGreeting = (name, time) => {
     return new Promise((resolve) => {
         setTimeout(() => {
@@ -85,7 +85,7 @@ sayGreeting("Parwinder", 1000)
 
 我们可以使用 await 来重写：
 
-```plain_text
+```text
 const sayGreeting = (name, time) => {
     return new Promise((resolve) => {
         setTimeout(() => {
@@ -116,7 +116,7 @@ main();
 
 我们使用 Promise.all 与 async/await 一起使得代码更高效：
 
-```plain_text
+```text
 const sayGreeting = (name, time) => {
     return new Promise((resolve) => {
         setTimeout(() => {

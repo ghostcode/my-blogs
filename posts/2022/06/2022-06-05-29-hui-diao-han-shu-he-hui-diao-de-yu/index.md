@@ -20,7 +20,7 @@ tags:
 
 回调函数是被当做参数传递给其它函数的函数，回调函数可以在被调用的函数内执行一些任务。
 
-```plain_text
+```text
 function greeting(name) {
     console.log(`Hello ${name}`);
 }
@@ -62,7 +62,7 @@ JavaScript 的 事件循环、回调栈、回调队列以及 web 接口组成了
 
 有许多耗时任务像磁盘 I/O、网络请求和数据处理，这些需要放到异步中去执行。我们可以举一些直观的例子来解释说明：
 
-```plain_text
+```text
 console.log("Hello");
 console.log("Hey");
 console.log("Namaste");
@@ -70,7 +70,7 @@ console.log("Namaste");
 
 当执行上面代码后，控制台打印如下：`Hello Hey Namaste`，这是正确的执行顺序。现在我们来引入`setTimeout` 来包裹 "Hey"，期望等待 2 秒后打印 "Hey"。
 
-```plain_text
+```text
 console.log("Hello");
 
 setTimeout(() => {
@@ -90,7 +90,7 @@ console.log("Namaste");
 
 及时 setTimeout 是等待 0 秒，打印的顺序依旧是 "Hello Namaste Hey"。奇怪的是 0 秒应该是立即执行，可事实上并非如此。它依旧会像上面提到的代码一样经历事件循环。执行如下代码：
 
-```plain_text
+```text
 console.log("Hello");
 
 setTimeout(() => {
@@ -108,7 +108,7 @@ console.log("Namaste");
 
 我们假设希望每间隔 2 秒打印输出问候语，输出如下：`Hello Hey Namaste Hi Bonjour`。
 
-```plain_text
+```text
 setTimeout(() => {
     console.log("Hello");
     setTimeout(() => {

@@ -19,7 +19,7 @@ Promises 允许我们通过 then 中的错误处理模块或者 catch 模块来�
 
 我们使用 await 一个异步的函数，通常情况下 await 操作符是与 Promise 一起使用的，而且只能再 async 函数内部。Async 函数提供了 promises 所以我们就可以使用 catch 块来处理异常。
 
-```plain_text
+```text
 const myPromise = async () => {
     return new Promise((resolve, reject) => {
         setTimeout(() => {
@@ -43,7 +43,7 @@ myPromise 2秒钟后 reject 并打印出一条信息，当我们在等待 promis
 
 当我们调用 async 函数时，可以在其后添加 catch。
 
-```plain_text
+```text
 const myPromise = async () => {
     return new Promise((resolve, reject) => {
         setTimeout(() => {
@@ -69,7 +69,7 @@ main().catch((err) => {
 
 这时候就需要使用高阶函数，它就是把一个函数作为输入然后输出另一个函数。
 
-```plain_text
+```text
 const myPromise = async () => {
     return new Promise((resolve, reject) => {
         setTimeout(() => {
@@ -109,7 +109,7 @@ mainFunctionWithErrorHandler();
 
 JavaScript 为我们添加了 try/catch 快来处理异常，同样可以应用在 async/await 上：
 
-```plain_text
+```text
 const myPromise = async () => {
     return new Promise((resolve, reject) => {
         setTimeout(() => {

@@ -16,7 +16,7 @@ tags:
 
 代码如下：
 
-```plain_text
+```text
 // 默认是 T + 1
 const dateCurrent = moment().add(1,'d')
 
@@ -43,7 +43,7 @@ disabledDate(current) {
 
 ### 换成年月日格式
 
-```plain_text
+```text
 disabledDate(current) {
   return current.format('YYYY-MM-DD') > dateCurrent.format('YYYY-MM-DD')
 },
@@ -51,7 +51,7 @@ disabledDate(current) {
 
 ### 使用 `endOf` 方法
 
-```plain_text
+```text
 // 默认是 T + 1
 const dateCurrent = moment().add(1,'d').endOf('day')
 

@@ -22,7 +22,7 @@ tags:
 
 这次我们只讨论一种：`@apply`。
 
-```plain_text
+```text
 <!-- Before extracting a custom class -->
 <button class="py-2 px-4 bg-blue-500 text-white font-semibold rounded-lg shadow-md hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-400 focus:ring-opacity-75">
   Save changes
@@ -34,7 +34,7 @@ tags:
 </button>
 ```
 
-```plain_text
+```text
 @tailwind base;
 @tailwind components;
 @tailwind utilities;

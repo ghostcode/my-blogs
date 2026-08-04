@@ -17,20 +17,20 @@ tags:
 
 ## 创建一个 symbol
 
-```plain_text
+```text
 let symbol1 = Symbol();
 let symbol2 = Symbol("text"
 ```
 
 `Symbol()` 没有构造函数所以不支持 `new Symbol()`，如果使用 new 则会报错：
 
-```plain_text
+```text
 let symbol1 = new Symbol(); // Symbol is not a constructor
 ```
 
 当我们创建 `symbol` 传入一个字符串时，它并不是把字符串作为 `symbol`。而是每次都返回一个新的 `symbol` 。这个字符串仅仅能作为一个标签并不产生任何影响。
 
-```plain_text
+```text
 console.log(Symbol("text") === Symbol("text")); // false
 ```
 
@@ -38,7 +38,7 @@ console.log(Symbol("text") === Symbol("text")); // false
 
 我们使用中括号来使 `symbol` 作为对象的属性。
 
-```plain_text
+```text
 let userId = Symbol("id");
 
 let employee = {
@@ -56,7 +56,7 @@ console.log(employee["userId"]); // undefined
 
 我们可以创建一个任何人都无法修改或重写的“隐藏”属性。
 
-```plain_text
+```text
 let car = {
     name: "BMW"
 };
@@ -76,7 +76,7 @@ console.log(car[hiddenField]); // 70000
 
 即使 symbol 看上去是对象上隐藏了，但我们可以通过 `Object.getOwnPropertySymbols()` 获取对象上的 symbols。
 
-```plain_text
+```text
 let car = {
     name: "BMW"
 };
@@ -92,7 +92,7 @@ console.log(Object.getOwnPropertySymbols(car)); // [ Symbol(price), Symbol(relea
 
 ## 记住：symbols 不会出现在 for...in 中
 
-```plain_text
+```text
 let car = {
     name: "BMW",
     model: "Cooper",

@@ -18,7 +18,7 @@ tags:
 
 ## 类都做了什么？
 
-```plain_text
+```text
 class EmployeeRecord {
     name = "New User";
     id = 0;
@@ -48,7 +48,7 @@ console.log(employee1.reverseName()); // tagahB redniwraP
 
 根据上面的逻辑，我们可以不用 `class` 关键字来重写上面的例子。
 
-```plain_text
+```text
 function EmployeeRecord(firstName, lastName, id) {
     this.name = `${firstName} ${lastName}`;
     this.id = id;
@@ -70,7 +70,7 @@ console.log(employee1.reverseName()); // tagahB redniwraP
 
 - 有一个特定的函数种类分配给类，并且在多个地方被检查，最重要的是当我们实例化一个类时。
 
-```plain_text
+```text
 class EmployeeRecord {
     constructor() { }
 }
@@ -81,7 +81,7 @@ EmployeeRecord(); // Value of type 'typeof EmployeeRecord' is not callable. Did 
 
 - 构造函数式的继承依赖原型链，而类则是通过 `extends` 关键字。
 
-```plain_text
+```text
 class Person {
     sayName() {
         console.log("My name is Person");
@@ -114,7 +114,7 @@ console.log(employee instanceof Employee); // true
 
 - 函数声明是会被提升，而类的声明不会。
 
-```plain_text
+```text
 const employee = new Employee(); // ReferenceError or Employee is not a constructor
 
 class Employee {

@@ -15,7 +15,7 @@ tags:
 
 在 JavaScript 中 `!` 一般表示为取反且转换为 `Boolean` 值。
 
-```plain_text
+```text
 !0 // true
 !'' // true
 !-1 // false
@@ -33,7 +33,7 @@ tags:
 
 1. 一个类实现了一个接口，接口中一个字段可选，但是类中的那个字段肯定存在，实现如下：
 
-```plain_text
+```text
 interface B {
     name?:string,
 }
@@ -45,7 +45,7 @@ class A implements B {
 
 2. 强制链式调用
 
-```plain_text
+```text
 myObject.name!.length
 ```
 
@@ -53,7 +53,7 @@ myObject.name!.length
 
 3. 不够聪明的类型检测
 
-```plain_text
+```text
 function isValid(x: any): boolean {
   return x !== undefined && x !== null;
 }
@@ -71,7 +71,7 @@ function test(y?: string): string {
 
 原因是 TypeScript 不能检测运行时错误，如果把 `isValid` 改为内联类型则可以解决：
 
-```plain_text
+```text
 function test(y?:string):string{
     if(y !== undefined && y !== null){
         return y.toLowerCase()
@@ -82,7 +82,7 @@ function test(y?:string):string{
 
 若我们的判断很复杂或者想复用，这种方法就不是很理想，此时 `!` 就可以解决：
 
-```plain_text
+```text
 function test(y?: string): string {
   if (isValid(y)) {
     return y!.toLowerCase(); // y 经过函数校验后不可能是 undefined，我们可通过非空断言告知 TS

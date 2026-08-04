@@ -34,7 +34,7 @@ ES5 中引入严格模式，它是一种在写 JS 代码时强制使用严格模
 
 1.没有使用 `var` 关键字声明的变量
 
-```plain_text
+```text
  someVariable = 17;
  console.log(someVariable); // 17
 ```
@@ -45,7 +45,7 @@ ES5 中引入严格模式，它是一种在写 JS 代码时强制使用严格模
 
 1. 对象中不会有重复 key
 
-```plain_text
+```text
   const myObject = {
         name: "Parwinder",
         age: 34,
@@ -59,14 +59,14 @@ ES5 中引入严格模式，它是一种在写 JS 代码时强制使用严格模
 
 2. 删除对象上不可删除的属性时报错
 
-```plain_text
+```text
  "use strict"
    delete Object.prototype; // throws a TypeError
 ```
 
 3. 函数参数不允许重复
 
-```plain_text
+```text
    function sumOfNumbers(a, a, b) {
        return a + a + b;
    }

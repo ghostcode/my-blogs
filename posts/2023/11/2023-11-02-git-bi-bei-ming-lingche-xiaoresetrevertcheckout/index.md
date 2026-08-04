@@ -18,19 +18,19 @@ tags:
 
 切换分支：
 
-```plain_text
+```text
 git checkout [branch-name]
 ```
 
 查看某个 commit :
 
-```plain_text
+```text
 git checkout [SHA]
 ```
 
 使用数字来查看前面某个 commit :
 
-```plain_text
+```text
 git checkout HEAD~[num-of-commits-back]
 ```
 
@@ -41,13 +41,13 @@ git checkout HEAD~[num-of-commits-back]
 
 撤销工作区所有的修改：
 
-```plain_text
+```text
 git checkout .
 ```
 
 撤销某个指定文件的修改：
 
-```plain_text
+```text
 git checkout -- [file-name]
 ```
 
@@ -57,13 +57,13 @@ git checkout -- [file-name]
 
 撤销某个 commit :
 
-```plain_text
+```text
 git revert [SHA]
 ```
 
 使用数字来撤销前面某个 commit :
 
-```plain_text
+```text
 git revert HEAD~[num-of-commits-back]
 ```
 

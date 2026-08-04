@@ -20,7 +20,7 @@ ES2017 引入了 提供了简洁语法的 Async/Await。事实上，async/await 
 
 async 关键字可以应用在任何函数（声明、表达式、回调），即所有这些返回一个 promise 。任何不是 promise 的值都会包装到 promise 的 resolve 中。
 
-```plain_text
+```text
 async function foo() {
     return "Parwinder" // returning a string but `async` will ensure it is wrapped in a promise
 }
@@ -32,7 +32,7 @@ foo().then((data) => { // we can safely use then because async function foo retu
 
 我们同样也可以在 foo 函数中返回 promise 效果一样，但是这并不是必须：
 
-```plain_text
+```text
 async function foo() {
     return Promise.resolve("Parwinder")
 }
@@ -44,7 +44,7 @@ foo().then((data) => {
 
 注：虽然 **async** 函数的返回值表现的就像被包裹了一个 **Promise.resolve** 但是它们并不相等。若返回值是一个 promise，async 函数返回一个不同的 promise 对象，而 Promise.resolve 返回的是同一个。当你想检测 async 函数返回值和原始 promise 的相等性时就会遇到麻烦。[MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function)
 
-```plain_text
+```text
 const p = new Promise((res, rej) => {
   res(1);
 })
@@ -65,7 +65,7 @@ console.log(p === asyncReturn()); // false
 
 **await** 关键字使 JavaScript 等待 promise 完成且返回其结果，同时它只能被用在 **async** 函数中。
 
-```plain_text
+```text
 async function foo() {
     const myPromise = new Promise((resolve, reject) => {
         setTimeout(() => {

@@ -11,7 +11,7 @@ tags:
 
 有一个对象数组：
 
-```plain_text
+```text
 const dataInfo = [
     {name:'zhangsan',age:12},
     {name:'zhangsan',age:12},
@@ -22,7 +22,7 @@ const dataInfo = [
 
 若此时给 dataInfo 的某一项添加一个属性，页面是不会有响应的：
 
-```plain_text
+```text
 this.dataInfo.forEach((item)=>{
     item.color = 'blue'
 })
@@ -34,7 +34,7 @@ this.dataInfo.forEach((item)=>{
 
 ### map
 
-```plain_text
+```text
 this.dataInfo = this.dataInfo.map((item)=>{
     return {
         ...item,
@@ -45,7 +45,7 @@ this.dataInfo = this.dataInfo.map((item)=>{
 
 ### $set
 
-```plain_text
+```text
 this.dataInfo.forEach((item)=>{
     this.$set(item,'color','blue')
 })

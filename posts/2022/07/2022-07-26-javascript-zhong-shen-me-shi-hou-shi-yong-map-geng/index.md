@@ -30,7 +30,7 @@ TL;DR:
 
 当对象作为 hash map 时，最明显的缺点是它只允许 key 为 string 和 symbol 类型，其它类型则会通过 `toString` 隐式转换为字符串。
 
-```plain_text
+```text
 const foo = []
 const bar = {}
 const obj = {[foo]: 'foo', [bar]: 'bar'}
@@ -44,7 +44,7 @@ console.log(obj) // {"": 'foo', [object Object]: 'bar'}
 
 在 ES6 之前，获取 hash map 的唯一方式是通过创建一个空对象。
 
-```plain_text
+```text
 const hashMap = {}
 ```
 
@@ -62,7 +62,7 @@ const hashMap = {}
 
 例如，我们有一个接受对象的 `foo` 方法：
 
-```plain_text
+```text
 function foo(obj) {
 	//...
 	for (const key in obj) {
@@ -77,7 +77,7 @@ function foo(obj) {
 
 一些防御式变成可以避免发生类似的事情，例如：我们可以从 `Object.prototype` 借用真正的 `hasOwnProperty` 方法。
 
-```plain_text
+```text
 function foo(obj) {
 	//...
 	for (const key in obj) {
@@ -110,7 +110,7 @@ function foo(obj) {
 
 我们可以使用古老的 `for ... in` 循环，但是它会把继承的可枚举属性展示出来。
 
-```plain_text
+```text
 Object.prototype.foo = 'bar'
 
 const obj = {id: 1} 
@@ -126,7 +126,7 @@ for (const key in obj) {
 
 最后，key 的顺兴也是臭名昭著不受待见的。在多数浏览器中，数字类型的 key 有更高的优先级，会排在字符串类型 key 之前，即使字符串类型的 key 先于数字类型的 key 添加。
 
-```plain_text
+```text
 const obj = {}
 
 obj.foo = 'first'
@@ -144,7 +144,7 @@ console.log(obj) // {1: 'last', 2: 'second', foo: 'first'}
 
 最后，我们不能依赖通过 `.` 和 `[]` 符号来检测属性是否存在，因为属性值可能被设置为 `undefined`。取而代之我们必须使用 `Object.prototype.hasOwnProperty` 或 `Object.hasOwn` 来检测：
 
-```plain_text
+```text
 const obj = {a: undefined}
 
 Object.hasOwn(obj, 'a') // true
@@ -162,7 +162,7 @@ ES6 给我们带来了 `Map`，它更适合当做 hash map 的用例。
 
 `Map` 同样也提供了更人性化的方法，`Map` 默认就可迭代，意味着你可以轻松的与 `for...of` 一起使用，同样使用嵌套的解构获取第一个条目。
 
-```plain_text
+```text
 const [[firstKey, firstValue]] = map
 ```
 
@@ -186,7 +186,7 @@ const [[firstKey, firstValue]] = map
 
 插入和迭代的性能是以每秒来测量的，我写了一个工具方法 `measureFor` 用来重复执行目标函数，直到设定的最小阈值（就是传入的 `duration` 值）。它返回的是每秒函数执行的平均次数。
 
-```plain_text
+```text
 function measureFor(f, duration) {
   let iterations = 0;
   const now = performance.now();
@@ -295,7 +295,7 @@ function measureFor(f, duration) {
 
 我创建了一个小脚本来测量在每个测试中通过手动触发完全垃圾回收时各自的内存使用情况。与 `node --expose-gc` 一起运行将会得到如下结果：
 
-```plain_text
+```text
 {
   object: {
     'string-key': {

@@ -22,7 +22,7 @@ tags:
 
 blame 的中文就是：**责怪**，可以看出此命令的用处了吧。
 
-```plain_text
+```text
 git blame [-c] [-b] [-l] [--root] [-t] [-f] [-n] [-s] [-e] [-p] [-w] [--incremental]
 	    [-L <range>] [-S <revs-file>] [-M] [-C] [-C] [-C] [--since=<date>]
 	    [--ignore-rev <rev>] [--ignore-revs-file <file>]
@@ -34,7 +34,7 @@ git blame [-c] [-b] [-l] [--root] [-t] [-f] [-n] [-s] [-e] [-p] [-w] [--incremen
 
 1. 命令模式
 
-```plain_text
+```text
 git blame ./path/to/your/file
 ```
 

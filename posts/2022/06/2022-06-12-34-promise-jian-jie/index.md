@@ -34,7 +34,7 @@ tags:
 
 我们使用 `Promise` 构造函数来创建 promise:
 
-```plain_text
+```text
 const myPromise = new Promise();
 ```
 
@@ -44,7 +44,7 @@ const myPromise = new Promise();
 
 promise 为了完成异步任务，时间是不固定的。当异步任务还在执行的时候，promise 处在 pending 状态。一旦完成它将返回值（通常是从异步任务返回的）。
 
-```plain_text
+```text
 const myPromise = new Promise((resolve) => {
     setTimeout(() => {
         resolve("finished async operation");
@@ -68,7 +68,7 @@ myPromise.then((response) => {
 
 有时候异步任务并不总是按预期返回，我们可能会遇到错误。这种情况下，我们使用 `reject` 来提示失败信息。
 
-```plain_text
+```text
 const myPromise = new Promise((resolve, reject) => {
     setTimeout(() => {
         reject("an error has occurred");

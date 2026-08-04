@@ -20,7 +20,7 @@ y 轴可以设置 min、max 选项：
 
 [https://echarts.apache.org/zh/option.html#yAxis.min](https://echarts.apache.org/zh/option.html#yAxis.min)
 
-```plain_text
+```text
 min: function (value) {
     return value.min - 20;
 }

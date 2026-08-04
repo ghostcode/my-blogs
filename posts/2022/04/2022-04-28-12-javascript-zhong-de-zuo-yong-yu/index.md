@@ -32,7 +32,7 @@ JavaScript 中的作用域规定了一个变量或函数的可用范围。根据
 
 当在一个函数中声明一个变量时，它只能在函数中使用外面无法使用。因为它的作用域只归属于函数。
 
-```plain_text
+```text
 const first = "Parwinder"
 
 function sayLastName() {
@@ -45,7 +45,7 @@ console.log(last); // Reference Error: last is not defined
 
 正如你所见，last 在函数外面是无法使用的，在 sayLastName 中是可以使用的。
 
-```plain_text
+```text
 const first = "Parwinder"
 
 function sayLastName() {
@@ -60,7 +60,7 @@ console.log(first); // Parwinder
 
 我们可以读取全局变量并在任何地方使用，同样使用上面的例子：
 
-```plain_text
+```text
 const first = "Parwinder"
 
 function sayLastName() {
@@ -82,7 +82,7 @@ console.log(first); // Parwinder
 
 创建块级作用域方法是使用 const 或 let 在大括号中声明变量。
 
-```plain_text
+```text
 function amICool(name) {
     let attribute;
     if (name === "Parwinder") {
@@ -97,7 +97,7 @@ console.log(amICool("Bhagat")); // undefined because the name was not "Parwinder
 
 上面的例子是为 attribute 创建了函数作用域，我们可以把它缩小些：
 
-```plain_text
+```text
 function amICool(name) {
     if (name === "Parwinder") {
        let attribute = "cool"
@@ -120,7 +120,7 @@ console.log(amICool("Bhagat")); // This will not run as we ran into an error wit
 - 词法作用域又叫静态作用域。
 - 一个声明 被调用时的作用域 不一定是它的词法作用域。相反的，定义时的作用域 才是词法作用域
 
-```plain_text
+```text
 const myName = "Parwinder";
 
 function sayMyName() {

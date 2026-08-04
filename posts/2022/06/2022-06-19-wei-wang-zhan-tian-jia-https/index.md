@@ -23,7 +23,7 @@ tags:
 
 之后把下载的证书文件上传到服务器的一个目录，然后配置：
 
-```plain_text
+```text
 server {
         #SSL 访问端口号为 443
         listen 443 ssl; 
@@ -50,13 +50,13 @@ server {
 
 Nginx 语法检测：
 
-```plain_text
+```text
 nginx -t
 ```
 
 没有问题则重启 Nginx:
 
-```plain_text
+```text
 nginx -s reload
 ```
 
@@ -74,7 +74,7 @@ nginx -s reload
 
 真是一波三折，然后就搜索了一些方法，有说主动把资源路径由 `http` 改为 `//` 或是添加一些方法：
 
-```plain_text
+```text
 add_filter('script_loader_src', 'agnostic_script_loader_src', 20,2);
 function agnostic_script_loader_src($src, $handle) {
     return preg_replace('/^(http|https):/', '', $src);

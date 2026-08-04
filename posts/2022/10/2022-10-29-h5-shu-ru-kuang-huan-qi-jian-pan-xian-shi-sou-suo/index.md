@@ -15,7 +15,7 @@ tags:
 
 ### 安卓
 
-```plain_text
+```text
 <input class="input" type="search">
 ```
 
@@ -23,7 +23,7 @@ tags:
 
 iOS 必须放到 form 中且加 action 不为空才能显示搜索按钮：
 
-```plain_text
+```text
 <form class="form" @submit.prevent action="#">
   <input class="input" type="search">
 </form>

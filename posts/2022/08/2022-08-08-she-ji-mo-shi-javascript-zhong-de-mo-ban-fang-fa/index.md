@@ -64,7 +64,7 @@ tags:
 
 `calculateDamage` 方法重复出现在每个类中，例如：这是不好的代码（复制/粘贴--重复代码）。此方法可以分割为不同的步骤，就像这样：
 
-```plain_text
+```text
 calculateDamage(){
   const multipliers = this.calculateMultipliers();
   const impact = this.calculateImpact(multipliers);
@@ -76,7 +76,7 @@ calculateDamage(){
 
 ![](images/16601936539464.jpg)
 
-```plain_text
+```text
 class Pokemon {
   constructor(_pokemon) {
     this.name = _pokemon.name || 'unknown';
@@ -111,7 +111,7 @@ class Pokemon {
 
 ![](images/16601939913141.jpg)
 
-```plain_text
+```text
 class FightingPokemon extends Pokemon {
   constructor(_pokemon) {
     super(_pokemon);
@@ -142,7 +142,7 @@ class GroundPokemon extends Pokemon {
 
 最后，用户端/上下文使用我们的具体 Pokemon 的代码如下：
 
-```plain_text
+```text
 // Client-Context
 
 const passimian = new FightingPokemon({
@@ -175,7 +175,7 @@ mudsdale.calculateDamage();
 
 上面的代码创建了 Pokemon 的对象且调用了它自身的方法：`calculateDamage`。对于用户端/上下文它的实现是透明的，但代码并没有重复。最后，我创建了两个 npm 脚本分别在应用 `Template-Method` 模式前后运行了一下代码。
 
-```plain_text
+```text
 npm run step0
 npm run step1
 ```

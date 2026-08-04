@@ -21,7 +21,7 @@ tags:
 
 HTML:
 
-```plain_text
+```text
   <div id="target" style="width:200px;height:200px;background-color: #ddd;">
     <label for="toggle">全屏开关<input id="toggle" type="checkbox"></label>
   </div>
@@ -29,7 +29,7 @@ HTML:
 
 JavaScript:
 
-```plain_text
+```text
     let switcher = document.querySelector('#toggle');
     let target = document.querySelector('#target');
 
@@ -64,7 +64,7 @@ JavaScript:
 
 接着我又把 fullscreen 相关的 MDN 文档看了一边，找到一个事件：`fullscreenchange`：**浏览器进入、退出全屏时都会触发该事件**，貌似就是我们要的。
 
-```plain_text
+```text
 addEventListener('fullscreenchange', event => { });
 
 onfullscreenchange = event => { };
@@ -72,7 +72,7 @@ onfullscreenchange = event => { };
 
 修改一下前面的代码，加入手动控制切换状态：
 
-```plain_text
+```text
     function fullscreenchanged  (event) {
       // document.fullscreenElement will point to the element that
       // is in fullscreen mode if there is one. If there isn't one,

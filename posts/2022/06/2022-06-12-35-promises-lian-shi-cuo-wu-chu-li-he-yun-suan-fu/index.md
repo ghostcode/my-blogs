@@ -27,7 +27,7 @@ tags:
 
 假设我们有一个 `waitForMe` 的函数返回 promise，这个函数等待 2 秒后会返回你朋友的名字。
 
-```plain_text
+```text
 const waitForMe = function(name) {
     return new Promise((resolve, reject) => {
         setTimeout(() => {
@@ -44,7 +44,7 @@ waitForMe("Parwinder")
 
 假设你有很多懒惰的朋友，因为你很着急想都给他们打电话。我们可以一个个的给他们打电话（链式操作）。
 
-```plain_text
+```text
 waitForMe("Parwinder")
     .then((data) => {
         console.log(data); // waits 2 seconds and outputs "Parwinder"
@@ -69,7 +69,7 @@ waitForMe("Parwinder")
 
 在 promise 的链式中有两种方法可以处理错误，要么在 `then` 块中传入错误处理器或者使用 `catch` 操作符。我们已经在前一篇文章中讨论了第一种方法。
 
-```plain_text
+```text
 const myPromise = new Promise((resolve, reject) => {
     setTimeout(() => {
         reject("an error has occurred");
@@ -90,7 +90,7 @@ myPromise.then((response) => {
 
 为了解决这些缺点，我们使用 `catch` 操作符。
 
-```plain_text
+```text
 const myPromise = new Promise((resolve, reject) => {
     setTimeout(() => {
         reject("an error has occurred");
@@ -106,7 +106,7 @@ myPromise.then((response) => {
 
 在 promise 的链式调用中，我们可以这样使用 `catch` 操作符：
 
-```plain_text
+```text
 const waitForMe = function (name) {
     return new Promise((resolve, reject) => {
         if (name === "Robert") {
@@ -144,7 +144,7 @@ waitForMe("Parwinder")
 
 `catch` 操作符并不总是必须添加到最后，它可以添加到链式的中间然后可以捕获到它那个位置之前的错误。
 
-```plain_text
+```text
 const waitForMe = function (name) {
     return new Promise((resolve, reject) => {
         if (name === "Robert") {
@@ -193,7 +193,7 @@ promise 上有两个重要的操作符，它们分别适应特定的场景：`Pr
 
 `Promise.all` 使我们可以同时执行多个异步操作，但依旧需要等到它们都完成 了才执行回调。
 
-```plain_text
+```text
 const waitForMe = function (name) {
     return new Promise((resolve, reject) => {
         setTimeout(() => {
@@ -219,7 +219,7 @@ Promise.all([firstPromise, secondPromise, thirdPromise, fourthPromise])
 
 **注意：** `Promise.all` 中即使有一个错误产生，整个结果都会失败。
 
-```plain_text
+```text
 const waitForMe = function (name) {
     return new Promise((resolve, reject) => {
         if (name === "Robert") {
@@ -248,7 +248,7 @@ Promise.all([firstPromise, secondPromise, thirdPromise, fourthPromise])
 
 它会忽略其他成功的 promise，若有多个错误它会返回输入 `Promise.all` 中数组的第一个发生错误的 promise。
 
-```plain_text
+```text
 const waitForMe = function (name) {
     return new Promise((resolve, reject) => {
         if (name === "Robert") {
@@ -281,7 +281,7 @@ Promise.all([firstPromise, secondPromise, thirdPromise, fourthPromise])
 
 `Promise.race` 处理一个特殊的情形，当你需要同时执行多个异步操作，但不需要等到它们全部完成。相反，你想当第一个 promise 完成后尽快执行回调。
 
-```plain_text
+```text
 const waitForMe = function (name, time) {
     return new Promise((resolve, reject) => {
         setTimeout(() => {

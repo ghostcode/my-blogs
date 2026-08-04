@@ -18,7 +18,7 @@ tags:
 
 当你需要为数组中的每个元素进行操作时，在这种情况下 `map()` 很有帮助。你可能会给每个元素进行双倍处理：
 
-```plain_text
+```text
 const arr = [2, 4, 9, 22];
 const map = arr.map(x => x * 2);
 console.log(map); // [ 4, 8, 18, 44 ]
@@ -26,7 +26,7 @@ console.log(map); // [ 4, 8, 18, 44 ]
 
 你使用 map 同样可以获取当前数组元素的下标，回调函数的第二个参数是下标：
 
-```plain_text
+```text
 const arr = [2, 4, 9, 22];
 const map = arr.map((value, index) => value * index); // multiplying array value with its index
 console.log(map); // [ 0, 4, 18, 66 ]
@@ -38,7 +38,7 @@ console.log(map); // [ 0, 4, 18, 66 ]
 
 有时候你需要为 `map()` 指定 `this` 上下文，`map` 支持第二个参数传入 `this`。
 
-```plain_text
+```text
 const util = {
     firstName: "John",
     lastNames: ["Wick", "Malcolm", "Smith"],
@@ -60,7 +60,7 @@ console.log(util.randomNameGenerator()); // [ 'John Wick', 'John Malcolm', 'John
 
 我来举一个例子：
 
-```plain_text
+```text
 const arr = ["2", "4", "9"];
 const map = arr.map(parseInt);
 console.log(map);
@@ -76,7 +76,7 @@ console.log(map);
 
 当你需要为数组中的元素执行一些操作并返回一个值时 `reduce()` 会很有用。你或许需要把数组中的元素相加。
 
-```plain_text
+```text
 const arr = [2, 4, 9, 22];
 const reduce = arr.reduce((final, current) => final + current);
 console.log(reduce); // 37 (2 + 4 + 9 + 22)
@@ -86,7 +86,7 @@ final 就是最初数组中所有元素相加的累加器，current 代表当前
 
 你同样可以获取当前数组循环的下标，回调函数的第三个参数作为下标。
 
-```plain_text
+```text
 const arr = [2, 4, 9, 22];
 // we will add all numbers as well as their indices
 const reduce = arr.reduce((final, current, index) => final + current + index);
@@ -97,7 +97,7 @@ console.log(reduce); // 43 (2 + 0 + 4 + 1 + 9 + 2 + 22 + 3)
 
 我们将再举一个例子来看看 reduce 的强大之处以及使用的场景，我们将会不借助 `flat` 方法来使数组展开。
 
-```plain_text
+```text
 const flatArray = (arr) => {
     let output = [];
     return arr.reduce((final, value) => {
@@ -120,7 +120,7 @@ console.log(flatArray(input)); // [ 1, 2, 3, 10, 11, 12, 21, 22, 23, 31, 32, 33,
 
 当你需要从输入的数组中挑选出满足你标准的元素时 `filter()` 会很有帮助。或许你可能想要数组中所有的偶数或字符串长度大于 6 的元素。
 
-```plain_text
+```text
 const names = ["Parwinder", "Leah", "Lauren", "Eliu", "Robert", "George", "Eric"];
 const output = names.filter(name => name.length >= 6);
 
@@ -132,7 +132,7 @@ console.log(names); // [ 'Parwinder', 'Leah', 'Lauren', 'Eliu', 'Robert', 'Georg
 
 在 `filter()` 方法中同样可以获取数组的下标，回调函数的第二个参数为下标。
 
-```plain_text
+```text
 const arr = [1, 2, 4, 9, 22, 75, 16];
 const filter = arr.filter((current, index) => (current % index === 0));
 // return values that are divisible by the index they are on

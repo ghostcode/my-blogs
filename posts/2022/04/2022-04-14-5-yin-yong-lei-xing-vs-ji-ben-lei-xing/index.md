@@ -22,7 +22,7 @@ tags:
 
 在我之前的文章中谈到了许多 JavaScript 中的类型，String、Number 或者是 Boolean 都是按值传递。那这又代表着什么呢？
 
-```plain_text
+```text
 let person = "Parwinder";
 let human = person;
 
@@ -41,7 +41,7 @@ console.log(human); // Parwinder
 
 Object、Array、Set 和 Map 都是按引用传递而非按值。
 
-```plain_text
+```text
 let personObject = {
     firstName: "Parwinder",
     lastName: "Bhagat"
@@ -64,7 +64,7 @@ console.log(humanObject.firstName); // Ricky
 
 ### 基本数据类型的例子
 
-```plain_text
+```text
 function changeValue(arg) {
     arg = "This is a new value";
     return arg;
@@ -79,7 +79,7 @@ console.log(person); // Parwinder
 
 ### 引用类型的例子
 
-```plain_text
+```text
 function changeValue(arg) {
     arg.name = "Ricky";
     return arg;
@@ -99,7 +99,7 @@ console.log(person); // { name: 'Ricky', age: 33 }
 
 若你想拷贝对象的值而不是按引用传递，则需要克隆对象。你可以通过 **spread(...)** 操作符：
 
-```plain_text
+```text
 let personObject = {
     firstName: "Parwinder",
     lastName: "Bhagat"
@@ -122,7 +122,7 @@ console.log(humanObject.firstName); // Parwinder
 
 简短的回答：不。我们上面使用 **spread** 操作符只是浅拷贝，浅拷贝只是赋值了对象的第一层属性，更深层的属性依旧是引用类型。
 
-```plain_text
+```text
 let personObject = {
     firstName: "Parwinder",
     lastName: "Bhagat",

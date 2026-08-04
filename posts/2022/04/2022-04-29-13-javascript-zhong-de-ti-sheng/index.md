@@ -24,7 +24,7 @@ JavaScript 中的提升允许你在变量和函数声明之前使用它们。
 
 ### 函数提升
 
-```plain_text
+```text
 console.log(helloWorld()); // Hello World
 console.log(multiplyNumbers(10, 5)); // 50
 
@@ -41,7 +41,7 @@ function multiplyNumbers(a, b) {
 
 ### var 声明变量提升
 
-```plain_text
+```text
 console.log(age); // undefined
 console.log(foo); // Reference Error: foo is not defined
 
@@ -54,7 +54,7 @@ var age = 10;
 
 let 和 const 声明的变量也会提升，但并不像 var 声明的那样默认初始化一个默认值 undefined。在初始化之前读取通过 let 或 const 声明的变量则会抛出错误。
 
-```plain_text
+```text
 console.log(num); // Throws ReferenceError exception as the variable value is uninitialized
 let num = 6; // Initialization
 ```
@@ -63,7 +63,7 @@ let num = 6; // Initialization
 
 这里加一些 TDZ（Temporal dead zone）的内容，TDZ 是指从块级作用域的开始到变量声明结束：
 
-```plain_text
+```text
 { // TDZ starts at beginning of scope
   console.log(bar); // undefined
   console.log(foo); // ReferenceError
@@ -74,7 +74,7 @@ let num = 6; // Initialization
 
 之所以称为“暂时”，那是因为区域是根据代码的执行顺序（时间）而不是代码的书写顺序（位置）。例如：下面例子可以正常工作，即使函数在 let 声明的变量之前使用它，这个函数已经出了 TDZ 的范围。
 
-```plain_text
+```text
 {
     // TDZ starts at beginning of scope
     const func = () => console.log(letVar); // OK
@@ -94,7 +94,7 @@ let num = 6; // Initialization
 
 就像例子中的 age ，只提升了声明并没有把值赋值给它。由于只提升了声明这个原则，若例子中是函数表达式你则无法使用提升来使用它。
 
-```plain_text
+```text
 console.log(helloWorld()); // helloWorld is not defined
 console.log(multiplyNumbers(10, 5));
 

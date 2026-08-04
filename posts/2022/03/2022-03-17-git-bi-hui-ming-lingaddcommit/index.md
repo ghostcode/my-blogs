@@ -12,13 +12,13 @@ tags:
 在我们初始化好项目或克隆一个项目之后，我们就需要开始工作。修改文件，提交文件，循环往复。  
 此时我在文件 app.js 中新增了一些东西以及新增了一个 other.js 文件:
 
-```plain_text
+```text
 console.log('edit sth')
 ```
 
 通常我们会检查一下现在，对当前项目做了哪些修改，特别是在项目庞大以及修改的文件多了以后，再提交之前进行查看是很有必要的：
 
-```plain_text
+```text
 git status
 ```
 
@@ -28,7 +28,7 @@ git status
 
 确认以上文件确实需要提交，执行：
 
-```plain_text
+```text
 git add app.js other.js
 ```
 
@@ -38,7 +38,7 @@ git add app.js other.js
 
 文件变成绿色说明已经准备好备注信息，当然这一步的 git status 不是必须的。之后 git commit 备注一些这次修改的内容：
 
-```plain_text
+```text
 git commit -m "edit app.js & add other.js file"
 ```
 

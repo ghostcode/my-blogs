@@ -16,7 +16,7 @@ tags:
 
 IIFE 是一个声明和调用在同一时间的函数。你通过匿名函数和 `()` 来闭合函数，然后紧跟一对小括号来立即调用它。
 
-```plain_text
+```text
 (function(name){ // function expression enclosed in ()
     console.log(`Hello ${name}`); // Hello Parwinder
 })("Parwinder"); // Immediately called by using () in the end. Yes we can pass arguments
@@ -32,7 +32,7 @@ IIFE 是一个声明和调用在同一时间的函数。你通过匿名函数和
 
 不能因为我们在写上面函数时用了 `function` 关键字并不意味着你也必须要这样做。随着 ES6 的流行，你也可以使用箭头函数。
 
-```plain_text
+```text
 (name => {
     console.log(`Hello ${name}`); // Hello Parwinder
 })("Parwinder");
@@ -40,7 +40,7 @@ IIFE 是一个声明和调用在同一时间的函数。你通过匿名函数和
 
 另一个创建 IIFE 的方法是使用取反操作符 `!`，当我们使用 `function` 关键字时，创建的是函数声明。
 
-```plain_text
+```text
 function myName() {
     return "Parwinder";
 }
@@ -50,7 +50,7 @@ console.log(myName()); // Parwinder
 
 你必须调用这个函数来返回结果。如果我们在前面加上取反操作符，它就会变成函数表达式。
 
-```plain_text
+```text
 !function myName() {
     return "Parwinder";
 }

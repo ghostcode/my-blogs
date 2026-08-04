@@ -15,7 +15,7 @@ tags:
 
 ### 事件监听和移除
 
-```plain_text
+```text
 mounted(){
     window.addEventListener('online',this.handleOnline)
     this.$once('hook:beforeDestroy',function() {
@@ -26,7 +26,7 @@ mounted(){
 
 ### 定时器清除
 
-```plain_text
+```text
 mounted() {
       const timer = setInterval(() => { ... }, 1000);
       this.$once('hook:beforeDestroy', () => clearInterval(timer);)
@@ -35,7 +35,7 @@ mounted() {
 
 ## 父子组件（子组件可控）
 
-```plain_text
+```text
 // 父组件：
 <Child @mounted="handleMounted"></Child>
 
@@ -47,7 +47,7 @@ mounted() {
 
 改进：
 
-```plain_text
+```text
 // 父组件：
 <Child @hook:mounted="handleMounted"></Child>
 // 子组件：
@@ -60,6 +60,6 @@ mounted() {
 
 若想监听第三方组件，没有办法改它们的源码，只能通过 hook 方式：
 
-```plain_text
+```text
 <ThirdComponent @hook:mounted="handleMounted"></ThirdComponent>
 ```

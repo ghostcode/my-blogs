@@ -22,7 +22,7 @@ tags:
 
 > 无非是用一个变量来标识当前是否已经为某个类创建过对象，如果是，则在下一次获取该类的实例时，直接返回之前创建的对象。
 
-```plain_text
+```text
 class Singleton {
   instance = null;
   static getInstance() {
@@ -37,13 +37,13 @@ class Singleton {
 }
 ```
 
-```plain_text
+```text
 console.log(Singleton.getInstance() === Singleton.getInstance()) // true
 ```
 
 这里的 `instance` 属性就是那个实例是否创建的标识。单例的核心代码如下：
 
-```plain_text
+```text
 let instance;
 if(!instance){
     instance = xxx
@@ -57,7 +57,7 @@ if(!instance){
 
 登录框：
 
-```plain_text
+```text
 class LoginForm {
   instance = null;
   static showLogin() {
@@ -87,7 +87,7 @@ Vue 中单例组件：
 
 如何把本来不是一个单例的函数如何改造为一个单例呢，难道要像上面添加标识和方法吗？如果都这样做的话有点麻烦，我们可以抽象一个单例工厂方法：
 
-```plain_text
+```text
 
 function SingletonFactory(fn) {
   if (!fn.instance) {
@@ -99,7 +99,7 @@ function SingletonFactory(fn) {
 
 案例：
 
-```plain_text
+```text
 class Fun {
   constructor(project, year) {
     this.project = project;
@@ -116,7 +116,7 @@ console.log(SingletonFactory(Fun, "前端黑板报", 2017) == SingletonFactory(F
 
 或者:
 
-```plain_text
+```text
 let getSingle = function(fn){
     let result;
     return function(){
@@ -127,7 +127,7 @@ let getSingle = function(fn){
 
 使用：
 
-```plain_text
+```text
 function Test() {
   console.log(1)
   return this
@@ -140,7 +140,7 @@ console.log(getSingleTest() == getSingleTest()) // 1 true
 
 或者使用代理类：
 
-```plain_text
+```text
 let ProxySingleton = (function () {
   let instance
   return function (fn) {
@@ -154,7 +154,7 @@ let ProxySingleton = (function () {
 
 使用：
 
-```plain_text
+```text
 function Test(...args) {
   //console.log(args)
 }

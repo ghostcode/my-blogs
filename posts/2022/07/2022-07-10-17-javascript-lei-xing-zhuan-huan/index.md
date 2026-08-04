@@ -23,7 +23,7 @@ JavaScript 中 Boolean 值有两个：`true` 和 `false`。但是，JavaScript �
 
 我们可以使用取反操作符 `!` 在 true 和 false 之间来回切换。这种转换也把数据类型转为了 `boolean`。
 
-```plain_text
+```text
 const a = null;
 const b = undefined;
 const c = "";
@@ -47,7 +47,7 @@ console.log(typeof z); // boolean
 
 不仅把类型转为了 boolean ，还改变了变量的值。如果你需要转换 boolean 类型同时保持对应的 `truthy` 或 `falsy` 使用 `!!`。
 
-```plain_text
+```text
 const a = null;
 const b = undefined;
 const c = "";
@@ -80,7 +80,7 @@ console.log(z); // false
 
 使用 `toString()` 方法。
 
-```plain_text
+```text
 const num = 7;
 console.log(typeof num); // number
 const numString = num.toString();
@@ -89,7 +89,7 @@ console.log(typeof numString); // string
 
 或使用便捷方式在后面添加 `""`。
 
-```plain_text
+```text
 const num = 7;
 console.log(typeof num); // number
 const numString = num + "";
@@ -100,21 +100,21 @@ console.log(typeof numString); // string
 
 `parseInt()` 解析一个字符串为整数，你传递给它的字符串作为第一个参数，第二个参数作为基数。它指定使用哪个进制类型：hexadecimal (16), octal (8), or decimal (10)。
 
-```plain_text
+```text
 console.log(parseInt("0xF", 16)); // 15
 console.log(parseInt("321", 10)); // 321
 ```
 
 或者使用便捷方法在字符串之前添加 `+`!
 
-```plain_text
+```text
 console.log(+"0xF"); // 15
 console.log(+"321"); // 321
 ```
 
 有些情况下 `+` 可能被用于字符串链接。在那种情况下，使用按位运算操作符 `~` 两次：
 
-```plain_text
+```text
 console.log(~~"0xF"); // 15
 console.log(~~"321"); // 321
 ```

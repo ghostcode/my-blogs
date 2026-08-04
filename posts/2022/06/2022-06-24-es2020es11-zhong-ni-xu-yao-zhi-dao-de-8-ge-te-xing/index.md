@@ -25,13 +25,13 @@ Babel 和 Webpack 允许我们有条件的把 JavaScript 文件作为模块引�
 
 我们假设你有一个 greeting 模块，接收 name 作为参数同时打印出 name 相关的问候信息。
 
-```plain_text
+```text
 export const greeting = (name) => console.log(`Hello ${name}`);
 ```
 
 你可以有条件的引入到应用中：
 
-```plain_text
+```text
 const time = "morning"; // this is dynamically set to the time of day, hardcoded for example
 
 if (time === "morning") {
@@ -44,7 +44,7 @@ if (time === "morning") {
 
 我之前的博文中提到过私有变量和方法，让我们一起来看下例子：
 
-```plain_text
+```text
 class ObjectCreator {
     #meaningOfLife;
 
@@ -76,7 +76,7 @@ JavaScript 中获取对象属性是一个常见操作，多数时候这些属性
 
 `?.` 操作符在对象上执行属性获取。在链式获取属性时，可选链不是抛出错误而是遇到第一个 undefined/null 时尽快的结束并返回 `undefined`。
 
-```plain_text
+```text
 const myObject = {
     name: "Parwinder",
     car: "Cybertruck",
@@ -102,7 +102,7 @@ console.log(myObject.computers.second.spec.cpu); // Cannot read property 'cpu' o
 
 我们可以通过使用可选链来解决 `cpu` 的访问错误。
 
-```plain_text
+```text
 myObject?.computers?.second?.spec?.cpu // undefined
 
 // Concise and easy to read code
@@ -115,7 +115,7 @@ myObject.computers.second.spec?.cpu
 
 之前文章已经介绍过，这里就只写例子：
 
-```plain_text
+```text
 const promise1 = Promise.resolve("Parwinder");
 const promise2 = new Promise((resolve) => {
     setTimeout(() => {
@@ -132,7 +132,7 @@ Promise.allSettled([promise1, promise2, promise3, promise4]).then((data) => {
 
 一旦上面四个 promise 结束，`allSettled` 会把结果传递到 then 的 callback 中，打印如下：
 
-```plain_text
+```text
 [{
   status: "fulfilled",
   value: "Parwinder"
@@ -152,7 +152,7 @@ Promise.allSettled([promise1, promise2, promise3, promise4]).then((data) => {
 
 `matchAll` 是 String 原型上的新方法，它使我们可以把字符串与正则进行匹配，然后返回一个 iterator 对象代表所有匹配的结果。
 
-```plain_text
+```text
 const input = 'Hello Andy, Where is Beth? Emily was asking for her.';
 const regex = /[A-E]/g;
 const matches = input.matchAll(regex);
@@ -172,7 +172,7 @@ console.log([...matches][0]);
 
 `globalThis` 的目的就是提供一个标准的获取全局对象的方法：
 
-```plain_text
+```text
 console.log(globalThis); // Window {...} for browsers
 console.log(globalThis); // Object [global] {...} for Node
 console.log(globalThis); // DedicatedWorkerGlobalScope {...} for Web Workers
@@ -184,7 +184,7 @@ console.log(globalThis); // DedicatedWorkerGlobalScope {...} for Web Workers
 
 我们通过在整数尾部添加 `n` 或 调用 `BigInt()` 来创建 `BigInt` 类型整数。
 
-```plain_text
+```text
 const bigint = 9879846412313194464434496849n;
 const bigintByMethod = BigInt("9879846412313194464434496849");
 
@@ -206,7 +206,7 @@ console.log(typeof bigintFromExisting); // bigint
 
 `??` 运算符当其左侧的值为 `null` 或 `undefined` 时返回其右侧的值，反之返回左侧的值。
 
-```plain_text
+```text
 const luckyNumber = 0 ?? 42;
 console.log(luckyNumber); // 0
 

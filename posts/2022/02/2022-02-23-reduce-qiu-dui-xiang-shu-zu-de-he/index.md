@@ -11,7 +11,7 @@ tags:
 
 reduce 计算数字数组之和很方便：
 
-```plain_text
+```text
 let sum = [0, 1, 2, 3].reduce(function (previousValue, currentValue) {
   return previousValue + currentValue
 })
@@ -20,7 +20,7 @@ let sum = [0, 1, 2, 3].reduce(function (previousValue, currentValue) {
 
 但若是对象数组：
 
-```plain_text
+```text
     var data = [
         {
             "label": "碱工段",
@@ -59,7 +59,7 @@ let sum = [0, 1, 2, 3].reduce(function (previousValue, currentValue) {
 
 若此时还用上面直接写会得到：null。正确做法需要稍微处理一下：
 
-```plain_text
+```text
 var total = data.reduce((prevValue,currentValue)=>{
     return prevValue + currentValue.value
 },0)

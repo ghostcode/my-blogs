@@ -68,7 +68,7 @@ tags:
 
 当在写前端项目时，通常是要考虑使用动态导入来分割代码。例如：在 React 中你可以使用 `React.lazy()` 使代码分割为多块。使用哪个框架并不重要，但我们以写 react app 为例，你把所有的 routes 整洁的聚合与 routes.js 文件中：
 
-```plain_text
+```text
 // routes.js
 export Route1 from 'route1'
 export Route2 from 'route2'
@@ -78,7 +78,7 @@ export Route4 from 'route4'
 
 若你打算利用懒加载来使你的应用更快，你可能会写出下面的代码：
 
-```plain_text
+```text
 const LazyRoute1 = React.lazy(() => import('./routes').then(module => ({ default: module.Route1 }));
 ```
 

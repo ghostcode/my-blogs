@@ -21,7 +21,7 @@ Tailwindcss 是一个功能类优先的 CSS 框架，通过 flex, pt-4, text-cen
 
 它与常规的 Bootstrap、Bulma 和 Material UI 不同之处在于没有提供预设的组件，比如：按钮、菜单和面包屑等。在 Bootstrap 中创建一个按钮：
 
-```plain_text
+```text
 <button type="button" class="btn btn-primary">Primary</button>
 <button type="button" class="btn btn-secondary">Secondary</button>
 <button type="button" class="btn btn-success">Success</button>
@@ -40,7 +40,7 @@ Tailwindcss 是一个功能类优先的 CSS 框架，通过 flex, pt-4, text-cen
 
 而 Tailwindcss 没有固定的预设样式，所以需要自己组合：
 
-```plain_text
+```text
 <button class="bg-sky-600 hover:bg-sky-700 ...">
   Save changes
 </button>
@@ -70,11 +70,11 @@ Tailwindcss 是一个功能类优先的 CSS 框架，通过 flex, pt-4, text-cen
 
 我们这里使用的是 V3 版本的 CDN（不推荐），若想配合构建工具看看官网如何使用的。V2 的 CDN 是引入一个 CSS 文件，而 V3 引入的是一个 script 。
 
-```plain_text
+```text
 <script src="https://cdn.tailwindcss.com"></script>
 ```
 
-```plain_text
+```text
 <h1 class="text-3xl font-bold underline">
     Hello world!
 </h1>
@@ -88,7 +88,7 @@ Tailwindcss 是一个功能类优先的 CSS 框架，通过 flex, pt-4, text-cen
 
 [https://tailwindcss.com/docs/hover-focus-and-other-states](https://tailwindcss.com/docs/hover-focus-and-other-states)
 
-```plain_text
+```text
 <h1 class="text-3xl font-bold underline hover:bg-violet-600">
     Hello world!
 </h1>
@@ -104,7 +104,7 @@ Tailwindcss 是一个功能类优先的 CSS 框架，通过 flex, pt-4, text-cen
 
 我们之前给某个样式添加 hover 如何做？
 
-```plain_text
+```text
 .btn-primary {
   background-color: #0ea5e9;
 }
@@ -115,7 +115,7 @@ Tailwindcss 是一个功能类优先的 CSS 框架，通过 flex, pt-4, text-cen
 
 在 Tailwindcss 中不是给现有的 class 添加一个 hover 状态，而是新增一个特定功能的 class :
 
-```plain_text
+```text
 .bg-sky-500 {
   background-color: #0ea5e9;
 }

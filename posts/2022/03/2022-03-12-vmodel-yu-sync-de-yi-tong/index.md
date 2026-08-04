@@ -15,7 +15,7 @@ tags:
 
 ### v-model （2.2.0+）
 
-```plain_text
+```text
 <!--v-model写法-->
 <my-component v-model="value">
 <!--展开语法糖后的写法-->
@@ -27,7 +27,7 @@ tags:
 
 使用：
 
-```plain_text
+```text
 // 父组件
 <child v-model="love"/>
 
@@ -50,7 +50,7 @@ tags:
 
 v-model 默认会利用名为 value 的 prop 和名为 input 的事件，但是可通过 model 来修改，同时需要手动的抛出修改后 event 的名字：
 
-```plain_text
+```text
 Vue.component('my-component', {
   model: {
     prop: 'checked',
@@ -71,13 +71,13 @@ Vue.component('my-component', {
 
 组件使用方法不变：
 
-```plain_text
+```text
 <my-component v-model="checkedStatus">
 ```
 
 ### .sync (2.3.0+)
 
-```plain_text
+```text
 <!--语法糖.sync-->
 <my-component :value.sync="msg" />
 <!--编译后的写法-->
@@ -89,7 +89,7 @@ Vue.component('my-component', {
 
 使用：
 
-```plain_text
+```text
 // 父组件
 <dialog :visible.sync="isVisible"/>
 

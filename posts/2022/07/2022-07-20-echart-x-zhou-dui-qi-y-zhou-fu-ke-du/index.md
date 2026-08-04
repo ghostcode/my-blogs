@@ -17,7 +17,7 @@ tags:
 
 其实在 X，Y 的轴线有个配置项：`onZero`。
 
-```plain_text
+```text
 xAxis.axisLine. onZero = true
 
 boolean
@@ -25,7 +25,7 @@ boolean
 X 轴或者 Y 轴的轴线是否在另一个轴的 0 刻度上，只有在另一个轴为数值轴且包含 0 刻度时有效。
 ```
 
-```plain_text
+```text
     xAxis: {
         axisLine:{
           onZero:false, // 添加

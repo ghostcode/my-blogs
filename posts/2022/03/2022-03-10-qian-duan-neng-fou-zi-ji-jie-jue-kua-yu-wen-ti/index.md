@@ -31,7 +31,7 @@ Window:
 
 Mac:
 
-```plain_text
+```text
 //chrome 浏览器
 open -a "Google Chrome" --args --disable-web-security  --user-data-dir
 //safari 浏览器 
@@ -40,6 +40,6 @@ open -a '/Applications/Safari.app' --args --disable-web-security --user-data-dir
 
 Linux:
 
-```plain_text
+```text
 chromium-browser --disable-web-security
 ```

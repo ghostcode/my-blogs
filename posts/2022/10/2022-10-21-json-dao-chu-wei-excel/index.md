@@ -16,7 +16,7 @@ JSON 数据导出 Excel 文件需要借助 [SheetJS](https://github.com/SheetJS/
 
 ### HTML 表格导出为 Excel 文件
 
-```plain_text
+```text
 <!-- 文件中引入脚本-->
 <script src="https://cdn.sheetjs.com/xlsx-latest/package/dist/xlsx.full.min.js"></script>
 
@@ -54,7 +54,7 @@ document.getElementById("sheetjsexport").addEventListener('click', function() {
 
 解决方案是：拼接两个表格。
 
-```plain_text
+```text
 const exportTableWrap = document.querySelector(".export-table");
 const tables = exportTableWrap.querySelectorAll('.ant-table-fixed')
 const ws = XLSX.utils.table_to_sheet(tables[0]);

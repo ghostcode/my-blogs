@@ -20,7 +20,7 @@ tags:
 
 ### 基础结构
 
-```plain_text
+```text
 <div class="wrap">
   <div></div>
   <div></div>
@@ -29,7 +29,7 @@ tags:
 
 ### 宽度大
 
-```plain_text
+```text
 .wrap {
   width: 800px;
   height: 400px;
@@ -63,13 +63,13 @@ tags:
 
 #### 第一个 div ：
 
-```plain_text
+```text
 200 + 100 * 1 = 300 
 ```
 
 #### 第二个 div：
 
-```plain_text
+```text
 200 + 100 * 3 = 500
 ```
 
@@ -77,7 +77,7 @@ tags:
 
 ### 宽度小
 
-```plain_text
+```text
 .wrap {
   width: 200px;
   height: 400px;
@@ -100,13 +100,13 @@ tags:
 
 现在父元素总宽：`200px` 小于 子元素之和：`200 + 200`，那就要根据缩放比例来缩放子元素。计算公式如下：
 
-```plain_text
+```text
 （200 + 200) - 200 = 200
 ```
 
 这 200 就要根据 `flex-shrink` 之和来分：
 
-```plain_text
+```text
 200 / (1 + 3) = 50
 ```
 
@@ -114,13 +114,13 @@ tags:
 
 #### 第一个 div：
 
-```plain_text
+```text
 200 - 1 * 50 = 150
 ```
 
 #### 第二个 div:
 
-```plain_text
+```text
 200 - 3 * 50 = 50
 ```
 

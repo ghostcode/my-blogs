@@ -15,7 +15,7 @@ tags:
 
 弹框预览代码：（AbsRun 是预览组件）
 
-```plain_text
+```text
 <dialog>
     <AbsRun :id='id'></AbsRun>
 </dialog>
@@ -23,7 +23,7 @@ tags:
 
 我设想的画布组件代码：
 
-```plain_text
+```text
 <div id='canvas-panel'>
     <AbsRun :id="id"></AbsRun>
 </div>
@@ -39,7 +39,7 @@ tags:
 
 首先画布组件需要使用 AbsRun 组件，所以代码如下：
 
-```plain_text
+```text
 // 画布组件
 
 import AbsRun from '../abs-run.vue'
@@ -51,7 +51,7 @@ components:{
 
 AbsRun 组件是预览的，所以又得需要注册所有的组件，当然包括画布组件：
 
-```plain_text
+```text
 import xxx from '../components/xxx.vue'
 import CanvasPanel from '../components/canvas-panel.vue'
 
@@ -67,7 +67,7 @@ components:{
 
 在我们的例子中，把  `<tree-folder>` 组件设为了那个点。我们知道那个产生悖论的子组件是 `<tree-folder-contents>`  组件，所以我们会等到生命周期钩子 beforeCreate 时去注册它：
 
-```plain_text
+```text
 beforeCreate: function () {
   this.$options.components.TreeFolderContents = require('./tree-folder-contents.vue').default
 }
@@ -75,7 +75,7 @@ beforeCreate: function () {
 
 或：
 
-```plain_text
+```text
 components: {
   TreeFolderContents: () => import('./tree-folder-contents.vue')
 }
@@ -83,7 +83,7 @@ components: {
 
 那在我的这种场景下，画布组件就是产生悖论的子组件，所以等到生命周期钩子 beforeCreate 时再去注册 AbsRun:
 
-```plain_text
+```text
 beforeCreate(){
   this.$options.components.AbsRun = () => import('../abs-run')
 },

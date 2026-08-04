@@ -19,7 +19,7 @@ tags:
 实现：  
 reasons 那层删除很容易想到，就根据 reason 的 id 遍历匹配。利用数组的 filter 方法：
 
-```plain_text
+```text
 let reasons = [...]
 function delReason(targetReason){
     reasons = reasons.filter((item)=>{
@@ -32,7 +32,7 @@ function delReason(targetReason){
 
 **删除某个 reason 下指定的 measure。**
 
-```plain_text
+```text
 let reasons = [...]
 
 function delMeasure(targetMeasure){
@@ -46,7 +46,7 @@ function delMeasure(targetMeasure){
 
 测试数据：
 
-```plain_text
+```text
     "reasons": [
         {
             "tenantId": "1268024398774177794",

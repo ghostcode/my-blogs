@@ -19,7 +19,7 @@ tags:
 
 ### String(通常用于文本)
 
-```plain_text
+```text
    `Mary` is a string surrounded by backticks
    'John' is a string surrounded by single quotes
    "Parwinder" is a string surrounded by double quotes
@@ -27,7 +27,7 @@ tags:
 
 上面三个例子都是合法的字符串，使用反引号的优势是允许你创造多行的字符串。例如：
 
-```plain_text
+```text
    `This is an
    example of
    a multi
@@ -36,7 +36,7 @@ tags:
 
 反引号更酷的功能是允许你在字符串中执行表达式。也就是字符串连接动态值时不需要加号运算符：
 
-```plain_text
+```text
 const name = "Parwinder";
    console.log(`Hello my name is ${name}`); // Hello my name is Parwinder
 ```
@@ -45,7 +45,7 @@ const name = "Parwinder";
 
 Numbers 是不带引号的，JavaScript 提供了许多帮助方法，下面是一些 Math 的方法：
 
-```plain_text
+```text
    Math.round(20.5) => 21
    Math.round(20.1) => 20
    Math.floor(20.7) => 20
@@ -55,7 +55,7 @@ Numbers 是不带引号的，JavaScript 提供了许多帮助方法，下面是�
 
 一个 JavaScript 中常见的关于数值相加的面试问题：
 
-```plain_text
+```text
 console.log(0.1 + 0.2) // 0.30000000000000004
 ```
 
@@ -63,7 +63,7 @@ console.log(0.1 + 0.2) // 0.30000000000000004
 
 另外，**NaN** 是一个数值类型的特殊值代表非数值类型。当你用一个数值除以字符串时：
 
-```plain_text
+```text
 console.log(12/'a') // NaN
 ```
 
@@ -73,7 +73,7 @@ console.log(12/'a') // NaN
 
 当我们谈到比较或者 boolean 时，一般都会介绍 **\==** 和 **\====**：
 
-```plain_text
+```text
    console.log(10 == "10"); // true
    console.log(10 === "10") // false
 ```
@@ -84,7 +84,7 @@ console.log(12/'a') // NaN
 
 在 JavaScript 中有两种方法标识“空”，null 和 undefined。Null 是我们有一个变量并且我们给它赋值了一个 null -- 我们显式的给变量赋了空：
 
-```plain_text
+```text
    let dog = null;
    console.log(dog); // null
 ```
@@ -97,7 +97,7 @@ console.log(12/'a') // NaN
 
 在 JavaScript 中表示空，例如声明一个变量但不赋值，它的结果就是 undefined:
 
-```plain_text
+```text
    let dog;
    console.log(dog); // undefined
 ```
@@ -106,7 +106,7 @@ console.log(12/'a') // NaN
 
 JavaScript 新添加的一个数据类型，它用来获得一个唯一的标识。每一个从 Symbol() 返回的值都是唯一的，它一般用来作为对象属性的唯一标识。传递给 Symbol() 的参数只用于标识，一般用于调试使用。就算值相同 Symbol() 返回的结果也不同：
 
-```plain_text
+```text
 let id1 = Symbol("id");
 let id2 = Symbol("id");
 
@@ -115,7 +115,7 @@ alert(id1 == id2); // false
 
 对象字面量添加 Symbol() 返回的标识：
 
-```plain_text
+```text
 let id = Symbol("id");
 
 let user = {
@@ -126,7 +126,7 @@ let user = {
 
 一定要加中括号，是为了和字符串 'id' 的区分，另外 **for..in** 和 **Object.keys()** 会忽略它：
 
-```plain_text
+```text
 let id = Symbol("id");
 let user = {
   name: "John",
@@ -146,7 +146,7 @@ Object.keys(user) // ['name','age']
 
 JavaScript 中一切皆对象，对象字面量一般表示数据的集合。
 
-```plain_text
+```text
    const person = {
        first: "Parwinder",
        last: "Bhagat",

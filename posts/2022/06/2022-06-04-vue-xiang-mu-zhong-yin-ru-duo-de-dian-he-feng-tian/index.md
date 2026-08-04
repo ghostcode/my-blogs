@@ -22,7 +22,7 @@ tags:
 
 天气代码如下：
 
-```plain_text
+```text
 <div id="he-plugin-standard"></div>
 <script>
 WIDGET = {
@@ -42,7 +42,7 @@ WIDGET = {
 
 现在遇到的问题是，上面代码只能一次插入一个地点的天气，需求是要求展示6个地点的天气，也就是会有6个上面类似的代码块。如果只展示一个，Vue 中业务代码如下：
 
-```plain_text
+```text
 <template>
     <div id="he-plugin-standard"></div>
 </template>

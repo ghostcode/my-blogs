@@ -18,7 +18,7 @@ tags:
 
 让我们看一下下面的代码：
 
-```plain_text
+```text
 const name = "Lydia"
 const age = 21
 const city = "San Francisco"
@@ -85,7 +85,7 @@ console.log(getPersonInfo())
 
 除了全局和局部作用域之外，还有一个块作用域。使用 `let` 或 `const` 关键字声明的变量的范围限定为最近的大括号 ( `{ }` )。
 
-```plain_text
+```text
 const age = 21
 
 function checkAge() {

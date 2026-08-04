@@ -32,7 +32,7 @@ ES2020 或 ES11 引入了 `promise.allSettled`，所以它是很新的方法所�
 
 `allSettled` 则会等待所有的 promise 完成然后返回所有按输入顺序对应的结果。当异步的任务彼此没有依赖关系使用 `allSettled` 然后重试失败的任务。若你的执行步骤依赖所有的异步任务则使用 `all`。
 
-```plain_text
+```text
 const promise1 = Promise.resolve("Parwinder");
 const promise2 = new Promise((resolve) => {
     setTimeout(() => {
@@ -49,7 +49,7 @@ Promise.allSettled([promise1, promise2, promise3, promise4]).then((data) => {
 
 上面四个任务一旦都结束（成功或失败），`allSettled` 则会向 then 的回调函数中传递结果，打印如下：
 
-```plain_text
+```text
 [{
   status: "fulfilled",
   value: "Parwinder"
@@ -71,7 +71,7 @@ Promise.allSettled([promise1, promise2, promise3, promise4]).then((data) => {
 
 `any` 与 `all` 是相对的。
 
-```plain_text
+```text
 const promise1 = Promise.resolve("Parwinder");
 const promise2 = new Promise((resolve) => {
     setTimeout(() => {
@@ -88,7 +88,7 @@ Promise.any([promise1, promise2, promise3, promise4]).then((data) => {
 
 假设所有的 promise 都返回错误：
 
-```plain_text
+```text
 const promise1 = Promise.reject("Parwinder");
 const promise2 = new Promise((resolve,reject) => {
     setTimeout(() => {
@@ -107,7 +107,7 @@ Promise.any([promise1, promise2, promise3, promise4]).then((data) => {
 
 `race` 会返回第一个成功或失败 promise 的结果。
 
-```plain_text
+```text
 const promise1 = new Promise((resolve, reject) => {
   setTimeout(resolve, 500, 'one');
 });
@@ -125,7 +125,7 @@ Promise.race([promise1, promise2]).then((value) => {
 
 若传递给 `race` 的参数为空数组，则永远不会有结果：
 
-```plain_text
+```text
 var foreverPendingPromise = Promise.race([]);
 console.log(foreverPendingPromise);
 setTimeout(function(){

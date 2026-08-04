@@ -18,7 +18,7 @@ tags:
 
 `console` 对象提供了调试打印的能力，它是一个全局对象可以在任何地方获取。在任何代码中问题定位都是很常见的，console 方法使得打印语句、变量、方法和错误变得简单。
 
-```plain_text
+```text
 console.log("Running the program...");
 // Running the program...
 ```
@@ -29,7 +29,7 @@ console.log("Running the program...");
 
 当 `console.assert()` 的第一个参数是 false 的时候，会打印信息和堆栈到控制台。
 
-```plain_text
+```text
 const error = "Number is not divisible by 2";
 console.assert(5 % 2 === 0, { errorMsg: error });
 // Assertion failed: { errorMsg: "Number is not divisible by 2" }
@@ -45,7 +45,7 @@ console.assert(4 % 2 === 0, { errorMsg: error });
 
 `console.dir` 可以展示一个可交互的特定 JavaScript 对象上的属性列表。例如：若我访问了 google 并且在控制台执行如下代码：
 
-```plain_text
+```text
 console.dir(document.location);
 ```
 
@@ -57,14 +57,14 @@ console.dir(document.location);
 
 `console.error` 与 log 方法类似，它被用于输出错误信息。
 
-```plain_text
+```text
 console.error("Process exited with code 1");
 // Process exited with code 1
 ```
 
 ## Log
 
-```plain_text
+```text
 console.log("Running the program...");
 // Running the program...
 ```
