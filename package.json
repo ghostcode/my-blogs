@@ -3,8 +3,7 @@
   "scripts": {
     "docs:dev": "vitepress dev",
     "docs:build": "vitepress build",
-    "docs:preview": "vitepress preview",
-    "docs:deploy": "cross-env BASE=/my-blogs/ vitepress build"
+    "docs:preview": "vitepress preview"
   },
   "devDependencies": {
     "cross-env": "^10.1.0",

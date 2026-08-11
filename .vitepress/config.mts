@@ -10,7 +10,6 @@ export default defineConfig({
   description: "前端开发工程师的技术博客，涵盖 JavaScript、Vue、React、CSS、工程化、理财投资等",
   lang: 'zh-CN',
   lastUpdated: true,
-  cleanUrls: true,
   srcExclude: ['**/_drafts/**'],
   vite: {
     plugins: [missingImagePlugin()]
