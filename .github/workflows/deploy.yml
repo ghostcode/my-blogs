@@ -41,7 +41,10 @@ jobs:
       - name: Build with VitePress
         run: npm run docs:build
         env:
-          BASE: /
+          BASE: /my-blogs/
+
+      - name: Add .nojekyll
+        run: touch .vitepress/dist/.nojekyll
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
