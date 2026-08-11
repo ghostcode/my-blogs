@@ -41,10 +41,13 @@ jobs:
       - name: Build with VitePress
         run: npm run docs:build
         env:
-          BASE: /my-blogs/
+          BASE: /
 
       - name: Add .nojekyll
         run: touch .vitepress/dist/.nojekyll
+
+      - name: Copy index.html to 404.html for SPA fallback
+        run: cp .vitepress/dist/index.html .vitepress/dist/404.html
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
