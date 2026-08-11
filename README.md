@@ -31,6 +31,8 @@ my-blogs/
 │       ├── index.ts            # 主题入口
 │       ├── BlogList.vue        # 博客列表组件
 │       └── missing-image-plugin.ts  # 缺失图片占位插件
+├── .github/workflows/
+│   └── deploy.yml              # GitHub Pages 自动部署
 ├── index.md                    # 首页 Landing Page
 ├── posts/                      # 博客文章（按年份组织）
 │   ├── index.md                # 文章列表页
@@ -85,6 +87,31 @@ tags:
 ```
 
 文章图片放置在 `<文章目录>/images/` 下，使用相对路径引用。
+
+## 部署到 GitHub Pages
+
+### 自动部署（推荐）
+
+推送代码到 `main` 分支即可触发 GitHub Actions 自动部署：
+
+```bash
+git add .
+git commit -m "更新文章"
+git push origin main
+```
+
+### 首次配置
+
+在 GitHub 仓库的 **Settings → Pages** 中：
+- **Source** 选择 `GitHub Actions`
+
+### 手动部署
+
+```bash
+npm run docs:deploy
+```
+
+构建产出在 `.vitepress/dist/`，可部署到任意静态服务器。
 
 ## 许可
 

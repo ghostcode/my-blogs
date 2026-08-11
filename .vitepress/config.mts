@@ -1,8 +1,11 @@
 import { defineConfig } from 'vitepress'
 import missingImagePlugin from './theme/missing-image-plugin'
 
+const base = process.env.BASE || '/'
+
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
+  base,
   title: "前端黑板报",
   description: "前端开发工程师的技术博客，涵盖 JavaScript、Vue、React、CSS、工程化、理财投资等",
   lang: 'zh-CN',
