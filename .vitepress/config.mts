@@ -18,7 +18,11 @@ export default defineConfig({
     // https://vitepress.dev/reference/default-theme-config
     nav: [
       { text: '首页', link: '/' },
-      { text: '博客', link: '/posts/' },
+      { text: '全部文章', link: '/posts/' },
+      { text: '前端技术', link: '/categories/frontend/' },
+      { text: '理财投资', link: '/categories/finance/' },
+      { text: '生活杂记', link: '/categories/life/' },
+      { text: '工具效率', link: '/categories/tool/' },
       { text: '关于', link: '/pages/2019/10/2019-10-22-关于/' }
     ],
 
