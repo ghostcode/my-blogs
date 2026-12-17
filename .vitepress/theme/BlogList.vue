@@ -65,7 +65,7 @@ function formatDate(dateStr: string): string {
 <style scoped>
 .blog-list {
   max-width: 800px;
-  margin: 0 auto;
+  margin: 24px auto 0;
 }
 
 .year-section {
