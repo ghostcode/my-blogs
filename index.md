@@ -3,7 +3,6 @@ layout: home
 
 hero:
   name: "前端黑板报"
-  text: "前端开发工程师的技术博客"
   tagline: 记录 JavaScript、Vue、React、CSS、工程化与理财投资的思考与实践
   actions:
     - theme: brand
