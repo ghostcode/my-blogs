@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', sans-serif">
+  <defs>
+    <marker id="arRed" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#dc2626"/></marker>
+    <marker id="arGreen" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#059669"/></marker>
+  </defs>
+  <rect width="800" height="440" rx="16" fill="#f8fafc"/>
+  <text x="400" y="40" text-anchor="middle" font-size="21" font-weight="700" fill="#0f172a">PID 与 APC 的本质差别：事后补救 vs 事前预判</text>
+
+  <!-- 左卡片 PID -->
+  <rect x="24" y="62" width="360" height="356" rx="12" fill="#ffffff" stroke="#fecaca" stroke-width="1.5"/>
+  <rect x="40" y="78" width="328" height="34" rx="8" fill="#fee2e2"/>
+  <text x="204" y="101" text-anchor="middle" font-size="15" font-weight="700" fill="#b91c1c">PID · 盯着车速表（事后补救）</text>
+
+  <line x1="52" y1="232" x2="356" y2="232" stroke="#cbd5e1" stroke-width="2"/>
+  <line x1="52" y1="278" x2="356" y2="278" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="184" y="206" width="60" height="30" rx="8" fill="#dc2626"/>
+  <circle cx="199" cy="238" r="7" fill="#334155"/>
+  <circle cx="229" cy="238" r="7" fill="#334155"/>
+  <rect x="170" y="202" width="14" height="12" rx="3" fill="#7f1d1d"/>
+  <line x1="60" y1="248" x2="168" y2="248" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arRed)"/>
+  <text x="110" y="268" text-anchor="middle" font-size="12" fill="#b91c1c">偏差已经发生</text>
+  <line x1="252" y1="248" x2="344" y2="248" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="4 5"/>
+  <text x="300" y="268" text-anchor="middle" font-size="12" fill="#94a3b8">前方未知</text>
+  <text x="204" y="192" text-anchor="middle" font-size="12" fill="#64748b">只看过去 / 现在</text>
+
+  <line x1="48" y1="316" x2="360" y2="316" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="204" y="342" text-anchor="middle" font-size="13" fill="#475569">发现慢了才踩油门，快了才松油门</text>
+  <text x="204" y="368" text-anchor="middle" font-size="13" fill="#475569">偏差已经产生，动作永远慢半拍</text>
+  <text x="204" y="396" text-anchor="middle" font-size="14" font-weight="700" fill="#b91c1c">→ 反应式控制</text>
+
+  <!-- 右卡片 APC -->
+  <rect x="416" y="62" width="360" height="356" rx="12" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.5"/>
+  <rect x="432" y="78" width="328" height="34" rx="8" fill="#dbeafe"/>
+  <text x="596" y="101" text-anchor="middle" font-size="15" font-weight="700" fill="#1e40af">APC · 看着前方路况（事前预判）</text>
+
+  <line x1="444" y1="232" x2="748" y2="232" stroke="#cbd5e1" stroke-width="2"/>
+  <line x1="444" y1="278" x2="748" y2="278" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="576" y="206" width="60" height="30" rx="8" fill="#2563eb"/>
+  <circle cx="591" cy="238" r="7" fill="#334155"/>
+  <circle cx="621" cy="238" r="7" fill="#334155"/>
+  <path d="M636,248 C680,248 700,224 740,218" fill="none" stroke="#059669" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arGreen)"/>
+  <text x="694" y="204" text-anchor="middle" font-size="12" fill="#047857">预测轨迹</text>
+  <path d="M712,190 L724,170 L736,190 Z" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="724" y="186" text-anchor="middle" font-size="10" fill="#b45309">坡</text>
+  <text x="606" y="192" text-anchor="middle" font-size="12" fill="#64748b">虚拟车模型 · 预演未来</text>
+
+  <line x1="440" y1="316" x2="752" y2="316" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="596" y="342" text-anchor="middle" font-size="13" fill="#475569">看到前方上坡、限速、旁车，提前动手</text>
+  <text x="596" y="368" text-anchor="middle" font-size="13" fill="#475569">协调多个动作，平滑且兼顾约束</text>
+  <text x="596" y="396" text-anchor="middle" font-size="14" font-weight="700" fill="#1e40af">→ 预测式控制</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', sans-serif">
+  <rect width="800" height="500" rx="16" fill="#f8fafc"/>
+  <text x="400" y="38" text-anchor="middle" font-size="21" font-weight="700" fill="#0f172a">APC 在工厂自动化金字塔中的位置</text>
+
+  <!-- 金字塔各层（自上而下） -->
+  <polygon points="210,80 330,80 350,124 190,124" fill="#93c5fd" stroke="#3b82f6" stroke-width="1.5"/>
+  <polygon points="190,130 350,130 370,174 170,174" fill="#bfdbfe" stroke="#60a5fa" stroke-width="1.5"/>
+  <polygon points="170,180 370,180 390,224 150,224" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+  <polygon points="150,230 390,230 410,274 130,274" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+  <polygon points="130,280 410,280 430,324 110,324" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+
+  <g font-size="15" font-weight="700" text-anchor="middle">
+    <text x="270" y="102" fill="#1e3a5f">计划调度层</text>
+    <text x="270" y="152" fill="#1e3a5f">RTO 实时优化</text>
+    <text x="270" y="202" fill="#9a3412">APC 先进控制</text>
+    <text x="270" y="252" fill="#1e40af">基础控制 DCS</text>
+    <text x="270" y="302" fill="#1e40af">现场仪表</text>
+  </g>
+  <g font-size="12" text-anchor="middle">
+    <text x="270" y="118" fill="#1e3a5f">天 / 周级</text>
+    <text x="270" y="168" fill="#1e3a5f">小时级</text>
+    <text x="270" y="218" fill="#9a3412">秒 ~ 分钟级</text>
+    <text x="270" y="268" fill="#1e40af">秒级</text>
+    <text x="270" y="318" fill="#1e40af">实时</text>
+  </g>
+
+  <!-- 右侧引导线与说明 -->
+  <g stroke="#cbd5e1" stroke-width="1.5">
+    <line x1="350" y1="102" x2="462" y2="102"/>
+    <line x1="370" y1="152" x2="462" y2="152"/>
+    <line x1="390" y1="202" x2="462" y2="202"/>
+    <line x1="410" y1="252" x2="462" y2="252"/>
+    <line x1="430" y1="302" x2="462" y2="302"/>
+  </g>
+  <g font-size="13">
+    <text x="474" y="98" fill="#334155">排产、物料平衡</text>
+    <text x="474" y="116" fill="#64748b">ERP / MES</text>
+
+    <text x="474" y="148" fill="#334155">算经济最优目标</text>
+    <text x="474" y="166" fill="#64748b">稳态机理模型</text>
+
+    <text x="474" y="198" font-weight="700" fill="#9a3412">多变量协调、卡边操作</text>
+    <text x="474" y="216" fill="#ea580c">MPC</text>
+
+    <text x="474" y="248" fill="#334155">单回路 PID 稳定</text>
+    <text x="474" y="266" fill="#64748b">DCS / PLC</text>
+
+    <text x="474" y="298" fill="#334155">阀门、传感器</text>
+    <text x="474" y="316" fill="#64748b">硬件层</text>
+  </g>
+
+  <text x="400" y="470" text-anchor="middle" font-size="13" fill="#475569">层级越高，管得越宏观、周期越长；APC 承上（RTO 给目标）启下（DCS 负责执行）</text>
+</svg>
