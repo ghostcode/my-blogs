@@ -208,7 +208,10 @@ AI 能给出答案，不代表你真正理解了答案。
 可以用一个简单的公式表达：
 
 $$
-\text{未来竞争力} \approx \text{认知能力} \times \text{AI 杠杆} \times \text{实践能力}
+\text{未来竞争力} \approx
+\text{认知能力}\times
+\text{AI 杠杆}\times
+\text{实践能力}
 $$
 
 这不是严格的数学模型，而是一种思考框架。三者相乘，任何一项接近零，整体都会大打折扣。
