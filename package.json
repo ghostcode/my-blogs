@@ -9,5 +9,8 @@
     "cross-env": "^10.1.0",
     "vitepress": "^1.6.4",
     "vue": "^3.5.40"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4"
   }
 }

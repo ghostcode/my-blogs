@@ -1,3 +1,5 @@
 .vitepress/cache
 .vitepress/dist
+.vitepress/dist_*
+.vitepress/vbuild_*
 node_modules
