@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', sans-serif">
+  <defs>
+    <marker id="loopArrow2" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#94a3b8"/></marker>
+  </defs>
+  <rect width="800" height="520" rx="16" fill="#f8fafc"/>
+  <text x="400" y="38" text-anchor="middle" font-size="21" font-weight="700" fill="#0f172a">新的学习闭环：从"记住答案"到"解决问题"</text>
+
+  <!-- 环形箭头（顺时针） -->
+  <g stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#loopArrow2)">
+    <line x1="470" y1="118" x2="530" y2="168"/>
+    <line x1="588" y1="234" x2="588" y2="300"/>
+    <line x1="530" y1="372" x2="470" y2="420"/>
+    <line x1="330" y1="420" x2="270" y2="372"/>
+    <line x1="212" y1="300" x2="212" y2="234"/>
+    <line x1="270" y1="168" x2="330" y2="118"/>
+  </g>
+
+  <!-- 中心 -->
+  <circle cx="400" cy="270" r="72" fill="#1e3a5f"/>
+  <text x="400" y="262" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">学习伙伴</text>
+  <text x="400" y="290" text-anchor="middle" font-size="13" fill="#bfdbfe">AI = 认知放大器</text>
+
+  <!-- 五步节点 -->
+  <g text-anchor="middle">
+    <rect x="310" y="66" width="180" height="52" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+    <text x="400" y="90" font-size="14" font-weight="700" fill="#1e40af">① 发现问题</text>
+    <text x="400" y="109" font-size="11" fill="#3b82f6">找到真实值得解决的问题</text>
+
+    <rect x="500" y="180" width="180" height="52" rx="10" fill="#cffafe" stroke="#0891b2" stroke-width="1.5"/>
+    <text x="590" y="204" font-size="14" font-weight="700" fill="#155e75">② 主动学习</text>
+    <text x="590" y="223" font-size="11" fill="#0891b2">学习所需的基础知识</text>
+
+    <rect x="500" y="336" width="180" height="52" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+    <text x="590" y="360" font-size="14" font-weight="700" fill="#5b21b6">③ AI 协作</text>
+    <text x="590" y="379" font-size="11" fill="#7c3aed">辅助研究 · 分析 · 执行</text>
+
+    <rect x="310" y="394" width="180" height="52" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+    <text x="400" y="418" font-size="14" font-weight="700" fill="#9a3412">④ 实践创造</text>
+    <text x="400" y="437" font-size="11" fill="#ea580c">产出作品 · 产品 · 方案</text>
+
+    <rect x="120" y="336" width="180" height="52" rx="10" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+    <text x="210" y="360" font-size="14" font-weight="700" fill="#065f46">⑤ 验证与反思</text>
+    <text x="210" y="379" font-size="11" fill="#059669">检查 · 纠错 · 总结规律</text>
+
+    <rect x="120" y="180" width="180" height="52" rx="10" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+    <text x="210" y="204" font-size="14" font-weight="700" fill="#92400e">↻ 进入下一轮</text>
+    <text x="210" y="223" font-size="11" fill="#d97706">迭代升级认知</text>
+  </g>
+
+  <text x="400" y="500" text-anchor="middle" font-size="13" fill="#475569">不要把 AI 当答案机器，而要当作学习伙伴 —— 每一轮都让判断力变得更强</text>
+</svg>
