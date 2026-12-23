@@ -128,6 +128,36 @@ function wrapText(ctx: CanvasRenderingContext2D, text: string, maxWidth: number,
   return lines
 }
 
+/** 圆角矩形路径（兼容不支持 ctx.roundRect 的浏览器） */
+function roundRectPath(ctx: CanvasRenderingContext2D, x: number, y: number, w: number, h: number, r: number) {
+  ctx.beginPath()
+  ctx.moveTo(x + r, y)
+  ctx.arcTo(x + w, y, x + w, y + h, r)
+  ctx.arcTo(x + w, y + h, x, y + h, r)
+  ctx.arcTo(x, y + h, x, y, r)
+  ctx.arcTo(x, y, x + w, y, r)
+  ctx.closePath()
+}
+
+/** 读取文章正文首图（仅同源，避免 canvas 跨域污染） */
+async function loadArticleCover(): Promise<HTMLImageElement | null> {
+  const el = document.querySelector('.vp-doc img') as HTMLImageElement | null
+  const src = el?.currentSrc || el?.src || ''
+  if (!src) return null
+  try {
+    if (new URL(src, location.href).origin !== location.origin) return null
+  } catch {
+    return null
+  }
+  return new Promise(resolve => {
+    const img = new Image()
+    const timer = window.setTimeout(() => resolve(null), 4000)
+    img.onload = () => { window.clearTimeout(timer); resolve(img) }
+    img.onerror = () => { window.clearTimeout(timer); resolve(null) }
+    img.src = src
+  })
+}
+
 async function generateCard() {
   showPanel.value = false
   showModal.value = true
@@ -174,18 +204,47 @@ async function generateCard() {
     ctx.fillStyle = 'rgba(96, 165, 250, 0.7)'
     ctx.fillRect(60, 116, 48, 3)
 
-    // 标题
+    // 文章首图（同源；加载失败则退化为无图版式）
+    const coverImg = await loadArticleCover()
+
+    // 标题（有首图时压缩到 3 行，为 16:9 配图让出空间）
     ctx.fillStyle = '#ffffff'
-    ctx.font = 'bold 44px "Microsoft YaHei", "PingFang SC", sans-serif'
-    const titleLines = wrapText(ctx, title.value, 630, 5)
-    titleLines.forEach((line, i) => ctx.fillText(line, 60, 206 + i * 62))
+    ctx.font = 'bold 42px "Microsoft YaHei", "PingFang SC", sans-serif'
+    const titleLines = wrapText(ctx, title.value, 630, coverImg ? 3 : 5)
+    titleLines.forEach((line, i) => ctx.fillText(line, 60, (coverImg ? 190 : 200) + i * (coverImg ? 52 : 56)))
 
     // 摘要
-    const summaryY = 206 + titleLines.length * 62 + 24
+    const summaryY = (coverImg ? 190 : 200) + titleLines.length * (coverImg ? 52 : 56) + (coverImg ? 14 : 16)
     ctx.fillStyle = 'rgba(203, 213, 225, 0.88)'
-    ctx.font = '22px "Microsoft YaHei", "PingFang SC", sans-serif'
-    const summaryLines = wrapText(ctx, summary.value || '前端黑板报 · 记录技术与思考', 630, 4)
-    summaryLines.forEach((line, i) => ctx.fillText(line, 60, summaryY + i * 38))
+    ctx.font = '21px "Microsoft YaHei", "PingFang SC", sans-serif'
+    const summaryLines = wrapText(ctx, summary.value || '前端黑板报 · 记录技术与思考', 630, coverImg ? 2 : 4)
+    summaryLines.forEach((line, i) => ctx.fillText(line, 60, summaryY + i * 34))
+
+    // 首图：cover 居中裁切（接近 16:9）+ 圆角边框
+    if (coverImg && coverImg.naturalWidth && coverImg.naturalHeight) {
+      const imgX = 60
+      const imgY = 425
+      const imgW = 630
+      const imgH = 345
+      ctx.save()
+      roundRectPath(ctx, imgX, imgY, imgW, imgH, 12)
+      ctx.clip()
+      ctx.fillStyle = 'rgba(255, 255, 255, 0.08)'
+      ctx.fillRect(imgX, imgY, imgW, imgH)
+      // contain 完整显示，避免裁掉概念图里的标题与标注
+      const pad = 8
+      const availW = imgW - pad * 2
+      const availH = imgH - pad * 2
+      const scale = Math.min(availW / coverImg.naturalWidth, availH / coverImg.naturalHeight)
+      const dw = coverImg.naturalWidth * scale
+      const dh = coverImg.naturalHeight * scale
+      ctx.drawImage(coverImg, imgX + (imgW - dw) / 2, imgY + (imgH - dh) / 2, dw, dh)
+      ctx.restore()
+      ctx.strokeStyle = 'rgba(255, 255, 255, 0.16)'
+      ctx.lineWidth = 1
+      roundRectPath(ctx, imgX, imgY, imgW, imgH, 12)
+      ctx.stroke()
+    }
 
     // 底部分割线
     ctx.fillStyle = 'rgba(148, 163, 184, 0.25)'
