@@ -19,6 +19,10 @@ const generating = ref(false)
 const cardDataUrl = ref('')
 const toastMsg = ref('')
 const summary = ref('')
+const isMobile = ref(false)
+const isWeChat = ref(false)
+const canCopyImage = ref(false)
+const canDownload = ref(false)
 let toastTimer = 0
 
 const title = computed(() => page.value.title || site.value.title)
@@ -35,6 +39,19 @@ onMounted(() => {
     const el = document.querySelector('.vp-doc p')
     summary.value = el?.textContent?.trim().slice(0, 120) || ''
   }
+
+  const ua = navigator.userAgent
+  isMobile.value = /Android|iPhone|iPad|iPod|Mobile/i.test(ua)
+  isWeChat.value = /MicroMessenger/i.test(ua)
+  canCopyImage.value =
+    window.isSecureContext &&
+    typeof ClipboardItem !== 'undefined' &&
+    !!navigator.clipboard?.write
+  // iOS Safari / 微信内置浏览器对 <a download> 支持不稳定，统一走长按保存
+  canDownload.value =
+    !isWeChat.value &&
+    !/iPhone|iPad|iPod/i.test(ua) &&
+    'download' in document.createElement('a')
 })
 
 function togglePanel() {
@@ -217,27 +234,34 @@ function dataUrlToBlob(dataUrl: string): Blob {
 
 async function copyCard() {
   if (!cardDataUrl.value) return
+  if (!canCopyImage.value) {
+    showToast('当前浏览器不支持复制图片，请长按上方图片保存')
+    return
+  }
   try {
-    if (!navigator.clipboard || typeof ClipboardItem === 'undefined') {
-      throw new Error('当前浏览器不支持复制图片')
-    }
     const blob = dataUrlToBlob(cardDataUrl.value)
     await navigator.clipboard.write([new ClipboardItem({ 'image/png': blob })])
     showToast('卡片已复制，可直接粘贴')
   } catch (err) {
     console.error('[ShareFloat] 复制卡片失败', err)
-    showToast('复制失败，请下载图片或长按保存')
+    showToast('复制失败，请长按上方图片保存')
   }
 }
 
 function downloadCard() {
   if (!cardDataUrl.value) return
+  if (!canDownload.value) {
+    showToast(isWeChat.value ? '请长按上方图片保存，或点右上角转发' : '请长按上方图片保存到相册')
+    return
+  }
+  const url = URL.createObjectURL(dataUrlToBlob(cardDataUrl.value))
   const a = document.createElement('a')
-  a.href = cardDataUrl.value
+  a.href = url
   a.download = `${title.value.replace(/[\\/:*?"<>|]/g, '_')}.png`
   document.body.appendChild(a)
   a.click()
   document.body.removeChild(a)
+  window.setTimeout(() => URL.revokeObjectURL(url), 10000)
   showToast('卡片已下载')
 }
 </script>
@@ -290,19 +314,21 @@ function downloadCard() {
             <img v-else-if="cardDataUrl" :src="cardDataUrl" class="card-preview" alt="分享卡片预览" />
           </div>
           <div class="modal-footer">
-            <p class="modal-tip">复制后可粘贴到微信/微博 · 二维码扫码打开文章</p>
+            <p class="modal-tip">
+              {{ isMobile ? '长按上方图片可保存 / 复制 / 转发到微信 · 二维码扫码打开文章' : '复制后可粘贴到微信/微博 · 二维码扫码打开文章' }}
+            </p>
             <div class="card-actions">
-              <button class="card-btn card-btn-primary" :disabled="!cardDataUrl" @click="copyCard">
+              <button v-if="canCopyImage" class="card-btn card-btn-primary" :disabled="!cardDataUrl" @click="copyCard">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                   <rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
                 </svg>
                 复制图片
               </button>
-              <button class="card-btn card-btn-secondary" :disabled="!cardDataUrl" @click="downloadCard">
+              <button class="card-btn" :class="canCopyImage ? 'card-btn-secondary' : 'card-btn-primary'" :disabled="!cardDataUrl" @click="downloadCard">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>
                 </svg>
-                下载图片
+                {{ isMobile ? '保存图片' : '下载图片' }}
               </button>
             </div>
           </div>
@@ -438,6 +464,8 @@ function downloadCard() {
   max-width: 260px;
   border-radius: 8px;
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+  -webkit-touch-callout: default;
+  user-select: auto;
 }
 .modal-footer { padding: 0 20px 20px; text-align: center; }
 .modal-tip { font-size: 12px; color: var(--vp-c-text-2); margin: 0 0 12px; }
