@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', sans-serif">
+  <rect width="800" height="450" rx="16" fill="#f8fafc"/>
+
+  <text x="400" y="36" text-anchor="middle" font-size="21" font-weight="700" fill="#0f172a">转折点真正要完成的，不是技术突破，而是制度重构</text>
+  <text x="400" y="58" text-anchor="middle" font-size="12" fill="#64748b">让金融资本重新服务于生产资本，是「黄金时代」的前提，而非自动结果</text>
+
+  <!-- 左栏 -->
+  <rect x="40" y="86" width="160" height="296" rx="12" fill="#ffffff" stroke="#fca5a5" stroke-width="1.5"/>
+  <rect x="40" y="86" width="160" height="38" rx="12" fill="#fee2e2"/>
+  <rect x="40" y="112" width="160" height="12" fill="#fee2e2"/>
+  <text x="120" y="110" text-anchor="middle" font-size="13" font-weight="700" fill="#b91c1c">金融资本退潮</text>
+  <text x="58" y="156" font-size="11.5" fill="#334155">· 估值回归盈利</text>
+  <text x="58" y="186" font-size="11.5" fill="#334155">· 投机资金退出</text>
+  <text x="58" y="216" font-size="11.5" fill="#334155">· 纯叙事标的出清</text>
+  <text x="58" y="246" font-size="11.5" fill="#334155">· 算力与人才留存</text>
+  <line x1="58" y1="272" x2="182" y2="272" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="58" y="300" font-size="11" font-weight="700" fill="#b91c1c">泡沫的建设性</text>
+  <text x="58" y="320" font-size="10.5" fill="#64748b">以昂贵学费提前</text>
+  <text x="58" y="338" font-size="10.5" fill="#64748b">铺好了基础设施</text>
+  <text x="58" y="362" font-size="10.5" fill="#64748b">（铁轨 · 光纤 · GPU）</text>
+
+  <!-- 箭头 1 -->
+  <path d="M 204 234 L 222 234" stroke="#94a3b8" stroke-width="2" marker-end="url(#a2)"/>
+
+  <!-- 中栏 -->
+  <rect x="228" y="86" width="344" height="296" rx="12" fill="#ffffff" stroke="#93c5fd" stroke-width="2"/>
+  <rect x="228" y="86" width="344" height="38" rx="12" fill="#dbeafe"/>
+  <rect x="228" y="112" width="344" height="12" fill="#dbeafe"/>
+  <text x="400" y="110" text-anchor="middle" font-size="13" font-weight="700" fill="#1e40af">制度重构 · 让技术红利可被全社会吸收</text>
+
+  <rect x="244" y="138" width="150" height="68" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="319" y="164" text-anchor="middle" font-size="12" font-weight="700" fill="#1e40af">数据产权与合规</text>
+  <text x="319" y="186" text-anchor="middle" font-size="10.5" fill="#64748b">训练来源 · 隐私边界</text>
+
+  <rect x="406" y="138" width="150" height="68" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="481" y="164" text-anchor="middle" font-size="12" font-weight="700" fill="#1e40af">算力与能源供给</text>
+  <text x="481" y="186" text-anchor="middle" font-size="10.5" fill="#64748b">电力 · 电网 · 绿色转型</text>
+
+  <rect x="244" y="218" width="150" height="68" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="319" y="244" text-anchor="middle" font-size="12" font-weight="700" fill="#1e40af">竞争秩序与反垄断</text>
+  <text x="319" y="266" text-anchor="middle" font-size="10.5" fill="#64748b">防止算力与数据寡头</text>
+
+  <rect x="406" y="218" width="150" height="68" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="481" y="244" text-anchor="middle" font-size="12" font-weight="700" fill="#1e40af">劳动市场与教育</text>
+  <text x="481" y="266" text-anchor="middle" font-size="10.5" fill="#64748b">技能再培训 · 岗位缓冲</text>
+
+  <rect x="244" y="298" width="150" height="68" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="319" y="324" text-anchor="middle" font-size="12" font-weight="700" fill="#1e40af">安全标准与责任</text>
+  <text x="319" y="346" text-anchor="middle" font-size="10.5" fill="#64748b">可追溯 · 可审计 · 问责</text>
+
+  <rect x="406" y="298" width="150" height="68" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="481" y="324" text-anchor="middle" font-size="12" font-weight="700" fill="#1e40af">收益分配与保障</text>
+  <text x="481" y="346" text-anchor="middle" font-size="10.5" fill="#64748b">避免红利只流向资本</text>
+
+  <!-- 箭头 2 -->
+  <path d="M 576 234 L 594 234" stroke="#94a3b8" stroke-width="2" marker-end="url(#a2)"/>
+
+  <!-- 右栏 -->
+  <rect x="600" y="86" width="160" height="296" rx="12" fill="#ffffff" stroke="#86efac" stroke-width="1.5"/>
+  <rect x="600" y="86" width="160" height="38" rx="12" fill="#dcfce7"/>
+  <rect x="600" y="112" width="160" height="12" fill="#dcfce7"/>
+  <text x="680" y="110" text-anchor="middle" font-size="13" font-weight="700" fill="#15803d">生产资本掌舵</text>
+  <text x="618" y="156" font-size="11.5" fill="#334155">· 交付闭环成立</text>
+  <text x="618" y="186" font-size="11.5" fill="#334155">· 单位经济模型跑通</text>
+  <text x="618" y="216" font-size="11.5" fill="#334155">· 使用成本持续下探</text>
+  <text x="618" y="246" font-size="11.5" fill="#334155">· 渗透各行业生产</text>
+  <line x1="618" y1="272" x2="742" y2="272" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="618" y="300" font-size="11" font-weight="700" fill="#15803d">协同期 · 黄金时代</text>
+  <text x="618" y="320" font-size="10.5" fill="#64748b">生产率真实增长，</text>
+  <text x="618" y="338" font-size="10.5" fill="#64748b">红利扩散至大众，</text>
+  <text x="618" y="356" font-size="10.5" fill="#64748b">而非只体现在估值</text>
+
+  <defs>
+    <marker id="a2" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M 0 0 L 8 4 L 0 8 Z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+
+  <rect x="40" y="398" width="720" height="38" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1"/>
+  <text x="400" y="422" text-anchor="middle" font-size="11.5" font-weight="700" fill="#c2410c">佩雷斯的警告：国家有时会走到转折点，却未能真正转折。</text>
+</svg>
