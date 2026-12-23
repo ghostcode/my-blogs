@@ -253,7 +253,7 @@ async function copyCard() {
 function downloadCard() {
   if (!cardDataUrl.value) return
   if (!canDownload.value) {
-    showToast(isWeChat.value ? '请长按上方图片保存，或点右上角转发' : '请长按上方图片保存到相册')
+    showToast(isWeChat.value ? '长按上方图片即可转发或保存' : '请长按上方图片保存到相册')
     return
   }
   const url = URL.createObjectURL(dataUrlToBlob(cardDataUrl.value))
@@ -330,7 +330,7 @@ function downloadCard() {
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>
                 </svg>
-                {{ isMobile ? '保存图片' : '下载图片' }}
+                {{ isWeChat ? '长按上图转发' : isMobile ? '保存图片' : '下载图片' }}
               </button>
             </div>
           </div>
