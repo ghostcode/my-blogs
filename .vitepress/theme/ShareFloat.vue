@@ -43,7 +43,9 @@ onMounted(() => {
   const ua = navigator.userAgent
   isMobile.value = /Android|iPhone|iPad|iPod|Mobile/i.test(ua)
   isWeChat.value = /MicroMessenger/i.test(ua)
+  // 微信内置浏览器直接隐藏「复制图片」按钮（即使 API 存在也常写入失败或无法被微信粘贴识别）
   canCopyImage.value =
+    !isWeChat.value &&
     window.isSecureContext &&
     typeof ClipboardItem !== 'undefined' &&
     !!navigator.clipboard?.write
