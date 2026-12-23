@@ -66,6 +66,8 @@ function formatDate(dateStr: string): string {
 .blog-list {
   max-width: 800px;
   margin: 24px auto 0;
+  padding: 0 24px;
+  box-sizing: border-box;
 }
 
 .year-section {
